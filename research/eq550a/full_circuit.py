@@ -54,6 +54,7 @@ class Settings:
     external_rail: float=15
     supply_diodes: bool=True
     trim_R: float|None=None
+    C41_profile: str="nominal"
     C41_F: float=500e-6  # diagnostic candidate; exact marking unresolved
     C41_ESR_Ohm: float|None=None
     C41_leakage_Ohm: float|None=None
@@ -114,7 +115,7 @@ def wire_de(name,pos,bus,cut,boost):
 def render(settings=Settings(), vin_expression="dc 0 ac 1", include_controls=True):
     s=settings;s.validate();ov=dict(s.cap_overrides)
     lp,mp,hp=[GAIN_POS[x] for x in [s.lo,s.mid,s.hi]]
-    libs=[library(s.magnetic,s.temp),INPUT_PAD,bandpass(s.filter_in),doa_stage("A1"),doa_stage("A2"),
+    libs=[library(s.magnetic,s.temp),INPUT_PAD,bandpass(s.filter_in,ov),doa_stage("A1"),doa_stage("A2"),
           a_deck("S6A",lp),a_deck("S8A",hp),a_deck("S10A",mp),b_deck("S6B",lp),b_deck("S8B",hp),b_deck("S10B",mp),
           folded_deck("S6C",lp),folded_deck("S8C",hp),
           *[physical_cap_bank(n,s.lf,ov,s.passive_profile,s.temp) for n in ("S7A","S7B","S7C")],
@@ -153,7 +154,7 @@ def render(settings=Settings(), vin_expression="dc 0 ac 1", include_controls=Tru
       "C39 lf11 a5out 47p",
       f"XS6A lf1 lf5 lf6 lf7 lf11 law S6A_{lp}",
       f"XS6B lb1 lb5 lbr S6B_{lp}",f"XS6C lc1 lc5 lcr S6C_{lp}",
-      "R22 lb1 lreturn 3920",f"R27 lc1 lc14 {s.R27_Ohm}","C14 lc14 lreturn 12.5u",
+      "R22 lb1 lreturn 3920",f"R27 lc1 lc14 {s.R27_Ohm}",f"C14 lc14 lreturn {ov.get('C14',12.5e-6)}",
       f"XS7A lbr lbus S7A_{s.lf}",f"XS7B lbr lpkw S7B_{s.lf}",f"XS7C lcr lbus S7C_{s.lf}",
       f"VS4 law {'lcr' if s.low_shelf else 'lpkw'} 0",
       wire_de("S6DE",lp,"lbus","a3out","a5out"),
@@ -170,7 +171,7 @@ def render(settings=Settings(), vin_expression="dc 0 ac 1", include_controls=Tru
     if s.trim_R is None:net.append("Rtrimopen trim11 0 1e12")
     elif s.trim_R==0:net.append("Vtrim trim11 0 0")
     else:net.append(f"Rtrim trim11 0 {s.trim_R}")
-    net.append(installed_output(s.C41_F,s.output_high,s.load,s.C41_ESR_Ohm,s.C41_leakage_Ohm))
+    net.append(installed_output(s.C41_F,s.output_high,s.load,s.C41_ESR_Ohm,s.C41_leakage_Ohm,s.C41_profile))
     return "\n".join(net)+"\n"
 
 if __name__=="__main__":

@@ -104,21 +104,24 @@ R2 low com 7.5k
 C44 low com 47p
 .ends EQ_INPUT_PAD
 """
-def bandpass(enabled):
+def bandpass(enabled, overrides=None):
     """Original S2 ladder. R99/R51 are inside the A6 buffer subcircuit.
     Nominal-value capacitors for topology/response only; actual dielectric
     and ESR have not yet been identified, so this is not distortion-qualified.
     """
+    ov=overrides or {}
+    values={name:ov.get(name,val) for name,val in (("C1",6.4e-6),("C2",.64e-6),("C3",.01e-6),("C4",.001e-6))}
+    if min(values.values())<=0:raise ValueError("invalid S2 capacitor")
     lines=[".subckt EQ_BANDPASS inp out vp vn com",
-           "C1 inp n1 6.4u", "C2 n1 n2 .64u", "R13 n1 shunt 680",
+           f"C1 inp n1 {values['C1']}", f"C2 n1 n2 {values['C2']}", "R13 n1 shunt 680",
            "R14 n2 shunt 6.8k", "R16 n2 n3 560",
-           "C3 n3 shunt .01u", "R17 n3 n4 5.6k",
-           "C4 n4 shunt .001u", "R15 shunt com 100k"]
+           f"C3 n3 shunt {values['C3']}", "R17 n3 n4 5.6k",
+           f"C4 n4 shunt {values['C4']}", "R15 shunt com 100k"]
     if enabled: lines.append("Vs2 shunt com 0")
     lines += ["Xa6 n4 out vp vn com EQ_BUFFER", ".ends EQ_BANDPASS"]
     return "\n".join(lines)+"\n"
 
-def installed_output(coupling_F, high_level=True, load=600, esr_Ohm=None, leakage_Ohm=None):
+def installed_output(coupling_F, high_level=True, load=600, esr_Ohm=None, leakage_Ohm=None, profile="nominal"):
     """Schematic-traced 2503 primary R/C branch and series secondary taps.
     C41 value and ESR must be provided by caller; no assumed physical value.
     Pins 2/3/4 = three-winding-section high, 1-section low, common low.
@@ -133,6 +136,11 @@ def installed_output(coupling_F, high_level=True, load=600, esr_Ohm=None, leakag
     if leakage_Ohm is not None:
         if leakage_Ohm<=0:raise ValueError("invalid coupling leakage")
         cap+=f"\nRleak41 drive primary {leakage_Ohm}"
+    if profile=="vishay-021-470":
+        from electrolytic_loss import render,NOMINAL
+        if coupling_F!=NOMINAL or esr_Ohm is not None or leakage_Ohm is not None:raise ValueError("Vishay profile requires 470uF and owns loss terms")
+        cap=render("drive","primary")
+    elif profile!="nominal":raise ValueError("unknown C41 profile")
     return f"""R104 drive primary 47
 {cap}
 Xtf primary 0 pin2 tap_middle tap_middle pin3 pin3 0 EQ_AP2503
