@@ -1,0 +1,392 @@
+[
+  {
+    "deck": "S6A",
+    "contact": 1,
+    "measured_ohm": 0.0
+  },
+  {
+    "deck": "S6A",
+    "contact": 2,
+    "measured_ohm": 4870.000000000004
+  },
+  {
+    "deck": "S6A",
+    "contact": 3,
+    "measured_ohm": 9400.000000000013
+  },
+  {
+    "deck": "S6A",
+    "contact": 4,
+    "measured_ohm": 12720.00000000002
+  },
+  {
+    "deck": "S6A",
+    "contact": 5,
+    "measured_ohm": 16200.00000000002
+  },
+  {
+    "deck": "S6A",
+    "contact": 6,
+    "measured_ohm": 0.0
+  },
+  {
+    "deck": "S6A",
+    "contact": 7,
+    "measured_ohm": 0.0
+  },
+  {
+    "deck": "S6A",
+    "contact": 8,
+    "measured_ohm": 3480.000000000002
+  },
+  {
+    "deck": "S6A",
+    "contact": 9,
+    "measured_ohm": 6800.000000000003
+  },
+  {
+    "deck": "S6A",
+    "contact": 10,
+    "measured_ohm": 11330.0
+  },
+  {
+    "deck": "S6A",
+    "contact": 11,
+    "measured_ohm": 16200.0
+  },
+  {
+    "deck": "S8A",
+    "contact": 1,
+    "measured_ohm": 0.0
+  },
+  {
+    "deck": "S8A",
+    "contact": 2,
+    "measured_ohm": 4870.000000000004
+  },
+  {
+    "deck": "S8A",
+    "contact": 3,
+    "measured_ohm": 9400.000000000013
+  },
+  {
+    "deck": "S8A",
+    "contact": 4,
+    "measured_ohm": 12720.00000000002
+  },
+  {
+    "deck": "S8A",
+    "contact": 5,
+    "measured_ohm": 16200.00000000002
+  },
+  {
+    "deck": "S8A",
+    "contact": 6,
+    "measured_ohm": 0.0
+  },
+  {
+    "deck": "S8A",
+    "contact": 7,
+    "measured_ohm": 0.0
+  },
+  {
+    "deck": "S8A",
+    "contact": 8,
+    "measured_ohm": 3480.000000000002
+  },
+  {
+    "deck": "S8A",
+    "contact": 9,
+    "measured_ohm": 6800.000000000003
+  },
+  {
+    "deck": "S8A",
+    "contact": 10,
+    "measured_ohm": 11330.0
+  },
+  {
+    "deck": "S8A",
+    "contact": 11,
+    "measured_ohm": 16200.0
+  },
+  {
+    "deck": "S10A",
+    "contact": 1,
+    "measured_ohm": 0.0
+  },
+  {
+    "deck": "S10A",
+    "contact": 2,
+    "measured_ohm": 4870.000000000004
+  },
+  {
+    "deck": "S10A",
+    "contact": 3,
+    "measured_ohm": 9400.000000000013
+  },
+  {
+    "deck": "S10A",
+    "contact": 4,
+    "measured_ohm": 12720.00000000002
+  },
+  {
+    "deck": "S10A",
+    "contact": 5,
+    "measured_ohm": 16200.00000000002
+  },
+  {
+    "deck": "S10A",
+    "contact": 6,
+    "measured_ohm": 0.0
+  },
+  {
+    "deck": "S10A",
+    "contact": 7,
+    "measured_ohm": 0.0
+  },
+  {
+    "deck": "S10A",
+    "contact": 8,
+    "measured_ohm": 3480.000000000002
+  },
+  {
+    "deck": "S10A",
+    "contact": 9,
+    "measured_ohm": 6800.000000000003
+  },
+  {
+    "deck": "S10A",
+    "contact": 10,
+    "measured_ohm": 11330.0
+  },
+  {
+    "deck": "S10A",
+    "contact": 11,
+    "measured_ohm": 16200.0
+  },
+  {
+    "deck": "S6B",
+    "contact": 1,
+    "measured_ohm": 0.0
+  },
+  {
+    "deck": "S6B",
+    "contact": 2,
+    "measured_ohm": 1179.9999999999998
+  },
+  {
+    "deck": "S6B",
+    "contact": 3,
+    "measured_ohm": 2960.000000000001
+  },
+  {
+    "deck": "S6B",
+    "contact": 4,
+    "measured_ohm": 5060.000000000002
+  },
+  {
+    "deck": "S6B",
+    "contact": 5,
+    "measured_ohm": 9590.000000000002
+  },
+  {
+    "deck": "S6B",
+    "contact": 7,
+    "measured_ohm": 9590.000000000002
+  },
+  {
+    "deck": "S6B",
+    "contact": 8,
+    "measured_ohm": 5060.000000000002
+  },
+  {
+    "deck": "S6B",
+    "contact": 9,
+    "measured_ohm": 2960.000000000001
+  },
+  {
+    "deck": "S6B",
+    "contact": 10,
+    "measured_ohm": 1179.9999999999998
+  },
+  {
+    "deck": "S6B",
+    "contact": 11,
+    "measured_ohm": 0.0
+  },
+  {
+    "deck": "S8B",
+    "contact": 1,
+    "measured_ohm": 0.0
+  },
+  {
+    "deck": "S8B",
+    "contact": 2,
+    "measured_ohm": 1179.9999999999998
+  },
+  {
+    "deck": "S8B",
+    "contact": 3,
+    "measured_ohm": 2960.000000000001
+  },
+  {
+    "deck": "S8B",
+    "contact": 4,
+    "measured_ohm": 5060.000000000002
+  },
+  {
+    "deck": "S8B",
+    "contact": 5,
+    "measured_ohm": 9590.000000000002
+  },
+  {
+    "deck": "S8B",
+    "contact": 7,
+    "measured_ohm": 9590.000000000002
+  },
+  {
+    "deck": "S8B",
+    "contact": 8,
+    "measured_ohm": 5060.000000000002
+  },
+  {
+    "deck": "S8B",
+    "contact": 9,
+    "measured_ohm": 2960.000000000001
+  },
+  {
+    "deck": "S8B",
+    "contact": 10,
+    "measured_ohm": 1179.9999999999998
+  },
+  {
+    "deck": "S8B",
+    "contact": 11,
+    "measured_ohm": 0.0
+  },
+  {
+    "deck": "S10B",
+    "contact": 1,
+    "measured_ohm": 0.0
+  },
+  {
+    "deck": "S10B",
+    "contact": 2,
+    "measured_ohm": 1179.9999999999998
+  },
+  {
+    "deck": "S10B",
+    "contact": 3,
+    "measured_ohm": 2960.000000000001
+  },
+  {
+    "deck": "S10B",
+    "contact": 4,
+    "measured_ohm": 5060.000000000002
+  },
+  {
+    "deck": "S10B",
+    "contact": 5,
+    "measured_ohm": 9590.000000000002
+  },
+  {
+    "deck": "S10B",
+    "contact": 7,
+    "measured_ohm": 9590.000000000002
+  },
+  {
+    "deck": "S10B",
+    "contact": 8,
+    "measured_ohm": 5060.000000000002
+  },
+  {
+    "deck": "S10B",
+    "contact": 9,
+    "measured_ohm": 2960.000000000001
+  },
+  {
+    "deck": "S10B",
+    "contact": 10,
+    "measured_ohm": 1179.9999999999998
+  },
+  {
+    "deck": "S10B",
+    "contact": 11,
+    "measured_ohm": 0.0
+  },
+  {
+    "deck": "S7A",
+    "printed_contact_index": 0,
+    "measured_F": 1.5e-07
+  },
+  {
+    "deck": "S7A",
+    "printed_contact_index": 1,
+    "measured_F": 8.199999999999999e-08
+  },
+  {
+    "deck": "S7A",
+    "printed_contact_index": 2,
+    "measured_F": 2.6999999999999997e-08
+  },
+  {
+    "deck": "S7A",
+    "printed_contact_index": 3,
+    "measured_F": 1.5000000000000002e-08
+  },
+  {
+    "deck": "S7A",
+    "printed_contact_index": 4,
+    "measured_F": 3.9000000000000005e-08
+  },
+  {
+    "deck": "S7B",
+    "printed_contact_index": 0,
+    "measured_F": 1.5e-07
+  },
+  {
+    "deck": "S7B",
+    "printed_contact_index": 1,
+    "measured_F": 8.199999999999999e-08
+  },
+  {
+    "deck": "S7B",
+    "printed_contact_index": 2,
+    "measured_F": 2.6999999999999997e-08
+  },
+  {
+    "deck": "S7B",
+    "printed_contact_index": 3,
+    "measured_F": 1.5000000000000002e-08
+  },
+  {
+    "deck": "S7B",
+    "printed_contact_index": 4,
+    "measured_F": 3.9000000000000005e-08
+  },
+  {
+    "deck": "S7C",
+    "printed_contact_index": 0,
+    "measured_F": 4.699999999999999e-08
+  },
+  {
+    "deck": "S7C",
+    "printed_contact_index": 1,
+    "measured_F": 2.2000000000000002e-08
+  },
+  {
+    "deck": "S7C",
+    "printed_contact_index": 2,
+    "measured_F": 6.800000000000001e-09
+  },
+  {
+    "deck": "S7C",
+    "printed_contact_index": 3,
+    "measured_F": 4.699999999999999e-09
+  },
+  {
+    "deck": "S7C",
+    "printed_contact_index": 4,
+    "measured_F": 1e-08
+  }
+]

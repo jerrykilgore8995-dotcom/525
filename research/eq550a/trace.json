@@ -1,0 +1,10 @@
+{
+  "reference": "550A 613-759 (not 550A-1)",
+  "supply_external_V": [15, -15],
+  "terminals": {"1":"chassis","2":"output_high_level","3":"output_low_level","4":"output_low_common","5":"shield_power_common","8":"input_low_power_common","9":"input_high_low_level","10":"input_high_high_level","11":"gain_trim","12":"+15V","13":"supply_common","14":"-15V"},
+  "gain_trim_ohm": {"0":null,"2":510,"4":180,"6":91,"8":39,"10":10,"11":0},
+  "confirmed_instances": [{"id":"A1","type":"AP2520"},{"id":"A2","type":"AP2520"},{"id":"A3","type":"3_BJT_buffer"},{"id":"A4","type":"3_BJT_buffer"},{"id":"A5","type":"3_BJT_buffer"},{"id":"A6","type":"3_BJT_buffer"},{"id":"T1","type":"2503","high_tap_windings":3,"low_tap_windings":1}],
+  "source_readable_values": {"R1":11000,"R2_input":7500,"C44_F":4.7e-11,"R71":1000,"R72":1000,"R78":2200000,"R80":2200000,"C37_F":1e-11,"C61_F":2.2e-11,"R104":47,"R106":200,"C47_F":4.7e-8,"R76":56,"R7":6980,"R8":6980,"R32":6980,"R33":6980,"R58":6980,"R59":6980,"R50":10000,"R73":1000,"R77":1000,"C39_F":4.7e-11,"C43_F":4.7e-11,"C56_F":4.7e-11,"C35_F":1e-5,"C36_F":1e-5},
+  "trace_open": ["A3-A6 per-stage device labels and variant parts","all remaining C/D/E gain-deck contact wires","HF and MF frequency deck contact graph","S1 bypass and S4/S5 peak-shelf topology","remaining cross-band summing feedback wiring","C41 exact value, ESR, dielectric","CR1/CR2 exact part numbers and rail-loading","AP2503 nonlinear magnetic material, leakage and core-loss measurements"],
+  "release_gate": "NO FULL CIRCUIT OR HARDWARE MATCH DECLARED"
+}
