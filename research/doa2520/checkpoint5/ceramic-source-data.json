@@ -1,0 +1,23 @@
+{
+  "sources": {
+    "part": "https://www.jameco.com/Jameco/Products/ProdDS/15405.pdf",
+    "material": "https://www.vishay.com/docs/22019/cergenin.pdf",
+    "permittivity": "https://www.vishay.com/docs/22071/geninforfpowercaps.pdf",
+    "sl": "https://www.mouser.com/catalog/specsheets/avx_class-sl.pdf",
+    "bateman": "https://linearaudio.net/sites/linearaudio.net/files/Bateman%20EW%2010%202002%20mar2003%2010%20nF%20and%20less.pdf",
+    "bom": "https://capi-gear.com/catalog/images/build/CA-0252/CAPI_CA-0252-DIY_Rev_A_BOM.pdf"
+  },
+  "part_50V": {"P/N": "D102K20Y5PF6.L2R", "nominal_pF": 1000, "tolerance_pct": 10, "maximum_coated_disc_diameter_mm": 2.5, "other_diameter_mm": 5.0, "other_P/N":"D102K20Y5PF6.J5R", "note":"Vishay 28510 page 22/24 (2010). Disc diameter is maximum external, not measured electrode area. R700 or R1400 material inside this specific part is not confirmed; these are distinct manufacturer-material candidates."},
+  "field_V_per_mm": [0,250,500,750,1000],
+  "R700_delta_C_pct": [0,1.6,2.3,1.7,0.0],
+  "R1400_delta_C_pct": [0,-0.2,-1.3,-4.4,-10.0],
+  "field_source_note":"Visual graph-read estimates from Vishay 22019 printed p62; absolute uncertainty around 0.5 percentage points. The low-field curvature is not separately resolved. Even polynomial in field is an interpolation, not a tank of adjustable distortion coefficients.",
+  "relative_permittivity":{"R700":720,"R1400":1500},
+  "loss_freq_Hz":[100,316.228,1000,3162.278,10000,31622.777,100000,316227.766,1000000],
+  "R700_DF":[0.013,0.0084,0.0059,0.0054,0.0055,0.0061,0.0074,0.0093,0.0120],
+  "R1400_DF":[0.0100,0.0079,0.0068,0.0065,0.0070,0.0081,0.0095,0.0117,0.0148],
+  "SL_Class1_proxy_DF":[0.00085,0.00068,0.00055,0.00046,0.00040,0.00036,0.00034,0.00034,0.00035],
+  "loss_source_note":"Visual graph-read typical curves Vishay 22019 printed p67; SL uses center of P100-N1500 Class 1 band, not an SL-specific measured curve. AVX SL is low-loss temperature-compensating; use Q>=1000 above 30 pF as a separate sanity check. No measured SL nonlinear charge or harmonic phase found. Class 1 C(V) specified essentially voltage independent by Vishay p62.",
+  "insulation_min_ohm":{"Y5P":10000000000,"SL":10000000000},
+  "bateman_220pF":{"bias_18V_2V":{"K2_dBc":-95.05,"K3_dBc":-99.81,"THD_pct":0.00205},"zero_bias_5V_R100k":{"K3_dBc_approx":-90,"K5_dBc_approx":-106},"note":"Independent measured sample, different unknown geometry/brand. 2V amplitude convention and fixture AC impedance not fully established. Do not fit the manufacturer curves to these harmonics."}
+}

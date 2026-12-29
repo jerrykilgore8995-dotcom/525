@@ -33,6 +33,15 @@ def render(topology="10p", cards="published", passive="ideal", temp=27., inject=
     'cf-c0g-limit' is an explicitly labelled sensitivity corner, not a vintage BOM.
     Coefficients without source measurements are NOT filled with made-up values.
     """
+    ceramic = passive.startswith("cf-y5p-")
+    ceramic_profiles = {
+        "cf-y5p-r700-sl": ("R700", True),
+        "cf-y5p-r1400-sl": ("R1400", True),
+        "cf-y5p-r700-sl-linear": ("R700", False),
+        "cf-y5p-r1400-sl-linear": ("R1400", False),
+    }
+    if ceramic and passive not in ceramic_profiles:
+        raise ValueError("unknown ceramic profile "+passive)
     source=(HERE/"legacy/discrete-opamps.lib").read_text()
     models=(HERE/"legacy/device-models.lib").read_text()
     sub="DOA2520_DRAWN" if topology=="drawn" else "DOA2520_Q9_CORE"
@@ -68,7 +77,7 @@ def render(topology="10p", cards="published", passive="ideal", temp=27., inject=
         name,a,b,*rest=line.split()
         if name.startswith("R"):
             r=val(rest[0])
-            if passive=="cf-c0g-limit":
+            if passive=="cf-c0g-limit" or ceramic:
                 tc=resistor_range(r)
                 r*=1+tc*(temp-25)
                 line=f"{name} {a} {b} {r:.12g}"
@@ -76,6 +85,14 @@ def render(topology="10p", cards="published", passive="ideal", temp=27., inject=
             if name==inject: parts.append(f"Itestloss {a} {b} dc 0 ac 1")
         elif name.startswith("D") and cards=="published":
             line=f"X{name} {a} {b} MZ2361_PAIR"
+        elif name.startswith("C") and ceramic:
+            from ceramic_models import render_cap
+            material, nonlinear = ceramic_profiles[passive]
+            # CAPI's published dielectric choices are a provenance lead only.
+            # Preserve this circuit's existing C4/C5 values and connectivity.
+            parts.extend(render_cap(name,a,b,val(rest[0]),temp,
+                          material if name=="C1" else "SL",nonlinear))
+            continue
         elif name.startswith("C") and passive=="cf-c0g-limit":
             # KEMET leaded C0G 0.15% maximum DF at 1 MHz for <=1000 pF.
             # Real series loss at the specified test frequency, extrapolation

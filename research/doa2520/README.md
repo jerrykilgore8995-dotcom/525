@@ -61,3 +61,18 @@ remains the default. To render the **opt-in diagnostic** card in the nine-BJT
 core, call `render("10p", "published", "cf-c0g-limit", 25,
 input_pair="bc414c-itt-fit")`. This is not an assertion that the nine-BJT
 schematic is identical to the separately documented ten-BJT early revision.
+
+### Checkpoint 4 — additional hardware/passive evidence
+
+See [checkpoint4/README.md](checkpoint4/README.md) for the previously queued
+research fixtures and unresolved hardware references.
+
+### Checkpoint 5 — source-derived ceramic candidates
+
+See [checkpoint5/README.md](checkpoint5/README.md) for actual manufacturer
+field-dependent Y5P capacitance curves, frequency-dependent loss fittings,
+SL dielectric evidence, the independent Bateman comparison, and 93 completed
+ngspice simulations. Opt-in profiles `cf-y5p-r700-sl` and
+`cf-y5p-r1400-sl`, with `-linear` controls, retain all original circuit
+components and topology. The default is unchanged: exact vintage capacitor
+geometry and SL distortion have not been independently identified.
