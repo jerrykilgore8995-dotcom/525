@@ -93,9 +93,9 @@ def transformer_fixture(ratio,load):
     return "\n".join(lines)+"\n"
 
 def render_full_550a(*args,**kwargs):
-    # Intentional hard stop, rather than inserting placeholder EQ transfer
-    # functions, guessed switch contacts or unmeasured magnetic distortion.
-    raise NotImplementedError("613-759 rotary contact tracing and component-value verification incomplete; installed transformer winding/taps and magnetic characterization unresolved")
+    """Connected circuit research entry point; no claim of qualified magnetics."""
+    from full_circuit import render
+    return render(*args,**kwargs)
 
 # Verified 613-759 high/low line input strapping. This is NOT a balanced input.
 INPUT_PAD = """.subckt EQ_INPUT_PAD high low com

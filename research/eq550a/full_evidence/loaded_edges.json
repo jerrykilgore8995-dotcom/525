@@ -1,0 +1,66 @@
+[
+  {
+    "label": "edge_600_10_gear",
+    "load_ohm": 600,
+    "rise_us": 10,
+    "method": "gear",
+    "complete": true,
+    "output": {
+      "tail_pp_mV": 0.9979716792335169,
+      "peak_residual_Hz": 1799780.2734380758
+    },
+    "drive": {
+      "tail_pp_mV": 1.0124345295778994,
+      "peak_residual_Hz": 1799780.2734380758
+    },
+    "status": "complete"
+  },
+  {
+    "label": "edge_600_20_gear",
+    "load_ohm": 600,
+    "rise_us": 20,
+    "method": "gear",
+    "complete": true,
+    "output": {
+      "tail_pp_mV": 0.47716639999938193,
+      "peak_residual_Hz": 1799780.2734380758
+    },
+    "drive": {
+      "tail_pp_mV": 0.4840393680362737,
+      "peak_residual_Hz": 1799780.2734380758
+    },
+    "status": "complete"
+  },
+  {
+    "label": "edge_10000_10_gear",
+    "load_ohm": 10000,
+    "rise_us": 10,
+    "method": "gear",
+    "complete": true,
+    "output": {
+      "tail_pp_mV": 0.0603752238079458,
+      "peak_residual_Hz": 1171285.5747771603
+    },
+    "drive": {
+      "tail_pp_mV": 0.0071550683389898576,
+      "peak_residual_Hz": 1171285.5747771603
+    },
+    "status": "complete"
+  },
+  {
+    "label": "edge_10000_20_gear",
+    "load_ohm": 10000,
+    "rise_us": 20,
+    "method": "gear",
+    "complete": true,
+    "output": {
+      "tail_pp_mV": 0.005284979468972439,
+      "peak_residual_Hz": 1142717.633928937
+    },
+    "drive": {
+      "tail_pp_mV": 0.0006640685313334324,
+      "peak_residual_Hz": 1142717.633928937
+    },
+    "status": "complete"
+  }
+]
