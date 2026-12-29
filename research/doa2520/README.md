@@ -76,3 +76,12 @@ ngspice simulations. Opt-in profiles `cf-y5p-r700-sl` and
 `cf-y5p-r1400-sl`, with `-linear` controls, retain all original circuit
 components and topology. The default is unchanged: exact vintage capacitor
 geometry and SL distortion have not been independently identified.
+
+### Checkpoint 6 — physical loading and compensation investigation
+
+See [checkpoint6/README.md](checkpoint6/README.md). Added Vishay SL0 loss-limit
+profiles, native transistor port/loading and harmonic attribution, gain and
+load sweeps, independent compensation stability checks, and per-device
+electrothermal diagnostic. The 47pF C5 topology nearly matches one measured
+THD+N point but fails the unloaded comparison and capacitive-load stability;
+it remains opt-in research only.

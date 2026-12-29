@@ -73,12 +73,29 @@ def render_cap(name,a,b,cap,temp,material,nonlinear=True,diameter_mm=2.5,
     C(E) measured at 1 kHz and ~23C; temperature curves/age not inferred here.
     Rated nominal capacitance is kept at measuring frequency and 25C.
     """
+    sl0_limit=material=="SL0-limit"
+    if sl0_limit: material="SL"
     fit=json.loads(FIT_PATH.read_text())[material]
     fc=np.array(fit['relaxation_Hz'])
     ratios=np.array(fit['ratio_to_fast_C'])
     tau=1/(2*np.pi*fc)
     fref=1e6 if material=='SL' else 1000.
     rs0=fit['series_R_times_fast_C_s']
+    if sl0_limit:
+        # Vishay D-series SL0, doc 28549: DF max at 1 MHz, 0.001
+        # for C>=30pF; below 30pF DF max fraction=1/(400+20*C_pF).
+        # Keep the manufacturer class-1 curve shape as a proxy, scaled
+        # to the actual part-family specification (not typical).
+        from scipy.optimize import brentq
+        limit=.001 if cap>=30e-12 else 1/(400+20*cap*1e12)
+        ss=2j*np.pi*1e6
+        def err(scale):
+            yy=ss*(1+np.sum(scale*ratios/(1+ss*tau)))
+            yn=1/(1/yy+scale*rs0)
+            return yn.real/yn.imag-limit
+        scale=brentq(err,0,100)
+        ratios=ratios*scale
+        rs0*=scale
     s=2j*np.pi*fref
     y0=s*(1+np.sum(ratios/(1+s*tau)))
     yn=1/(1/y0+rs0)

@@ -28,7 +28,7 @@ def excess_noise(r, upper=False):
     # Volts RMS per volt DC per frequency decade, typical/limit from CF table.
     return (0.2 if upper else 0.15)*1e-6 if r<1e5 else (0.4 if upper else 0.32)*1e-6
 
-def render(topology="10p", cards="published", passive="ideal", temp=27., inject=None, input_pair=None):
+def render(topology="10p", cards="published", passive="ideal", temp=27., inject=None, input_pair=None, junction_dtemp_C=None):
     """Return subcircuit (ports ip im out vp vn com trim) and resistor network metadata.
     'cf-c0g-limit' is an explicitly labelled sensitivity corner, not a vintage BOM.
     Coefficients without source measurements are NOT filled with made-up values.
@@ -37,6 +37,8 @@ def render(topology="10p", cards="published", passive="ideal", temp=27., inject=
     ceramic_profiles = {
         "cf-y5p-r700-sl": ("R700", True),
         "cf-y5p-r1400-sl": ("R1400", True),
+        "cf-y5p-r700-sl0-limit": ("R700", True),
+        "cf-y5p-r1400-sl0-limit": ("R1400", True),
         "cf-y5p-r700-sl-linear": ("R700", False),
         "cf-y5p-r1400-sl-linear": ("R1400", False),
     }
@@ -66,6 +68,11 @@ def render(topology="10p", cards="published", passive="ideal", temp=27., inject=
         # characteristic in ngspice. Split the existing room-temperature fit
         # into physical series junctions. CJO/TT still lack measured validation.
         models+="\n.model MZ2361_J D(IS=1.15e-13 N=1 RS=.325 CJO=6p TT=6n EG=1.11 XTI=3)\n.subckt MZ2361_PAIR a k\nDja a midpoint MZ2361_J\nDjb midpoint k MZ2361_J\n.ends MZ2361_PAIR"
+    # Optional temperature offsets from external electrothermal solve.
+    # No thermal constants are silently assumed by the electrical model.
+    offsets = dict(junction_dtemp_C or {})
+    if any(not re.fullmatch(r"Q[1-9]", k) or not math.isfinite(v) for k,v in offsets.items()):
+        raise ValueError("invalid junction temperature offsets")
     # Keep complete original circuit, exposing actual trim terminal.
     parts=[]; resistors={}
     for line in block:
@@ -91,7 +98,7 @@ def render(topology="10p", cards="published", passive="ideal", temp=27., inject=
             # CAPI's published dielectric choices are a provenance lead only.
             # Preserve this circuit's existing C4/C5 values and connectivity.
             parts.extend(render_cap(name,a,b,val(rest[0]),temp,
-                          material if name=="C1" else "SL",nonlinear))
+                          material if name=="C1" else ("SL0-limit" if passive.endswith("sl0-limit") else "SL"),nonlinear))
             continue
         elif name.startswith("C") and passive=="cf-c0g-limit":
             # KEMET leaded C0G 0.15% maximum DF at 1 MHz for <=1000 pF.
@@ -106,6 +113,8 @@ def render(topology="10p", cards="published", passive="ideal", temp=27., inject=
                           f"{name} {midpoint} {b} {cp:.12g}",
                           f"R{name}_leak {midpoint} {b} {ir:.12g}"])
             continue
+        if name.startswith("Q") and name in offsets:
+            line+=f" dtemp={offsets[name]:.12g}"
         parts.append(line)
     return models+"\n.subckt DOA2520 ip im out vp vn com trim\n"+"\n".join(parts)+"\n.ends DOA2520\n",resistors
 
