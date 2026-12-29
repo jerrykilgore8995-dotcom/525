@@ -1,0 +1,98 @@
+[
+  {
+    "resistor": "R1",
+    "ohms": 150000.0,
+    "vdc": 17.404409512698784,
+    "output_excess_uVrms": 0.002809875444607392
+  },
+  {
+    "resistor": "R2",
+    "ohms": 100.0,
+    "vdc": -7.570832849523867e-12,
+    "output_excess_uVrms": 1.1916678236533438e-13
+  },
+  {
+    "resistor": "R3",
+    "ohms": 82000.0,
+    "vdc": 5.170344911760861,
+    "output_excess_uVrms": 0.014008139155472705
+  },
+  {
+    "resistor": "R4",
+    "ohms": 22000.0,
+    "vdc": 1.262229414348699,
+    "output_excess_uVrms": 0.0034222711746133092
+  },
+  {
+    "resistor": "R5",
+    "ohms": 68000.0,
+    "vdc": 3.901436371623241,
+    "output_excess_uVrms": 0.010577929085114603
+  },
+  {
+    "resistor": "R6",
+    "ohms": 3000.0,
+    "vdc": 0.9965530823044908,
+    "output_excess_uVrms": 0.0006209757677127215
+  },
+  {
+    "resistor": "R7",
+    "ohms": 3900.0,
+    "vdc": 1.0424840918547709,
+    "output_excess_uVrms": 0.0006383197865255029
+  },
+  {
+    "resistor": "R8",
+    "ohms": 1000.0,
+    "vdc": 0.41080829472173974,
+    "output_excess_uVrms": 0.00026225744748139645
+  },
+  {
+    "resistor": "R9",
+    "ohms": 56.0,
+    "vdc": 0.2925374027969809,
+    "output_excess_uVrms": 0.00019060664789079777
+  },
+  {
+    "resistor": "R10",
+    "ohms": 800.0,
+    "vdc": 1.3091556083644207e-07,
+    "output_excess_uVrms": 7.45461551669186e-13
+  },
+  {
+    "resistor": "R11",
+    "ohms": 5.6,
+    "vdc": 0.014476273659021877,
+    "output_excess_uVrms": 7.882870027437802e-07
+  },
+  {
+    "resistor": "R12",
+    "ohms": 5.6,
+    "vdc": 0.014541056654553908,
+    "output_excess_uVrms": 5.760302615232038e-07
+  },
+  {
+    "resistor": "R13",
+    "ohms": 56.0,
+    "vdc": 0.2943288064495313,
+    "output_excess_uVrms": 0.0002072929148244971
+  },
+  {
+    "resistor": "R14",
+    "ohms": 1000.0,
+    "vdc": -1.6348020182022083e-07,
+    "output_excess_uVrms": 3.628917763047613e-13
+  },
+  {
+    "resistor": "R15",
+    "ohms": 1000.0,
+    "vdc": 1.0111050770936494,
+    "output_excess_uVrms": 0.0006930380621082062
+  },
+  {
+    "resistor": "R16",
+    "ohms": 47000.0,
+    "vdc": 29.17618988074721,
+    "output_excess_uVrms": 0.0005378986966101735
+  }
+]

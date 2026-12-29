@@ -1,0 +1,61 @@
+.model A525_2N5087 PNP(Is=6.734f Vaf=45.7 Bf=254.1 Ne=1.741 Ise=6.734f
++ Ikf=.1962 Xtb=1.5 Br=2.683 Rc=1.67 Cjc=6.2p Mjc=.301 Vjc=.75 Fc=.5
++ Cje=7.5p Mje=.2861 Vje=.75 Tr=10.1n Tf=467.8p Itf=.17 Vtf=5 Xtf=8 Rb=10)
+.model A525_MATCH_N NPN(Is=5.911f Vaf=62.37 Bf=809.9 Ne=1.358 Ise=5.911f
++ Ikf=14.26m Xtb=1.5 Br=1.287 Rc=1.61 Cjc=4.017p Mjc=.3174 Vjc=.75 Fc=.5
++ Cje=4.973p Mje=.4146 Vje=.75 Tr=4.68n Tf=820.9p Itf=.35 Vtf=4 Xtf=7 Rb=10)
+.model A525_TIS98 NPN(Is=4.872f Xti=3 Eg=1.11 Vaf=100 Bf=9.599k Ne=1.315 Ise=14.65f Ikf=.1434 Xtb=1.5 Br=6.935 Nc=2 Isc=0 Ikr=0 Rc=.7 Cjc=8.866p Mjc=.4312 Vjc=.75 Fc=.5 Cje=10.49p Mje=.4602 Vje=.75 Tr=565p Tf=405.1p Itf=.18 Vtf=3 Xtf=2.5 Rb=10)
+.model A525_2N3053 NPN(IS=71.1f NF=1 BF=260 VAF=113 IKF=.42 ISE=27.3p NE=2 BR=4 NR=1 VAR=20 IKR=.63 RE=.0736 RB=.294 RC=.0294 XTB=1.5 CJE=79.2p VJE=1.1 MJE=.5 CJC=25.5p VJC=.3 MJC=.3 TF=858p TR=596n)
+.model A525_2N4036 PNP(IS=102f NF=1 BF=104 VAF=145 IKF=.6 ISE=126p NE=2 BR=4 NR=1 VAR=28 IKR=.9 RE=.0515 RB=.206 RC=.0206 XTB=1.5 CJE=251p VJE=1.1 MJE=.5 CJC=80.9p VJC=.3 MJC=.3 TF=1.38n TR=961n)
+.model A525_MZ2361 D(Is=1.15e-13 N=2 Rs=.65 Cjo=3p Tt=6n)
+.model MZ2361_J D(IS=1.15e-13 N=1 RS=.325 CJO=6p TT=6n EG=1.11 XTI=3)
+.subckt MZ2361_PAIR a k
+Dja a midpoint MZ2361_J
+Djb midpoint k MZ2361_J
+.ends MZ2361_PAIR
+.subckt DOA2520 ip im out vp vn com trim
+Q1 q1c ip tail A525_MATCH_N
+Q2 q2c im tail A525_MATCH_N
+Q3 q3c q2c front_tail A525_TIS98
+Q4 q4c q1c front_tail A525_TIS98
+Q5 bias_lower sink_ctl q5e A525_TIS98
+Q6 sink_ctl q4c q6e A525_2N5087
+Q7 vp driver_upper q7e A525_2N3053
+Q8 vn bias_lower q8e A525_2N4036
+Q9 driver_upper q3c q9e A525_2N5087
+R1 tail vn 149745
+R2 q1c r2_ac 99.92
+R3 vp q1c 81918
+R4 vp trim 21978
+R5 trim q2c 67932
+R6 vp q3c 2997.6
+R7 vp q4c 3896.88
+R8 vp q6e 999.2
+R9 vp q9e 55.9552
+R10 q9_ac driver_upper 799.36
+R11 q7e out 5.60448
+R12 out q8e 5.60448
+R13 q5e vn 55.9552
+R14 sink_ctl q5_ac 999.2
+R15 sink_ctl vn 999.2
+R16 front_tail sink_ctl 46953
+RC1_esr r2_ac c1_dielectric 0.238732414638
+C1 c1_dielectric q2c 1.00006e-09
+RC1_leak c1_dielectric q2c 100000000000
+RC2_esr q3c c2_dielectric 5.0794130774
+C2 c2_dielectric q9_ac 4.700282e-11
+RC2_leak c2_dielectric q9_ac 100000000000
+RC3_esr q5_ac c3_dielectric 5.0794130774
+C3 c3_dielectric bias_lower 4.700282e-11
+RC3_leak c3_dielectric bias_lower 100000000000
+RC4_esr vp c4_dielectric 6.12134396507
+C4 c4_dielectric q1c 3.900234e-11
+RC4_leak c4_dielectric q1c 100000000000
+RC5_esr im c5_dielectric 23.8732414638
+C5 c5_dielectric bias_lower 1.00006e-11
+RC5_leak c5_dielectric bias_lower 100000000000
+XD1 driver_upper bias_lower MZ2361_PAIR
+XD2 out driver_upper MZ2361_PAIR
+XD3 bias_lower out MZ2361_PAIR
+.ends DOA2520
+

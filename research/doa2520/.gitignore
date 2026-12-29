@@ -1,0 +1,5 @@
+__pycache__/
+evidence*/
+device_evidence/
+smoke*/
+*.log
