@@ -1,0 +1,326 @@
+[
+  {
+    "oversampling": 4,
+    "test_frequency_Hz": 20.0,
+    "target_output_dBu": 4,
+    "peak_AC_flux_T": 0.06576969314394286,
+    "complex_fundamental_error_pct": 2.5538992601905105e-07,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 1.4683916236244996e-05,
+    "core_trial_commit_samples_per_s": 249675.1463083592
+  },
+  {
+    "oversampling": 4,
+    "test_frequency_Hz": 20.0,
+    "target_output_dBu": 18,
+    "peak_AC_flux_T": 0.329629305633273,
+    "complex_fundamental_error_pct": 2.631110992073192e-06,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 2.6608691001357032e-05,
+    "core_trial_commit_samples_per_s": 222131.24299613238
+  },
+  {
+    "oversampling": 4,
+    "test_frequency_Hz": 50.0,
+    "target_output_dBu": 4,
+    "peak_AC_flux_T": 0.026307877257577147,
+    "complex_fundamental_error_pct": 1.9974277409749915e-05,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 1.4564119362857577e-05,
+    "core_trial_commit_samples_per_s": 209794.28920670756
+  },
+  {
+    "oversampling": 4,
+    "test_frequency_Hz": 50.0,
+    "target_output_dBu": 18,
+    "peak_AC_flux_T": 0.1318517222533092,
+    "complex_fundamental_error_pct": 2.3731473288718652e-05,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 1.705036363907053e-05,
+    "core_trial_commit_samples_per_s": 204744.33182660103
+  },
+  {
+    "oversampling": 4,
+    "test_frequency_Hz": 100.0,
+    "target_output_dBu": 4,
+    "peak_AC_flux_T": 0.013153938628788574,
+    "complex_fundamental_error_pct": 9.098972394962791e-05,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 5.1586948019788225e-05,
+    "core_trial_commit_samples_per_s": 197585.36222099295
+  },
+  {
+    "oversampling": 4,
+    "test_frequency_Hz": 100.0,
+    "target_output_dBu": 18,
+    "peak_AC_flux_T": 0.0659258611266546,
+    "complex_fundamental_error_pct": 9.280594783271225e-05,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 2.4170925021278502e-05,
+    "core_trial_commit_samples_per_s": 219906.89147933424
+  },
+  {
+    "oversampling": 4,
+    "test_frequency_Hz": 1002.2727272727273,
+    "target_output_dBu": 4,
+    "peak_AC_flux_T": 0.0013124111103553226,
+    "complex_fundamental_error_pct": 0.0336488627171594,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 5.23964573208889e-05,
+    "core_trial_commit_samples_per_s": 209667.1834421718
+  },
+  {
+    "oversampling": 4,
+    "test_frequency_Hz": 1002.2727272727273,
+    "target_output_dBu": 18,
+    "peak_AC_flux_T": 0.006577636937806809,
+    "complex_fundamental_error_pct": 0.033641992092364834,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 7.738803180154038e-05,
+    "core_trial_commit_samples_per_s": 166497.2176228749
+  },
+  {
+    "oversampling": 4,
+    "test_frequency_Hz": 5040.0,
+    "target_output_dBu": 4,
+    "peak_AC_flux_T": 0.00026099084580929707,
+    "complex_fundamental_error_pct": 1.0595006517763543,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 9.588935163838275e-05,
+    "core_trial_commit_samples_per_s": 192857.70694001042
+  },
+  {
+    "oversampling": 4,
+    "test_frequency_Hz": 5040.0,
+    "target_output_dBu": 18,
+    "peak_AC_flux_T": 0.0013080528001320356,
+    "complex_fundamental_error_pct": 1.0594982956410783,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 0.000449901595673168,
+    "core_trial_commit_samples_per_s": 185183.94614385537
+  },
+  {
+    "oversampling": 4,
+    "test_frequency_Hz": 9800.0,
+    "target_output_dBu": 4,
+    "peak_AC_flux_T": 0.00013422386355906707,
+    "complex_fundamental_error_pct": 4.015218908825397,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 0.0001773229062407974,
+    "core_trial_commit_samples_per_s": 202374.52429223014
+  },
+  {
+    "oversampling": 4,
+    "test_frequency_Hz": 9800.0,
+    "target_output_dBu": 18,
+    "peak_AC_flux_T": 0.0006727128686393326,
+    "complex_fundamental_error_pct": 4.0152165913518,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 0.0008749893265049832,
+    "core_trial_commit_samples_per_s": 225135.41028996615
+  },
+  {
+    "oversampling": 8,
+    "test_frequency_Hz": 20.0,
+    "target_output_dBu": 4,
+    "peak_AC_flux_T": 0.06576969314394286,
+    "complex_fundamental_error_pct": 5.600868812553094e-07,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 1.490382481973359e-05,
+    "core_trial_commit_samples_per_s": 232671.85970072806
+  },
+  {
+    "oversampling": 8,
+    "test_frequency_Hz": 20.0,
+    "target_output_dBu": 18,
+    "peak_AC_flux_T": 0.329629305633273,
+    "complex_fundamental_error_pct": 2.2162343652996414e-06,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 2.619118459037692e-05,
+    "core_trial_commit_samples_per_s": 165935.0926447743
+  },
+  {
+    "oversampling": 8,
+    "test_frequency_Hz": 50.0,
+    "target_output_dBu": 4,
+    "peak_AC_flux_T": 0.026307877257577147,
+    "complex_fundamental_error_pct": 1.7935304536323456e-05,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 1.529295066827161e-05,
+    "core_trial_commit_samples_per_s": 292822.8004878901
+  },
+  {
+    "oversampling": 8,
+    "test_frequency_Hz": 50.0,
+    "target_output_dBu": 18,
+    "peak_AC_flux_T": 0.1318517222533092,
+    "complex_fundamental_error_pct": 1.767298291485562e-05,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 1.761702657991411e-05,
+    "core_trial_commit_samples_per_s": 339967.77196133614
+  },
+  {
+    "oversampling": 8,
+    "test_frequency_Hz": 100.0,
+    "target_output_dBu": 4,
+    "peak_AC_flux_T": 0.013153938628788574,
+    "complex_fundamental_error_pct": 6.926397579094969e-05,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 5.1513268409179044e-05,
+    "core_trial_commit_samples_per_s": 336889.9854214372
+  },
+  {
+    "oversampling": 8,
+    "test_frequency_Hz": 100.0,
+    "target_output_dBu": 18,
+    "peak_AC_flux_T": 0.0659258611266546,
+    "complex_fundamental_error_pct": 2.3411640249338362e-05,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 1.9519338600608944e-05,
+    "core_trial_commit_samples_per_s": 360946.1946670209
+  },
+  {
+    "oversampling": 8,
+    "test_frequency_Hz": 999.4334277620396,
+    "target_output_dBu": 4,
+    "peak_AC_flux_T": 0.001316139551009741,
+    "complex_fundamental_error_pct": 0.008357521219456075,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 4.332763548113982e-05,
+    "core_trial_commit_samples_per_s": 316776.6004963603
+  },
+  {
+    "oversampling": 8,
+    "test_frequency_Hz": 999.4334277620396,
+    "target_output_dBu": 18,
+    "peak_AC_flux_T": 0.0065963234063801226,
+    "complex_fundamental_error_pct": 0.008351848706998408,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 2.3954768548441306e-05,
+    "core_trial_commit_samples_per_s": 348036.290720568
+  },
+  {
+    "oversampling": 8,
+    "test_frequency_Hz": 4969.014084507042,
+    "target_output_dBu": 4,
+    "peak_AC_flux_T": 0.00026471928646371566,
+    "complex_fundamental_error_pct": 0.2578143671325055,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 2.9152355228453398e-05,
+    "core_trial_commit_samples_per_s": 349643.6082550274
+  },
+  {
+    "oversampling": 8,
+    "test_frequency_Hz": 4969.014084507042,
+    "target_output_dBu": 18,
+    "peak_AC_flux_T": 0.0013267392687053507,
+    "complex_fundamental_error_pct": 0.2578131770450726,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 0.00011203810834574195,
+    "core_trial_commit_samples_per_s": 318735.5316616126
+  },
+  {
+    "oversampling": 8,
+    "test_frequency_Hz": 10080.0,
+    "target_output_dBu": 4,
+    "peak_AC_flux_T": 0.00013049542290464853,
+    "complex_fundamental_error_pct": 1.0687339948865637,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 0.0,
+    "core_trial_commit_samples_per_s": 243724.56256709527
+  },
+  {
+    "oversampling": 8,
+    "test_frequency_Hz": 10080.0,
+    "target_output_dBu": 18,
+    "peak_AC_flux_T": 0.0006540264000660178,
+    "complex_fundamental_error_pct": 1.0687328083154692,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 0.0,
+    "core_trial_commit_samples_per_s": 283367.3416529105
+  },
+  {
+    "oversampling": 16,
+    "test_frequency_Hz": 20.0,
+    "target_output_dBu": 4,
+    "peak_AC_flux_T": 0.06576969314394286,
+    "complex_fundamental_error_pct": 6.51097062163804e-07,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 1.4929153827852053e-05,
+    "core_trial_commit_samples_per_s": 435270.52187850216
+  },
+  {
+    "oversampling": 16,
+    "test_frequency_Hz": 20.0,
+    "target_output_dBu": 18,
+    "peak_AC_flux_T": 0.329629305633273,
+    "complex_fundamental_error_pct": 2.320928399635579e-06,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 2.6226905921220753e-05,
+    "core_trial_commit_samples_per_s": 435092.63579140214
+  },
+  {
+    "oversampling": 16,
+    "test_frequency_Hz": 50.0,
+    "target_output_dBu": 4,
+    "peak_AC_flux_T": 0.026307877257577147,
+    "complex_fundamental_error_pct": 1.7441984623302187e-05,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 1.5413846387753124e-05,
+    "core_trial_commit_samples_per_s": 263466.09257240803
+  },
+  {
+    "oversampling": 16,
+    "test_frequency_Hz": 50.0,
+    "target_output_dBu": 18,
+    "peak_AC_flux_T": 0.1318517222533092,
+    "complex_fundamental_error_pct": 1.660597389804738e-05,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 1.764274941538332e-05,
+    "core_trial_commit_samples_per_s": 359563.88661282015
+  },
+  {
+    "oversampling": 16,
+    "test_frequency_Hz": 100.0,
+    "target_output_dBu": 4,
+    "peak_AC_flux_T": 0.013153938628788574,
+    "complex_fundamental_error_pct": 6.67487833521827e-05,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 5.1466125639943746e-05,
+    "core_trial_commit_samples_per_s": 342328.1501008665
+  },
+  {
+    "oversampling": 16,
+    "test_frequency_Hz": 100.0,
+    "target_output_dBu": 18,
+    "peak_AC_flux_T": 0.0659258611266546,
+    "complex_fundamental_error_pct": 1.272457945475677e-05,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 1.7252596298160728e-05,
+    "core_trial_commit_samples_per_s": 343278.4345686193
+  },
+  {
+    "oversampling": 16,
+    "test_frequency_Hz": 999.4334277620396,
+    "target_output_dBu": 4,
+    "peak_AC_flux_T": 0.001316139551009741,
+    "complex_fundamental_error_pct": 0.0020908169159034114,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 4.150775679327893e-05,
+    "core_trial_commit_samples_per_s": 219824.6646748834
+  },
+  {
+    "oversampling": 16,
+    "test_frequency_Hz": 999.4334277620396,
+    "target_output_dBu": 18,
+    "peak_AC_flux_T": 0.0065963234063801226,
+    "complex_fundamental_error_pct": 0.0020858434460007554,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 1.149128386618552e-05,
+    "core_trial_commit_samples_per_s": 364522.7674978884
+  },
+  {
+    "oversampling": 16,
+    "test_frequency_Hz": 5004.255319148936,
+    "target_output_dBu": 4,
+    "peak_AC_flux_T": 0.00026285506613650636,
+    "complex_fundamental_error_pct": 0.06540856607554987,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 1.2940726894697618e-05,
+    "core_trial_commit_samples_per_s": 295355.30687559064
+  },
+  {
+    "oversampling": 16,
+    "test_frequency_Hz": 5004.255319148936,
+    "target_output_dBu": 18,
+    "peak_AC_flux_T": 0.0013173960344186931,
+    "complex_fundamental_error_pct": 0.06540795038259765,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 2.9223366559191124e-05,
+    "core_trial_commit_samples_per_s": 338910.10544111504
+  },
+  {
+    "oversampling": 16,
+    "test_frequency_Hz": 9938.028169014084,
+    "target_output_dBu": 4,
+    "peak_AC_flux_T": 0.00013235964323185783,
+    "complex_fundamental_error_pct": 0.2601247801679461,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 1.4454611270368455e-05,
+    "core_trial_commit_samples_per_s": 319248.48084679455
+  },
+  {
+    "oversampling": 16,
+    "test_frequency_Hz": 9938.028169014084,
+    "target_output_dBu": 18,
+    "peak_AC_flux_T": 0.0006633696343526753,
+    "complex_fundamental_error_pct": 0.26012418402104476,
+    "absolute_harmonic_vector_error_pct_of_ref_fundamental": 5.6520654248104756e-05,
+    "core_trial_commit_samples_per_s": 347036.110617686
+  }
+]

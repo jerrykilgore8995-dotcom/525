@@ -1,3 +1,5 @@
+> **Real-time AP2503 and selected-component EQ checkpoint:** [Circuit and solver validation](REALTIME_CORE_CHECKPOINT.md).
+
 > **User-accepted AP2503 / full 250-setting EQ matrix:** [Accepted EQ checkpoint](ACCEPTED_EQ_CHECKPOINT.md).
 
 > **Latest transformer checkpoint:** [Original winding, magnetic loss and loaded hardware validation](VINTAGE_2503_CHECKPOINT.md).

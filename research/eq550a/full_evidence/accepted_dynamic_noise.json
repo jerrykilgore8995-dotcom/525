@@ -1,0 +1,50 @@
+[
+  {
+    "label": "accepted_600_flat",
+    "load_ohm": 600,
+    "output_noise_uVrms": 20.60045153784197,
+    "output_noise_dBu": -91.50849925609849,
+    "noise_20_20k": true,
+    "status": "complete"
+  },
+  {
+    "label": "accepted_600_mixed",
+    "load_ohm": 600,
+    "output_noise_uVrms": 19.3016725395978,
+    "output_noise_dBu": -92.07413518266911,
+    "noise_20_20k": true,
+    "status": "complete"
+  },
+  {
+    "label": "accepted_600_filter",
+    "load_ohm": 600,
+    "output_noise_uVrms": 20.178485007104115,
+    "output_noise_dBu": -91.688262920883,
+    "noise_20_20k": true,
+    "status": "complete"
+  },
+  {
+    "label": "accepted_10000_flat",
+    "load_ohm": 10000,
+    "output_noise_uVrms": 23.392067975009486,
+    "output_noise_dBu": -90.40466170420783,
+    "noise_20_20k": true,
+    "status": "complete"
+  },
+  {
+    "label": "accepted_10000_mixed",
+    "load_ohm": 10000,
+    "output_noise_uVrms": 21.917394726280016,
+    "output_noise_dBu": -90.97025546559914,
+    "noise_20_20k": true,
+    "status": "complete"
+  },
+  {
+    "label": "accepted_10000_filter",
+    "load_ohm": 10000,
+    "output_noise_uVrms": 22.915369207623826,
+    "output_noise_dBu": -90.5834968721501,
+    "noise_20_20k": true,
+    "status": "complete"
+  }
+]

@@ -1,0 +1,218 @@
+{
+  "selected_matrix": {
+    "cases": 250,
+    "bell_pass_count": 143,
+    "bell_count": 150,
+    "bell_nominal_center_pass_pct": 95.33333333333333,
+    "mean_center_error_pct": 2.457975199539998,
+    "worst_center_error_pct": 8.664958231895682,
+    "max_gain_detent_error_pct": 4.177579828177613,
+    "outliers": [
+      {
+        "label": "mid_0_-6",
+        "status": "complete",
+        "band": "mid",
+        "shelf": false,
+        "nominal_Hz": 400,
+        "gain_target_dB": -6,
+        "gain_at_nominal_dB": -5.977691223918019,
+        "extremum_Hz": 378.18164436786986,
+        "extremum_dB": -5.998874165643514,
+        "phase_at_nominal_deg": 2.4249829658275863,
+        "halfboost_lower_Hz": 156.95344625588044,
+        "halfboost_upper_Hz": 907.6851314301572,
+        "Q_half_dB": 0.5006281361378783
+      },
+      {
+        "label": "mid_0_-4",
+        "status": "complete",
+        "band": "mid",
+        "shelf": false,
+        "nominal_Hz": 400,
+        "gain_target_dB": -4,
+        "gain_at_nominal_dB": -3.965706416941333,
+        "extremum_Hz": 379.7460534025259,
+        "extremum_dB": -3.974251917742251,
+        "phase_at_nominal_deg": 1.2947958777938575,
+        "halfboost_lower_Hz": 140.85095851389013,
+        "halfboost_upper_Hz": 1019.111723116579,
+        "Q_half_dB": 0.4279337292933374
+      },
+      {
+        "label": "mid_0_-2",
+        "status": "complete",
+        "band": "mid",
+        "shelf": false,
+        "nominal_Hz": 400,
+        "gain_target_dB": -2,
+        "gain_at_nominal_dB": -1.9920623153132593,
+        "extremum_Hz": 378.75939312530176,
+        "extremum_dB": -1.994628834765205,
+        "phase_at_nominal_deg": 0.5267240466049551,
+        "halfboost_lower_Hz": 111.23550402315253,
+        "halfboost_upper_Hz": 1282.3406878867272,
+        "Q_half_dB": 0.32092540402607334
+      },
+      {
+        "label": "mid_0_6",
+        "status": "complete",
+        "band": "mid",
+        "shelf": false,
+        "nominal_Hz": 400,
+        "gain_target_dB": 6,
+        "gain_at_nominal_dB": 6.003499025810891,
+        "extremum_Hz": 379.50025728746937,
+        "extremum_dB": 6.021696297256227,
+        "phase_at_nominal_deg": -1.9234027209034876,
+        "halfboost_lower_Hz": 156.10164909690036,
+        "halfboost_upper_Hz": 935.6953273293841,
+        "Q_half_dB": 0.4820939609727923
+      },
+      {
+        "label": "hi_2_2",
+        "status": "complete",
+        "band": "hi",
+        "shelf": false,
+        "nominal_Hz": 10000,
+        "gain_target_dB": 2,
+        "gain_at_nominal_dB": 1.971157109025921,
+        "extremum_Hz": 9475.44226085779,
+        "extremum_dB": 1.9735706008590768,
+        "phase_at_nominal_deg": -0.5577025437146707,
+        "halfboost_lower_Hz": 2791.9560254527332,
+        "halfboost_upper_Hz": 31646.975087590334,
+        "Q_half_dB": 0.3271738875836318
+      },
+      {
+        "label": "hi_2_6",
+        "status": "complete",
+        "band": "hi",
+        "shelf": false,
+        "nominal_Hz": 10000,
+        "gain_target_dB": 6,
+        "gain_at_nominal_dB": 5.923684861911041,
+        "extremum_Hz": 9479.912489701954,
+        "extremum_dB": 5.942016500062778,
+        "phase_at_nominal_deg": -2.3302787702985253,
+        "halfboost_lower_Hz": 3929.4691673579027,
+        "halfboost_upper_Hz": 22749.34084325912,
+        "Q_half_dB": 0.5016298158370563
+      },
+      {
+        "label": "hi_4_-2",
+        "status": "complete",
+        "band": "hi",
+        "shelf": false,
+        "nominal_Hz": 15000,
+        "gain_target_dB": -2,
+        "gain_at_nominal_dB": -2.0526937688306637,
+        "extremum_Hz": 16299.743734784352,
+        "extremum_dB": -2.058030211482361,
+        "phase_at_nominal_deg": 0.17686151860285906,
+        "halfboost_lower_Hz": 4587.760461834216,
+        "halfboost_upper_Hz": 58886.69993402567,
+        "Q_half_dB": 0.30040603464516047
+      }
+    ]
+  },
+  "manufacturer_LF_plot": {
+    "points": 55,
+    "RMS_dB": 0.19527829472366287,
+    "max_abs_dB": 0.5421538532095118,
+    "RMS_pct_of_published_plateau": 1.4645872104274715,
+    "worst_pct_of_published_plateau": 4.066153899071339
+  },
+  "bandpass_candidate": [
+    49.91623176228286,
+    15112.636305117883
+  ],
+  "core_causal": {
+    "cases": 48,
+    "max_relative_field_RMS_error_pct": 0.0007799708082334211,
+    "max_nonlinear_harmonic_vector_error_pct": 0.003389411181292342,
+    "rates": [
+      {
+        "oversampling": 4,
+        "max_complex_fundamental_error_pct": 4.015218908825397
+      },
+      {
+        "oversampling": 8,
+        "max_complex_fundamental_error_pct": 1.0687339948865637
+      },
+      {
+        "oversampling": 16,
+        "max_complex_fundamental_error_pct": 0.2601247801679461
+      }
+    ]
+  },
+  "winding_stream": {
+    "cases": 20,
+    "settled_low_frequency_cases": 8,
+    "max_gain_error_pct": 0.04205192851052253,
+    "max_relative_THD_error_pct_50_1000": 1.7183815428381655,
+    "max_newton_iterations": 3,
+    "min_4x_single_stream_samples_per_s": 549551.5544939195
+  },
+  "native_tones": {
+    "total": 20,
+    "complete": 13
+  },
+  "coupled_native_periodic": [
+    {
+      "target_output_dBu": 4,
+      "status": "converged_periodic_current",
+      "THD_pct": 0.006098039010271978,
+      "output_dBu": 3.999882417697326,
+      "current_relative_residual": 0.0068754297029587205,
+      "harmonics_dBc": {
+        "2": -84.99991525164157,
+        "3": -98.14485459410294,
+        "4": -95.2837002642365,
+        "5": -103.4777340386467,
+        "6": -104.71676283433374,
+        "7": -108.45623568011719,
+        "8": -113.84786203819083,
+        "9": -113.06109900610184,
+        "10": -122.39810468706587,
+        "11": -117.2728087571018,
+        "12": -127.48969988400714,
+        "13": -120.77622688700575,
+        "14": -128.6417132872646,
+        "15": -123.88375693847752,
+        "16": -129.02857442657418,
+        "17": -126.08605402265106,
+        "18": -129.54004572262414,
+        "19": -127.61748954794506,
+        "20": -130.11802543738568
+      }
+    },
+    {
+      "target_output_dBu": 18,
+      "status": "converged_periodic_current",
+      "THD_pct": 0.027490069077878355,
+      "output_dBu": 17.99911699132264,
+      "current_relative_residual": 0.00012726919461878816,
+      "harmonics_dBc": {
+        "2": -71.33618454924373,
+        "3": -90.44817730677406,
+        "4": -91.70045978702227,
+        "5": -101.00061385949067,
+        "6": -97.14635905041209,
+        "7": -105.54433731664402,
+        "8": -101.03243718418135,
+        "9": -108.68993925978053,
+        "10": -104.65816012183701,
+        "11": -111.35952308414956,
+        "12": -107.98951313284945,
+        "13": -113.4672215787879,
+        "14": -111.03542514946602,
+        "15": -115.34689074857658,
+        "16": -113.82878492386537,
+        "17": -117.0048198127909,
+        "18": -116.40783354433421,
+        "19": -118.41413574370783,
+        "20": -118.81026627540786
+      }
+    }
+  ]
+}

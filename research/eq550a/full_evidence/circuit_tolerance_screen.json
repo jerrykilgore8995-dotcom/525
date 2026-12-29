@@ -1,0 +1,1544 @@
+[
+  {
+    "profile": "nominal",
+    "overrides_F": {},
+    "filter_Hz": [
+      59.870403196738756,
+      17382.459041323793
+    ],
+    "filter_nominal_error_pct": [
+      19.740806393477506,
+      15.883060275491957
+    ],
+    "peaks": [
+      {
+        "band": "lo",
+        "nominal_Hz": 50,
+        "gain_dB": 2,
+        "peak_Hz": 52.4905157562008,
+        "peak_dB": 1.9775544048104319,
+        "freq_error_pct": 4.98103151240159
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 50,
+        "gain_dB": 12,
+        "peak_Hz": 53.62156511974941,
+        "peak_dB": 11.860490554956243,
+        "freq_error_pct": 7.2431302394988295
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 50,
+        "gain_dB": -12,
+        "peak_Hz": 53.32864151263811,
+        "peak_dB": -11.881987707159624,
+        "freq_error_pct": 6.657283025276217
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 100,
+        "gain_dB": 2,
+        "peak_Hz": 100.73630003268326,
+        "peak_dB": 1.9773755377024536,
+        "freq_error_pct": 0.7363000326832569
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 100,
+        "gain_dB": 12,
+        "peak_Hz": 102.94294915978176,
+        "peak_dB": 11.856668478538722,
+        "freq_error_pct": 2.9429491597817714
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 100,
+        "gain_dB": -12,
+        "peak_Hz": 102.4045991321229,
+        "peak_dB": -11.882886673214841,
+        "freq_error_pct": 2.4045991321228977
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 200,
+        "gain_dB": 2,
+        "peak_Hz": 202.4873718620684,
+        "peak_dB": 1.977195514204876,
+        "freq_error_pct": 1.2436859310341886
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 200,
+        "gain_dB": 12,
+        "peak_Hz": 207.06211564474884,
+        "peak_dB": 11.84858720722093,
+        "freq_error_pct": 3.531057822374417
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 200,
+        "gain_dB": -12,
+        "peak_Hz": 206.07855783257884,
+        "peak_dB": -11.884869886648744,
+        "freq_error_pct": 3.039278916289412
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 300,
+        "gain_dB": 2,
+        "peak_Hz": 303.3953438516042,
+        "peak_dB": 1.9770500555661918,
+        "freq_error_pct": 1.1317812838680608
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 300,
+        "gain_dB": 12,
+        "peak_Hz": 310.45267730004224,
+        "peak_dB": 11.840544145173567,
+        "freq_error_pct": 3.4842257666807486
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 300,
+        "gain_dB": -12,
+        "peak_Hz": 309.1231613637705,
+        "peak_dB": -11.886848915366613,
+        "freq_error_pct": 3.041053787923498
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 400,
+        "gain_dB": 2,
+        "peak_Hz": 419.53094315143727,
+        "peak_dB": 1.976760543376674,
+        "freq_error_pct": 4.882735787859316
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 400,
+        "gain_dB": 12,
+        "peak_Hz": 429.6339530099828,
+        "peak_dB": 11.83118628761622,
+        "freq_error_pct": 7.408488252495693
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 400,
+        "gain_dB": -12,
+        "peak_Hz": 428.02443460153376,
+        "peak_dB": -11.889050878766739,
+        "freq_error_pct": 7.006108650383447
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 400,
+        "gain_dB": 2,
+        "peak_Hz": 382.80902265317275,
+        "peak_dB": 2.0659333482118,
+        "freq_error_pct": 4.29774433670681
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 400,
+        "gain_dB": 12,
+        "peak_Hz": 386.85038574530574,
+        "peak_dB": 11.680738014841609,
+        "freq_error_pct": 3.2874035636735632
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 400,
+        "gain_dB": -12,
+        "peak_Hz": 386.84749995876916,
+        "peak_dB": -11.854297544074257,
+        "freq_error_pct": 3.2881250103077075
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 800,
+        "gain_dB": 2,
+        "peak_Hz": 779.7853485822884,
+        "peak_dB": 2.0676499038660694,
+        "freq_error_pct": 2.526831427213949
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 800,
+        "gain_dB": 12,
+        "peak_Hz": 788.081312204254,
+        "peak_dB": 11.6685934040338,
+        "freq_error_pct": 1.4898359744682454
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 800,
+        "gain_dB": -12,
+        "peak_Hz": 789.3401368167159,
+        "peak_dB": -11.838763619719657,
+        "freq_error_pct": 1.332482897910514
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 1500,
+        "gain_dB": 2,
+        "peak_Hz": 1474.1579433710995,
+        "peak_dB": 2.0701543784504466,
+        "freq_error_pct": 1.72280377526004
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 1500,
+        "gain_dB": 12,
+        "peak_Hz": 1490.8764965071134,
+        "peak_dB": 11.645182579178481,
+        "freq_error_pct": 0.6082335661924398
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 1500,
+        "gain_dB": -12,
+        "peak_Hz": 1497.5496951425878,
+        "peak_dB": -11.810937022900589,
+        "freq_error_pct": 0.16335365716081407
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 3000,
+        "gain_dB": 2,
+        "peak_Hz": 2933.4302802702787,
+        "peak_dB": 2.0733998919195002,
+        "freq_error_pct": 2.2189906576573826
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 3000,
+        "gain_dB": 12,
+        "peak_Hz": 2977.396630001404,
+        "peak_dB": 11.587309710913132,
+        "freq_error_pct": 0.7534456666198674
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 3000,
+        "gain_dB": -12,
+        "peak_Hz": 3009.6108056696607,
+        "peak_dB": -11.749623697455263,
+        "freq_error_pct": 0.3203601889886887
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 5000,
+        "gain_dB": 2,
+        "peak_Hz": 4782.969224471072,
+        "peak_dB": 2.073860535371857,
+        "freq_error_pct": 4.34061551057855
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 5000,
+        "gain_dB": 12,
+        "peak_Hz": 4893.296955766758,
+        "peak_dB": 11.49870393274,
+        "freq_error_pct": 2.1340608846648346
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 5000,
+        "gain_dB": -12,
+        "peak_Hz": 4987.825505077342,
+        "peak_dB": -11.666340803985577,
+        "freq_error_pct": 0.24348989845315305
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 5000,
+        "gain_dB": 2,
+        "peak_Hz": 4801.601590296699,
+        "peak_dB": 1.973249615747953,
+        "freq_error_pct": 3.9679681940660183
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 5000,
+        "gain_dB": 12,
+        "peak_Hz": 4925.522283043017,
+        "peak_dB": 11.815988630273978,
+        "freq_error_pct": 1.4895543391396648
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 5000,
+        "gain_dB": -12,
+        "peak_Hz": 4911.882944859702,
+        "peak_dB": -11.942326962696825,
+        "freq_error_pct": 1.7623411028059643
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 7000,
+        "gain_dB": 2,
+        "peak_Hz": 6786.080790085235,
+        "peak_dB": 1.9734098382756429,
+        "freq_error_pct": 3.0559887130680696
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 7000,
+        "gain_dB": 12,
+        "peak_Hz": 6970.883518843854,
+        "peak_dB": 11.79509208751574,
+        "freq_error_pct": 0.41594973080207875
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 7000,
+        "gain_dB": -12,
+        "peak_Hz": 6959.578601810741,
+        "peak_dB": -11.970133444740213,
+        "freq_error_pct": 0.5774485455608436
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 10000,
+        "gain_dB": 2,
+        "peak_Hz": 9437.362160749586,
+        "peak_dB": 1.973569025500467,
+        "freq_error_pct": 5.626378392504138
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 10000,
+        "gain_dB": 12,
+        "peak_Hz": 9713.351188921066,
+        "peak_dB": 11.766430379565008,
+        "freq_error_pct": 2.8664881107893447
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 10000,
+        "gain_dB": -12,
+        "peak_Hz": 9712.432581085464,
+        "peak_dB": -12.005564839579392,
+        "freq_error_pct": 2.8756741891453608
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 12500,
+        "gain_dB": 2,
+        "peak_Hz": 12160.245470387681,
+        "peak_dB": 1.9736508105348634,
+        "freq_error_pct": 2.7180362368985467
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 12500,
+        "gain_dB": 12,
+        "peak_Hz": 12542.910369914805,
+        "peak_dB": 11.73612114387629,
+        "freq_error_pct": 0.3432829593184472
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 12500,
+        "gain_dB": -12,
+        "peak_Hz": 12561.051375856856,
+        "peak_dB": -12.039883318540888,
+        "freq_error_pct": 0.4884110068548386
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 15000,
+        "gain_dB": 2,
+        "peak_Hz": 16081.436240149518,
+        "peak_dB": 1.973589922338988,
+        "freq_error_pct": 7.209574934330121
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 15000,
+        "gain_dB": 12,
+        "peak_Hz": 16644.39848307271,
+        "peak_dB": 11.69091561473033,
+        "freq_error_pct": 10.962656553818073
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 15000,
+        "gain_dB": -12,
+        "peak_Hz": 16704.00268029671,
+        "peak_dB": -12.085331317356122,
+        "freq_error_pct": 11.360017868644734
+      }
+    ],
+    "all_center_within5_count": 37,
+    "max_freq_error_pct": 11.360017868644734
+  },
+  {
+    "profile": "C45_alternate_scan",
+    "overrides_F": {
+      "C45": 1.2e-09
+    },
+    "filter_Hz": [
+      59.870403196738756,
+      17382.459041323793
+    ],
+    "filter_nominal_error_pct": [
+      19.740806393477506,
+      15.883060275491957
+    ],
+    "peaks": [
+      {
+        "band": "lo",
+        "nominal_Hz": 50,
+        "gain_dB": 2,
+        "peak_Hz": 52.4905157562008,
+        "peak_dB": 1.9775544048104319,
+        "freq_error_pct": 4.98103151240159
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 50,
+        "gain_dB": 12,
+        "peak_Hz": 53.62156511974941,
+        "peak_dB": 11.860490554956243,
+        "freq_error_pct": 7.2431302394988295
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 50,
+        "gain_dB": -12,
+        "peak_Hz": 53.32864151263811,
+        "peak_dB": -11.881987707159624,
+        "freq_error_pct": 6.657283025276217
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 100,
+        "gain_dB": 2,
+        "peak_Hz": 100.73630003268326,
+        "peak_dB": 1.9773755377024536,
+        "freq_error_pct": 0.7363000326832569
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 100,
+        "gain_dB": 12,
+        "peak_Hz": 102.94294915978176,
+        "peak_dB": 11.856668478538722,
+        "freq_error_pct": 2.9429491597817714
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 100,
+        "gain_dB": -12,
+        "peak_Hz": 102.4045991321229,
+        "peak_dB": -11.882886673214841,
+        "freq_error_pct": 2.4045991321228977
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 200,
+        "gain_dB": 2,
+        "peak_Hz": 202.4873718620684,
+        "peak_dB": 1.977195514204876,
+        "freq_error_pct": 1.2436859310341886
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 200,
+        "gain_dB": 12,
+        "peak_Hz": 207.06211564474884,
+        "peak_dB": 11.84858720722093,
+        "freq_error_pct": 3.531057822374417
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 200,
+        "gain_dB": -12,
+        "peak_Hz": 206.07855783257884,
+        "peak_dB": -11.884869886648744,
+        "freq_error_pct": 3.039278916289412
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 300,
+        "gain_dB": 2,
+        "peak_Hz": 303.3953438516042,
+        "peak_dB": 1.9770500555661918,
+        "freq_error_pct": 1.1317812838680608
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 300,
+        "gain_dB": 12,
+        "peak_Hz": 310.45267730004224,
+        "peak_dB": 11.840544145173567,
+        "freq_error_pct": 3.4842257666807486
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 300,
+        "gain_dB": -12,
+        "peak_Hz": 309.1231613637705,
+        "peak_dB": -11.886848915366613,
+        "freq_error_pct": 3.041053787923498
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 400,
+        "gain_dB": 2,
+        "peak_Hz": 419.53094315143727,
+        "peak_dB": 1.976760543376674,
+        "freq_error_pct": 4.882735787859316
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 400,
+        "gain_dB": 12,
+        "peak_Hz": 429.6339530099828,
+        "peak_dB": 11.83118628761622,
+        "freq_error_pct": 7.408488252495693
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 400,
+        "gain_dB": -12,
+        "peak_Hz": 428.02443460153376,
+        "peak_dB": -11.889050878766739,
+        "freq_error_pct": 7.006108650383447
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 400,
+        "gain_dB": 2,
+        "peak_Hz": 382.80902265317275,
+        "peak_dB": 2.0659333482118,
+        "freq_error_pct": 4.29774433670681
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 400,
+        "gain_dB": 12,
+        "peak_Hz": 386.85038574530574,
+        "peak_dB": 11.680738014841609,
+        "freq_error_pct": 3.2874035636735632
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 400,
+        "gain_dB": -12,
+        "peak_Hz": 386.84749995876916,
+        "peak_dB": -11.854297544074257,
+        "freq_error_pct": 3.2881250103077075
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 800,
+        "gain_dB": 2,
+        "peak_Hz": 779.7853485822884,
+        "peak_dB": 2.0676499038660694,
+        "freq_error_pct": 2.526831427213949
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 800,
+        "gain_dB": 12,
+        "peak_Hz": 788.081312204254,
+        "peak_dB": 11.6685934040338,
+        "freq_error_pct": 1.4898359744682454
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 800,
+        "gain_dB": -12,
+        "peak_Hz": 789.3401368167159,
+        "peak_dB": -11.838763619719657,
+        "freq_error_pct": 1.332482897910514
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 1500,
+        "gain_dB": 2,
+        "peak_Hz": 1474.1579433710995,
+        "peak_dB": 2.0701543784504466,
+        "freq_error_pct": 1.72280377526004
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 1500,
+        "gain_dB": 12,
+        "peak_Hz": 1490.8764965071134,
+        "peak_dB": 11.645182579178481,
+        "freq_error_pct": 0.6082335661924398
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 1500,
+        "gain_dB": -12,
+        "peak_Hz": 1497.5496951425878,
+        "peak_dB": -11.810937022900589,
+        "freq_error_pct": 0.16335365716081407
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 3000,
+        "gain_dB": 2,
+        "peak_Hz": 2933.4302802702787,
+        "peak_dB": 2.0733998919195002,
+        "freq_error_pct": 2.2189906576573826
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 3000,
+        "gain_dB": 12,
+        "peak_Hz": 2977.396630001404,
+        "peak_dB": 11.587309710913132,
+        "freq_error_pct": 0.7534456666198674
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 3000,
+        "gain_dB": -12,
+        "peak_Hz": 3009.6108056696607,
+        "peak_dB": -11.749623697455263,
+        "freq_error_pct": 0.3203601889886887
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 5000,
+        "gain_dB": 2,
+        "peak_Hz": 4782.969224471072,
+        "peak_dB": 2.073860535371857,
+        "freq_error_pct": 4.34061551057855
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 5000,
+        "gain_dB": 12,
+        "peak_Hz": 4893.296955766758,
+        "peak_dB": 11.49870393274,
+        "freq_error_pct": 2.1340608846648346
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 5000,
+        "gain_dB": -12,
+        "peak_Hz": 4987.825505077342,
+        "peak_dB": -11.666340803985577,
+        "freq_error_pct": 0.24348989845315305
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 5000,
+        "gain_dB": 2,
+        "peak_Hz": 4667.420649948873,
+        "peak_dB": 1.9228018886594356,
+        "freq_error_pct": 6.651587001022541
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 5000,
+        "gain_dB": 12,
+        "peak_Hz": 4787.006712826142,
+        "peak_dB": 11.631323922407546,
+        "freq_error_pct": 4.259865743477165
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 5000,
+        "gain_dB": -12,
+        "peak_Hz": 4773.52035219051,
+        "peak_dB": -11.755306486974177,
+        "freq_error_pct": 4.529592956189809
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 7000,
+        "gain_dB": 2,
+        "peak_Hz": 6522.934271142034,
+        "peak_dB": 1.9027152922149924,
+        "freq_error_pct": 6.815224697970946
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 7000,
+        "gain_dB": 12,
+        "peak_Hz": 6698.095844306594,
+        "peak_dB": 11.53660314914623,
+        "freq_error_pct": 4.312916509905806
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 7000,
+        "gain_dB": -12,
+        "peak_Hz": 6686.761264064097,
+        "peak_dB": -11.707154200907326,
+        "freq_error_pct": 4.47483908479861
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 10000,
+        "gain_dB": 2,
+        "peak_Hz": 8940.49486225266,
+        "peak_dB": 1.8763459447779738,
+        "freq_error_pct": 10.595051377473396
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 10000,
+        "gain_dB": 12,
+        "peak_Hz": 9195.433224893899,
+        "peak_dB": 11.41150582703176,
+        "freq_error_pct": 8.045667751061014
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 10000,
+        "gain_dB": -12,
+        "peak_Hz": 9193.491683367089,
+        "peak_dB": -11.64237097743694,
+        "freq_error_pct": 8.065083166329112
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 12500,
+        "gain_dB": 2,
+        "peak_Hz": 11354.975965747335,
+        "peak_dB": 1.849778108320379,
+        "freq_error_pct": 9.160192274021316
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 12500,
+        "gain_dB": 12,
+        "peak_Hz": 11698.360627952126,
+        "peak_dB": 11.284689755631234,
+        "freq_error_pct": 6.413114976382994
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 12500,
+        "gain_dB": -12,
+        "peak_Hz": 11713.366920039585,
+        "peak_dB": -11.575370881201252,
+        "freq_error_pct": 6.293064639683321
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 15000,
+        "gain_dB": 2,
+        "peak_Hz": 14719.94388266995,
+        "peak_dB": 1.812346727856763,
+        "freq_error_pct": 1.8670407822003354
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 15000,
+        "gain_dB": 12,
+        "peak_Hz": 15203.462404265649,
+        "peak_dB": 11.10481340326487,
+        "freq_error_pct": 1.356416028437657
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 15000,
+        "gain_dB": -12,
+        "peak_Hz": 15254.616089310146,
+        "peak_dB": -11.477948040148021,
+        "freq_error_pct": 1.6974405954009786
+      }
+    ],
+    "all_center_within5_count": 33,
+    "max_freq_error_pct": 10.595051377473396
+  },
+  {
+    "profile": "bank_high_10pct",
+    "overrides_F": {
+      "C18": 4.29e-08,
+      "C20": 4.29e-08,
+      "C45": 1.1e-09,
+      "C50": 1.1e-09
+    },
+    "filter_Hz": [
+      59.870403196738756,
+      17382.459041323793
+    ],
+    "filter_nominal_error_pct": [
+      19.740806393477506,
+      15.883060275491957
+    ],
+    "peaks": [
+      {
+        "band": "lo",
+        "nominal_Hz": 50,
+        "gain_dB": 2,
+        "peak_Hz": 51.844667724934965,
+        "peak_dB": 1.9775383953306225,
+        "freq_error_pct": 3.689335449869935
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 50,
+        "gain_dB": 12,
+        "peak_Hz": 52.96189590262554,
+        "peak_dB": 11.860534120452996,
+        "freq_error_pct": 5.9237918052510885
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 50,
+        "gain_dB": -12,
+        "peak_Hz": 52.67265785167637,
+        "peak_dB": -11.881962235555704,
+        "freq_error_pct": 5.345315703352749
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 100,
+        "gain_dB": 2,
+        "peak_Hz": 98.38376345773924,
+        "peak_dB": 1.9773486417427915,
+        "freq_error_pct": 1.6162365422607627
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 100,
+        "gain_dB": 12,
+        "peak_Hz": 100.53805768951017,
+        "peak_dB": 11.856841104912121,
+        "freq_error_pct": 0.538057689510163
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 100,
+        "gain_dB": -12,
+        "peak_Hz": 100.01192122557654,
+        "peak_dB": -11.882825338021519,
+        "freq_error_pct": 0.011921225576538852
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 200,
+        "gain_dB": 2,
+        "peak_Hz": 193.20086726786124,
+        "peak_dB": 1.9771511559930701,
+        "freq_error_pct": 3.3995663660693842
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 200,
+        "gain_dB": 12,
+        "peak_Hz": 197.55798588906612,
+        "peak_dB": 11.849291583940385,
+        "freq_error_pct": 1.2210070554669383
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 200,
+        "gain_dB": -12,
+        "peak_Hz": 196.6100247825405,
+        "peak_dB": -11.884657864171459,
+        "freq_error_pct": 1.6949876087297477
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 300,
+        "gain_dB": 2,
+        "peak_Hz": 283.0132378885922,
+        "peak_dB": 1.97699599923234,
+        "freq_error_pct": 5.662254037135939
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 300,
+        "gain_dB": 12,
+        "peak_Hz": 289.5666273739584,
+        "peak_dB": 11.842123791878862,
+        "freq_error_pct": 3.4777908753471976
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 300,
+        "gain_dB": -12,
+        "peak_Hz": 288.29803811000585,
+        "peak_dB": -11.886405075431412,
+        "freq_error_pct": 3.9006539633313797
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 400,
+        "gain_dB": 2,
+        "peak_Hz": 381.5320617762241,
+        "peak_dB": 1.976712901568618,
+        "freq_error_pct": 4.61698455594397
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 400,
+        "gain_dB": 12,
+        "peak_Hz": 390.64162341885014,
+        "peak_dB": 11.834181800156784,
+        "freq_error_pct": 2.3395941452874602
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 400,
+        "gain_dB": -12,
+        "peak_Hz": 389.10966909914157,
+        "peak_dB": -11.888260247790527,
+        "freq_error_pct": 2.722582725214606
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 400,
+        "gain_dB": 2,
+        "peak_Hz": 382.80902265317275,
+        "peak_dB": 2.0659333482118,
+        "freq_error_pct": 4.29774433670681
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 400,
+        "gain_dB": 12,
+        "peak_Hz": 386.85038574530574,
+        "peak_dB": 11.680738014841609,
+        "freq_error_pct": 3.2874035636735632
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 400,
+        "gain_dB": -12,
+        "peak_Hz": 386.84749995876916,
+        "peak_dB": -11.854297544074257,
+        "freq_error_pct": 3.2881250103077075
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 800,
+        "gain_dB": 2,
+        "peak_Hz": 779.7853485822884,
+        "peak_dB": 2.0676499038660694,
+        "freq_error_pct": 2.526831427213949
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 800,
+        "gain_dB": 12,
+        "peak_Hz": 788.081312204254,
+        "peak_dB": 11.6685934040338,
+        "freq_error_pct": 1.4898359744682454
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 800,
+        "gain_dB": -12,
+        "peak_Hz": 789.3401368167159,
+        "peak_dB": -11.838763619719657,
+        "freq_error_pct": 1.332482897910514
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 1500,
+        "gain_dB": 2,
+        "peak_Hz": 1474.1579433710995,
+        "peak_dB": 2.0701543784504466,
+        "freq_error_pct": 1.72280377526004
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 1500,
+        "gain_dB": 12,
+        "peak_Hz": 1490.8764965071134,
+        "peak_dB": 11.645182579178481,
+        "freq_error_pct": 0.6082335661924398
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 1500,
+        "gain_dB": -12,
+        "peak_Hz": 1497.5496951425878,
+        "peak_dB": -11.810937022900589,
+        "freq_error_pct": 0.16335365716081407
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 3000,
+        "gain_dB": 2,
+        "peak_Hz": 2933.4302802702787,
+        "peak_dB": 2.0733998919195002,
+        "freq_error_pct": 2.2189906576573826
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 3000,
+        "gain_dB": 12,
+        "peak_Hz": 2977.396630001404,
+        "peak_dB": 11.587309710913132,
+        "freq_error_pct": 0.7534456666198674
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 3000,
+        "gain_dB": -12,
+        "peak_Hz": 3009.6108056696607,
+        "peak_dB": -11.749623697455263,
+        "freq_error_pct": 0.3203601889886887
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 5000,
+        "gain_dB": 2,
+        "peak_Hz": 4782.969224471072,
+        "peak_dB": 2.073860535371857,
+        "freq_error_pct": 4.34061551057855
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 5000,
+        "gain_dB": 12,
+        "peak_Hz": 4893.296955766758,
+        "peak_dB": 11.49870393274,
+        "freq_error_pct": 2.1340608846648346
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 5000,
+        "gain_dB": -12,
+        "peak_Hz": 4987.825505077342,
+        "peak_dB": -11.666340803985577,
+        "freq_error_pct": 0.24348989845315305
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 5000,
+        "gain_dB": 2,
+        "peak_Hz": 4665.160711544998,
+        "peak_dB": 1.9732375245668976,
+        "freq_error_pct": 6.696785769100044
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 5000,
+        "gain_dB": 12,
+        "peak_Hz": 4785.1337039295795,
+        "peak_dB": 11.817403890505602,
+        "freq_error_pct": 4.2973259214084125
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 5000,
+        "gain_dB": -12,
+        "peak_Hz": 4771.470178282781,
+        "peak_dB": -11.940367222584428,
+        "freq_error_pct": 4.570596434344387
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 7000,
+        "gain_dB": 2,
+        "peak_Hz": 6516.781103309962,
+        "peak_dB": 1.9733899467610527,
+        "freq_error_pct": 6.90312709557197
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 7000,
+        "gain_dB": 12,
+        "peak_Hz": 6692.977577699005,
+        "peak_dB": 11.797956587704675,
+        "freq_error_pct": 4.386034604299926
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 7000,
+        "gain_dB": -12,
+        "peak_Hz": 6681.083445994444,
+        "peak_dB": -11.966426289392302,
+        "freq_error_pct": 4.555950771507932
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 10000,
+        "gain_dB": 2,
+        "peak_Hz": 8924.727194560592,
+        "peak_dB": 1.973543833473073,
+        "freq_error_pct": 10.752728054394078
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 10000,
+        "gain_dB": 12,
+        "peak_Hz": 9182.183988835122,
+        "peak_dB": 11.772037939099619,
+        "freq_error_pct": 8.17816011164878
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 10000,
+        "gain_dB": -12,
+        "peak_Hz": 9178.613149649842,
+        "peak_dB": -11.998864481634428,
+        "freq_error_pct": 8.213868503501576
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 12500,
+        "gain_dB": 2,
+        "peak_Hz": 11322.87647322121,
+        "peak_dB": 1.9736355088699753,
+        "freq_error_pct": 9.416988214230326
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 12500,
+        "gain_dB": 12,
+        "peak_Hz": 11671.182285049734,
+        "peak_dB": 11.745539353041522,
+        "freq_error_pct": 6.630541719602134
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 12500,
+        "gain_dB": -12,
+        "peak_Hz": 11682.582277753823,
+        "peak_dB": -12.029563284802862,
+        "freq_error_pct": 6.53934177796941
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 15000,
+        "gain_dB": 2,
+        "peak_Hz": 14650.72058386208,
+        "peak_dB": 1.9736387904305275,
+        "freq_error_pct": 2.328529440919469
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 15000,
+        "gain_dB": 12,
+        "peak_Hz": 15143.96756857506,
+        "peak_dB": 11.707616660532494,
+        "freq_error_pct": 0.9597837905004125
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 15000,
+        "gain_dB": -12,
+        "peak_Hz": 15186.608654495938,
+        "peak_dB": -12.069308788806211,
+        "freq_error_pct": 1.2440576966395778
+      }
+    ],
+    "all_center_within5_count": 34,
+    "max_freq_error_pct": 10.752728054394078
+  },
+  {
+    "profile": "physical_candidate",
+    "overrides_F": {
+      "C18": 4.2e-08,
+      "C20": 4.2e-08,
+      "C6": 1.575e-07,
+      "C5": 1.575e-07,
+      "C45": 1.08e-09,
+      "C50": 1.08e-09,
+      "C32": 3e-10,
+      "C47": 3e-10,
+      "C1": 7.68e-06,
+      "C2": 7.68e-07,
+      "C3": 1.15e-08,
+      "C4": 1.15e-09
+    },
+    "filter_Hz": [
+      49.91623176228286,
+      15112.636305117883
+    ],
+    "filter_nominal_error_pct": [
+      0.1675364754342712,
+      0.7509087007858906
+    ],
+    "peaks": [
+      {
+        "band": "lo",
+        "nominal_Hz": 50,
+        "gain_dB": 2,
+        "peak_Hz": 50.787074107243754,
+        "peak_dB": 1.9775132931819073,
+        "freq_error_pct": 1.574148214487514
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 50,
+        "gain_dB": 12,
+        "peak_Hz": 51.88163513092447,
+        "peak_dB": 11.860612648572044,
+        "freq_error_pct": 3.76327026184895
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 50,
+        "gain_dB": -12,
+        "peak_Hz": 51.5978932955696,
+        "peak_dB": -11.881926706544618,
+        "freq_error_pct": 3.1957865911391936
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 100,
+        "gain_dB": 2,
+        "peak_Hz": 98.91679527052983,
+        "peak_dB": 1.9773555628980581,
+        "freq_error_pct": 1.0832047294701663
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 100,
+        "gain_dB": 12,
+        "peak_Hz": 101.08343355073204,
+        "peak_dB": 11.856809148402078,
+        "freq_error_pct": 1.083433550732038
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 100,
+        "gain_dB": -12,
+        "peak_Hz": 100.55381474612807,
+        "peak_dB": -11.882839511680004,
+        "freq_error_pct": 0.5538147461280785
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 200,
+        "gain_dB": 2,
+        "peak_Hz": 195.2675164524664,
+        "peak_dB": 1.9771616404262886,
+        "freq_error_pct": 2.3662417737667973
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 200,
+        "gain_dB": 12,
+        "peak_Hz": 199.67283538864058,
+        "peak_dB": 11.849144202915454,
+        "freq_error_pct": 0.16358230567971033
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 200,
+        "gain_dB": -12,
+        "peak_Hz": 198.7180823691553,
+        "peak_dB": -11.884707027708714,
+        "freq_error_pct": 0.6409588154223544
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 300,
+        "gain_dB": 2,
+        "peak_Hz": 287.4700478962753,
+        "peak_dB": 1.9770084730767863,
+        "freq_error_pct": 4.17665070124158
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 300,
+        "gain_dB": 12,
+        "peak_Hz": 294.13269858589615,
+        "peak_dB": 11.841784857975767,
+        "freq_error_pct": 1.9557671380346142
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 300,
+        "gain_dB": -12,
+        "peak_Hz": 292.8513618147078,
+        "peak_dB": -11.886504101728065,
+        "freq_error_pct": 2.3828793950974037
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 400,
+        "gain_dB": 2,
+        "peak_Hz": 389.67736666823174,
+        "peak_dB": 1.976723767322074,
+        "freq_error_pct": 2.580658332942065
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 400,
+        "gain_dB": 12,
+        "peak_Hz": 398.99733616055283,
+        "peak_dB": 11.833543765841796,
+        "freq_error_pct": 0.2506659598617955
+      },
+      {
+        "band": "lo",
+        "nominal_Hz": 400,
+        "gain_dB": -12,
+        "peak_Hz": 397.4478080559131,
+        "peak_dB": -11.888431347272103,
+        "freq_error_pct": 0.6380479860217281
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 400,
+        "gain_dB": 2,
+        "peak_Hz": 382.80895054937685,
+        "peak_dB": 2.065933772534411,
+        "freq_error_pct": 4.297762362655789
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 400,
+        "gain_dB": 12,
+        "peak_Hz": 386.85032807460425,
+        "peak_dB": 11.680742429553334,
+        "freq_error_pct": 3.287417981348939
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 400,
+        "gain_dB": -12,
+        "peak_Hz": 386.8474937080192,
+        "peak_dB": -11.85429870768246,
+        "freq_error_pct": 3.288126572995198
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 800,
+        "gain_dB": 2,
+        "peak_Hz": 779.7851237813721,
+        "peak_dB": 2.0676501364958355,
+        "freq_error_pct": 2.5268595273284844
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 800,
+        "gain_dB": 12,
+        "peak_Hz": 788.0812072322499,
+        "peak_dB": 11.668595775344556,
+        "freq_error_pct": 1.489849095968765
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 800,
+        "gain_dB": -12,
+        "peak_Hz": 789.3401148635598,
+        "peak_dB": -11.838764254823673,
+        "freq_error_pct": 1.3324856420550146
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 1500,
+        "gain_dB": 2,
+        "peak_Hz": 1474.1570208700857,
+        "peak_dB": 2.070154105267072,
+        "freq_error_pct": 1.722865275327623
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 1500,
+        "gain_dB": 12,
+        "peak_Hz": 1490.8762819019198,
+        "peak_dB": 11.645179587056191,
+        "freq_error_pct": 0.6082478732053476
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 1500,
+        "gain_dB": -12,
+        "peak_Hz": 1497.5495982215166,
+        "peak_dB": -11.810936220832673,
+        "freq_error_pct": 0.16336011856555865
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 3000,
+        "gain_dB": 2,
+        "peak_Hz": 2933.430002091382,
+        "peak_dB": 2.0733984497065663,
+        "freq_error_pct": 2.2189999302872687
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 3000,
+        "gain_dB": 12,
+        "peak_Hz": 2977.398918671998,
+        "peak_dB": 11.587294554721666,
+        "freq_error_pct": 0.753369377600055
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 3000,
+        "gain_dB": -12,
+        "peak_Hz": 3009.6107466980184,
+        "peak_dB": -11.749619551442265,
+        "freq_error_pct": 0.3203582232672808
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 5000,
+        "gain_dB": 2,
+        "peak_Hz": 4782.990144506062,
+        "peak_dB": 2.0738592501192414,
+        "freq_error_pct": 4.340197109878751
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 5000,
+        "gain_dB": 12,
+        "peak_Hz": 4893.317358675692,
+        "peak_dB": 11.498691515258542,
+        "freq_error_pct": 2.1336528264861543
+      },
+      {
+        "band": "mid",
+        "nominal_Hz": 5000,
+        "gain_dB": -12,
+        "peak_Hz": 4987.827892041199,
+        "peak_dB": -11.666337344463045,
+        "freq_error_pct": 0.24344215917601053
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 5000,
+        "gain_dB": 2,
+        "peak_Hz": 4732.397310220418,
+        "peak_dB": 1.9732434693454692,
+        "freq_error_pct": 5.3520537955916385
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 5000,
+        "gain_dB": 12,
+        "peak_Hz": 4854.29382856178,
+        "peak_dB": 11.816706095917652,
+        "freq_error_pct": 2.9141234287643925
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 5000,
+        "gain_dB": -12,
+        "peak_Hz": 4840.648908915809,
+        "peak_dB": -11.94133580012408,
+        "freq_error_pct": 3.187021821683811
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 7000,
+        "gain_dB": 2,
+        "peak_Hz": 6648.705530722823,
+        "peak_dB": 1.9733996825934597,
+        "freq_error_pct": 5.0184924182453905
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 7000,
+        "gain_dB": 12,
+        "peak_Hz": 6829.105048624464,
+        "peak_dB": 11.796554262159361,
+        "freq_error_pct": 2.441356448221943
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 7000,
+        "gain_dB": -12,
+        "peak_Hz": 6817.498277052243,
+        "peak_dB": -11.968255124397047,
+        "freq_error_pct": 2.607167470682248
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 10000,
+        "gain_dB": 2,
+        "peak_Hz": 9173.902943272233,
+        "peak_dB": 1.9735562885823583,
+        "freq_error_pct": 8.26097056727767
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 10000,
+        "gain_dB": 12,
+        "peak_Hz": 9440.298062362139,
+        "peak_dB": 11.769320020345276,
+        "freq_error_pct": 5.59701937637861
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 10000,
+        "gain_dB": -12,
+        "peak_Hz": 9438.00927702461,
+        "peak_dB": -12.002162124423194,
+        "freq_error_pct": 5.6199072297538955
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 12500,
+        "gain_dB": 2,
+        "peak_Hz": 11726.658988487374,
+        "peak_dB": 1.9736438411486148,
+        "freq_error_pct": 6.186728092101013
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 12500,
+        "gain_dB": 12,
+        "peak_Hz": 12091.373247143672,
+        "peak_dB": 11.741007784032718,
+        "freq_error_pct": 3.269014022850625
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 12500,
+        "gain_dB": -12,
+        "peak_Hz": 12105.950676251547,
+        "peak_dB": -12.034609409035056,
+        "freq_error_pct": 3.1523945899876282
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 15000,
+        "gain_dB": 2,
+        "peak_Hz": 14916.202211869777,
+        "peak_dB": 1.9736319219579883,
+        "freq_error_pct": 0.5586519208681584
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 15000,
+        "gain_dB": 12,
+        "peak_Hz": 15422.018590725487,
+        "peak_dB": 11.704533950842688,
+        "freq_error_pct": 2.813457271503239
+      },
+      {
+        "band": "hi",
+        "nominal_Hz": 15000,
+        "gain_dB": -12,
+        "peak_Hz": 15467.69226089149,
+        "peak_dB": -12.072390317204281,
+        "freq_error_pct": 3.1179484059432605
+      }
+    ],
+    "all_center_within5_count": 39,
+    "max_freq_error_pct": 8.26097056727767
+  },
+  {
+    "profile": "filter_tolerance_only",
+    "overrides_F": {
+      "C1": 7.68e-06,
+      "C2": 7.68e-07,
+      "C3": 1.15e-08,
+      "C4": 1.15e-09
+    },
+    "filter_Hz": [
+      49.91623176228286,
+      15112.636305117883
+    ],
+    "filter_nominal_error_pct": [
+      0.1675364754342712,
+      0.7509087007858906
+    ],
+    "peaks": []
+  }
+]
