@@ -28,7 +28,7 @@ def excess_noise(r, upper=False):
     # Volts RMS per volt DC per frequency decade, typical/limit from CF table.
     return (0.2 if upper else 0.15)*1e-6 if r<1e5 else (0.4 if upper else 0.32)*1e-6
 
-def render(topology="10p", cards="published", passive="ideal", temp=27., inject=None):
+def render(topology="10p", cards="published", passive="ideal", temp=27., inject=None, input_pair=None):
     """Return subcircuit (ports ip im out vp vn com trim) and resistor network metadata.
     'cf-c0g-limit' is an explicitly labelled sensitivity corner, not a vintage BOM.
     Coefficients without source measurements are NOT filled with made-up values.
@@ -43,6 +43,14 @@ def render(topology="10p", cards="published", passive="ideal", temp=27., inject=
     elif cards!="legacy": raise ValueError(cards)
     model_names = {"A525_2N5087", "A525_MATCH_N", "A525_TIS98", "A525_2N3053", "A525_2N4036", "A525_MZ2361"}
     models="\n".join(m.group(0) for m in re.finditer(r"(?im)^\.model ([^ ]+) [^\n]*(?:\n\+[^\n]*)*", models) if m.group(1) in model_names)
+    if input_pair is not None:
+        if input_pair != "bc414c-itt-fit" or cards != "published":
+            raise ValueError("input_pair requires published cards and a known candidate")
+        # Opt-in only: documented BC414C-derived diagnostic model. Existing
+        # 9-transistor reference remains unchanged until topology is verified.
+        candidate=(HERE/"checkpoint3/bc414c-candidate.lib").read_text().split(".model BC414C_ITT_FIT ",1)[1].strip()
+        models=re.sub(r"(?im)^\.model A525_MATCH_N [^\n]*(?:\n\+[^\n]*)*",
+                      ".model A525_MATCH_N "+candidate,models)
     if cards=="published":
         # The MZ2361 is a TWO-junction stabistor. A single ideality-factor-2
         # diode fits Vf at one temperature but produces the wrong temperature

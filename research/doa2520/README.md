@@ -52,3 +52,12 @@ Candidate at ±18 V, 25 C, gain 2, 600 ohm load, +17 dBu target:
 ## Checkpoint 02
 
 [Manufacturer-curve fitting, switching, loaded power and stability, independent differential/common-mode fixture, passive stresses](checkpoint2/README.md). Reproducible new diagnostic work; strict gate remains blocked. No default circuit or compressor changes.
+
+### Checkpoint 3 — BC414C input-pair candidate
+
+See [checkpoint3/README.md](checkpoint3/README.md) for the 1972 ITT fit,
+independent checks and 84 loaded circuit simulations. The previous reference
+remains the default. To render the **opt-in diagnostic** card in the nine-BJT
+core, call `render("10p", "published", "cf-c0g-limit", 25,
+input_pair="bc414c-itt-fit")`. This is not an assertion that the nine-BJT
+schematic is identical to the separately documented ten-BJT early revision.

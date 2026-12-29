@@ -1,0 +1,126 @@
+{
+  "source": "ITT 1972 Transistors, printed pp 64\u201365, https://bitsavers.trailing-edge.com/components/itt/_dataBooks/1972_ITT_Transistors.pdf",
+  "target": {
+    "beta_10u": 270,
+    "beta_2m": 500,
+    "vbe_10u": 0.52,
+    "vbe_100u": 0.55,
+    "vbe_2m": 0.62,
+    "vcesat_10m": 0.075,
+    "vcesat_100m": 0.25,
+    "vbesat_100m": 0.9,
+    "hfe": 600,
+    "hie_ohm": 8700,
+    "hoe_S": 6e-05,
+    "hre": 0.0003,
+    "Ccb_F": 2.5e-12,
+    "f_times_hfe_Hz": 250000000.0
+  },
+  "raw_card": "NPN(IS=7.049f XTI=3 EG=1.11 VAF=23.89 BF=493.2 ISE=99.2f NE=1.829 IKF=.1542 XTB=1.5 BR=2.886 ISC=7.371p NC=1.508 IKR=5.426 RC=1.175 CJC=5.5p MJC=.3132 VJC=.4924 FC=.5 CJE=11.5p MJE=.6558 VJE=.5 TR=10n TF=420.3p ITF=1.374 XTF=39.42 VTF=10 RB=10 RE=.05)",
+  "fit_card": "NPN(IS=3.9940458563e-14 XTI=3 EG=1.11 VAF=28.9617717986 BF=1499.99999991 ISE=3.25994997714e-15 NE=1.19391711463 IKF=0.601090684338 XTB=1.5 BR=3.53953081885 ISC=7.371p NC=1.508 IKR=5.426 RC=0.94943457083 CJC=6.51974292206e-12 MJC=.3132 VJC=.4924 FC=.5 CJE=11.5p MJE=.6558 VJE=.5 TR=10n TF=5.21959652397e-10 ITF=1.374 XTF=39.42 VTF=10 RB=10 RE=0.931509040484)",
+  "raw_predictions": {
+    "beta_10u": 377.96777402341945,
+    "beta_2m": 544.1337076978441,
+    "vbe_10u": 0.5449389869207562,
+    "vbe_100u": 0.6041712256134228,
+    "vbe_2m": 0.6816083047840631,
+    "vcesat_10m": 0.08060148410781738,
+    "vcesat_100m": 0.1980249520608964,
+    "vbesat_100m": 0.8588103165980451,
+    "hfe": 549.1287521803193,
+    "hie_ohm": 7175.62364951631,
+    "hoe_S": 7.093121180892117e-05,
+    "hre": 0.00011992808442869091,
+    "Ccb_F": 2.10897885887765e-12,
+    "f_times_hfe_Hz": 294298352.03471386,
+    "NF_30Hz_15kHz_dB": 0.23115010590133062,
+    "noise_10_50Hz_total_uV": 0.037272747539462726,
+    "noise_10_50Hz_excess_over_Rs_uV": 0.008485759319031191
+  },
+  "fit_predictions": {
+    "beta_10u": 267.33106663875236,
+    "beta_2m": 517.9007274435666,
+    "vbe_10u": 0.5010663980664782,
+    "vbe_100u": 0.5603612297720163,
+    "vbe_2m": 0.6392709503213595,
+    "vcesat_10m": 0.07491139032128359,
+    "vcesat_100m": 0.2500779997148143,
+    "vbesat_100m": 0.8986944772306209,
+    "hfe": 581.7073368724116,
+    "hie_ohm": 8053.813393722518,
+    "hoe_S": 6.005980318576447e-05,
+    "hre": 0.0001689821217110497,
+    "Ccb_F": 2.499999978674042e-12,
+    "f_times_hfe_Hz": 249999999.99985746,
+    "NF_30Hz_15kHz_dB": 0.2523773419202516,
+    "noise_10_50Hz_total_uV": 0.037363949400804904,
+    "noise_10_50Hz_excess_over_Rs_uV": 0.008877787838527608
+  },
+  "dc_training": [
+    "beta_10u",
+    "beta_2m",
+    "vbe_10u",
+    "vbe_2m",
+    "vcesat_10m",
+    "vcesat_100m",
+    "hoe_S",
+    "hfe",
+    "vbesat_100m"
+  ],
+  "dynamic_training": [
+    "Ccb_F",
+    "f_times_hfe_Hz"
+  ],
+  "holdout": [
+    "vbe_100u",
+    "hie_ohm",
+    "hre"
+  ],
+  "objective_weighted_rms": 0.6577351473909316,
+  "optimizer": "Both `ftol` and `xtol` termination conditions are satisfied.",
+  "nfev": 41,
+  "noise_sensitivity": [
+    {
+      "RB_ohm": 1,
+      "KF": 0,
+      "NF_30Hz_15kHz_dB": 0.2331131181701249,
+      "noise_10_50Hz_total_uV": 0.03728117268435467,
+      "noise_10_50Hz_excess_over_Rs_uV": 0.008522689645920041
+    },
+    {
+      "RB_ohm": 10,
+      "KF": 0,
+      "NF_30Hz_15kHz_dB": 0.2523773419202516,
+      "noise_10_50Hz_total_uV": 0.037363949400804904,
+      "noise_10_50Hz_excess_over_Rs_uV": 0.008877787838527608
+    },
+    {
+      "RB_ohm": 50,
+      "KF": 0,
+      "NF_30Hz_15kHz_dB": 0.33701344253805327,
+      "noise_10_50Hz_total_uV": 0.03772980647733957,
+      "noise_10_50Hz_excess_over_Rs_uV": 0.010309641065405457
+    },
+    {
+      "RB_ohm": 10,
+      "KF": 1e-16,
+      "NF_30Hz_15kHz_dB": 0.2629371062733591,
+      "noise_10_50Hz_total_uV": 0.041538674630004546,
+      "noise_10_50Hz_excess_over_Rs_uV": 0.020204254306887527
+    },
+    {
+      "RB_ohm": 10,
+      "KF": 1e-15,
+      "NF_30Hz_15kHz_dB": 0.3568370642298089,
+      "noise_10_50Hz_total_uV": 0.06848381171299281,
+      "noise_10_50Hz_excess_over_Rs_uV": 0.05807566503123879
+    }
+  ],
+  "limitations": [
+    "Typical table points only: legacy graph screenshots inaccessible; no invented curve points.",
+    "BC550C-derived CJE, transit charge dependence, temperature coefficients, reverse parameters retained unless listed.",
+    "RB=10 ohm diagnostic assumption; RE fitted to saturation voltage; initial RE=0.05 ohm; no measured flicker parameter. KF=0 nominal means uncharacterized excess noise, not proof of absence.",
+    "Avalanche and electrothermal tracking not validated. ITT limits are not typical values.",
+    "No amplifier target in fit."
+  ]
+}
