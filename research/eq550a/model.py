@@ -118,7 +118,7 @@ def bandpass(enabled):
     lines += ["Xa6 n4 out vp vn com EQ_BUFFER", ".ends EQ_BANDPASS"]
     return "\n".join(lines)+"\n"
 
-def installed_output(coupling_F, high_level=True, load=600, esr_Ohm=None):
+def installed_output(coupling_F, high_level=True, load=600, esr_Ohm=None, leakage_Ohm=None):
     """Schematic-traced 2503 primary R/C branch and series secondary taps.
     C41 value and ESR must be provided by caller; no assumed physical value.
     Pins 2/3/4 = three-winding-section high, 1-section low, common low.
@@ -130,6 +130,9 @@ def installed_output(coupling_F, high_level=True, load=600, esr_Ohm=None):
     cap="C41 drive primary "+str(coupling_F)
     if esr_Ohm is not None:
         cap=f"C41 drive c41r {coupling_F}\nRc41 c41r primary {esr_Ohm}"
+    if leakage_Ohm is not None:
+        if leakage_Ohm<=0:raise ValueError("invalid coupling leakage")
+        cap+=f"\nRleak41 drive primary {leakage_Ohm}"
     return f"""R104 drive primary 47
 {cap}
 Xtf primary 0 pin2 tap_middle tap_middle pin3 pin3 0 EQ_AP2503

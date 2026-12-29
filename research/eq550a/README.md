@@ -1,3 +1,5 @@
+> **Latest validation:** [Measured-reference comparison, material candidates and noise/THD checks](VALIDATION.md).
+
 > **Current checkpoint:** the full connected 613-759 research circuit is in [TRACE_NOTES.md](TRACE_NOTES.md). Below is the earlier block-level checkpoint preserved for provenance.
 
 # Vintage 550A circuit research — checkpoint 1

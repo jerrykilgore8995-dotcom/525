@@ -55,6 +55,8 @@ class Settings:
     supply_diodes: bool=True
     trim_R: float|None=None
     C41_F: float=500e-6  # diagnostic candidate; exact marking unresolved
+    C41_ESR_Ohm: float|None=None
+    C41_leakage_Ohm: float|None=None
     R27_Ohm: float=R27_SCAN
     MF_neutral_R: float=10e3
     magnetic: MagneticFixture=MagneticFixture(.25,.9999,8.1e-9)
@@ -168,7 +170,7 @@ def render(settings=Settings(), vin_expression="dc 0 ac 1", include_controls=Tru
     if s.trim_R is None:net.append("Rtrimopen trim11 0 1e12")
     elif s.trim_R==0:net.append("Vtrim trim11 0 0")
     else:net.append(f"Rtrim trim11 0 {s.trim_R}")
-    net.append(installed_output(s.C41_F,s.output_high,s.load))
+    net.append(installed_output(s.C41_F,s.output_high,s.load,s.C41_ESR_Ohm,s.C41_leakage_Ohm))
     return "\n".join(net)+"\n"
 
 if __name__=="__main__":

@@ -1,0 +1,47 @@
+[
+  {
+    "label": "high_600",
+    "source_ohm": 150,
+    "load_ohm": 600,
+    "output_uVrms": 20.7948676467362,
+    "output_dBu": -91.42691083908389,
+    "density_1k_nV_sqrtHz": 147.62667064803813,
+    "status": "complete"
+  },
+  {
+    "label": "high_10k",
+    "source_ohm": 150,
+    "load_ohm": 10000,
+    "output_uVrms": 23.446463215732457,
+    "output_dBu": -90.38448723425107,
+    "density_1k_nV_sqrtHz": 166.16529031103212,
+    "status": "complete"
+  },
+  {
+    "label": "low_600",
+    "source_ohm": 150,
+    "load_ohm": 600,
+    "output_uVrms": 7.624654288462856,
+    "output_dBu": -100.14163091012125,
+    "density_1k_nV_sqrtHz": 54.02069382373827,
+    "status": "complete"
+  },
+  {
+    "label": "m6_600",
+    "source_ohm": 150,
+    "load_ohm": 600,
+    "output_uVrms": 20.4422031391283,
+    "output_dBu": -91.5754800568759,
+    "density_1k_nV_sqrtHz": 145.1476451315757,
+    "status": "complete"
+  },
+  {
+    "label": "boost_all12",
+    "source_ohm": 150,
+    "load_ohm": 600,
+    "output_uVrms": 33.106209364575555,
+    "output_dBu": -87.3878449058136,
+    "density_1k_nV_sqrtHz": 438.72557933118014,
+    "status": "complete"
+  }
+]

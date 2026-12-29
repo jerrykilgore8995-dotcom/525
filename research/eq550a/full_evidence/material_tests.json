@@ -1,0 +1,129 @@
+{
+  "parameters": {
+    "effective_area_m2": 0.0002449591875,
+    "estimated_path_m": 0.1,
+    "turns": 286,
+    "low_flux_H_B_slope": 97.98299999999999,
+    "equivalent_joint_gap_m": 8.841251287634119e-05,
+    "eddy_resistance_Ohm": 10010.162612946124
+  },
+  "results": [
+    {
+      "label": "baseline",
+      "status": "complete",
+      "gain_1k_dB": 0.23415563122103134,
+      "relative_30_dB": 0.9610492758916158,
+      "relative_20k_dB": -0.1665802876433113,
+      "max_flat_error_dB": 0.9610492758916158,
+      "phase_30_deg": 21.02658417763448
+    },
+    {
+      "label": "linear_600_250",
+      "status": "complete",
+      "gain_1k_dB": 0.093272645119106,
+      "relative_30_dB": 0.5813220815518954,
+      "relative_20k_dB": -0.1687094120817571,
+      "max_flat_error_dB": 0.6096799310395709,
+      "phase_30_deg": 34.20617655658803
+    },
+    {
+      "label": "m6_linear_600_250",
+      "status": "complete",
+      "gain_1k_dB": 0.08704654260142018,
+      "relative_30_dB": 0.5690508377449306,
+      "relative_20k_dB": -0.16887686951710848,
+      "max_flat_error_dB": 0.5992578856293191,
+      "phase_30_deg": 34.23683586050623
+    },
+    {
+      "label": "m6_material_600_250",
+      "status": "complete",
+      "gain_1k_dB": 0.08702187760291648,
+      "relative_30_dB": 0.5553929102514484,
+      "relative_20k_dB": -0.16884316472214414,
+      "max_flat_error_dB": 0.5840709721271123,
+      "phase_30_deg": 33.8817495549716
+    },
+    {
+      "label": "linear_600_500",
+      "status": "complete",
+      "gain_1k_dB": 0.16228702071896867,
+      "relative_30_dB": 0.8990262328975644,
+      "relative_20k_dB": -0.1674301056275977,
+      "max_flat_error_dB": 0.8990262328975644,
+      "phase_30_deg": 21.18220325206349
+    },
+    {
+      "label": "m6_linear_600_500",
+      "status": "complete",
+      "gain_1k_dB": 0.15649733372384297,
+      "relative_30_dB": 0.8939737771796953,
+      "relative_20k_dB": -0.16760584041100177,
+      "max_flat_error_dB": 0.8939737771796953,
+      "phase_30_deg": 21.216052201796646
+    },
+    {
+      "label": "m6_material_600_500",
+      "status": "complete",
+      "gain_1k_dB": 0.15649008777526854,
+      "relative_30_dB": 0.8789796184732593,
+      "relative_20k_dB": -0.16758931823859166,
+      "max_flat_error_dB": 0.8789796184732593,
+      "phase_30_deg": 21.00777422565762
+    },
+    {
+      "label": "linear_10000_250",
+      "status": "complete",
+      "gain_1k_dB": 1.25336020734051,
+      "relative_30_dB": 2.624454255210638,
+      "relative_20k_dB": -0.13416112838609232,
+      "max_flat_error_dB": 2.624454255210638,
+      "phase_30_deg": 28.323239574264488
+    },
+    {
+      "label": "m6_linear_10000_250",
+      "status": "complete",
+      "gain_1k_dB": 1.2464615515124453,
+      "relative_30_dB": 2.6062260644869064,
+      "relative_20k_dB": -0.13429321412935658,
+      "max_flat_error_dB": 2.6062260644869064,
+      "phase_30_deg": 28.383469104716717
+    },
+    {
+      "label": "m6_material_10000_250",
+      "status": "complete",
+      "gain_1k_dB": 1.2464311807375537,
+      "relative_30_dB": 2.579435752829597,
+      "relative_20k_dB": -0.13425174981717963,
+      "max_flat_error_dB": 2.579435752829597,
+      "phase_30_deg": 27.901938140450042
+    },
+    {
+      "label": "linear_10000_500",
+      "status": "complete",
+      "gain_1k_dB": 1.2567699462994373,
+      "relative_30_dB": 1.6515218822846636,
+      "relative_20k_dB": -0.13237028447983648,
+      "max_flat_error_dB": 1.6515218822846636,
+      "phase_30_deg": 15.63188996888825
+    },
+    {
+      "label": "m6_linear_10000_500",
+      "status": "complete",
+      "gain_1k_dB": 1.2504017018091675,
+      "relative_30_dB": 1.6455408681397845,
+      "relative_20k_dB": -0.13250373944341767,
+      "max_flat_error_dB": 1.6455408681397845,
+      "phase_30_deg": 15.680588328349463
+    },
+    {
+      "label": "m6_material_10000_500",
+      "status": "complete",
+      "gain_1k_dB": 1.2503928699552038,
+      "relative_30_dB": 1.6239863493790576,
+      "relative_20k_dB": -0.13248368061689125,
+      "max_flat_error_dB": 1.6239863493790576,
+      "phase_30_deg": 15.443525953114309
+    }
+  ]
+}

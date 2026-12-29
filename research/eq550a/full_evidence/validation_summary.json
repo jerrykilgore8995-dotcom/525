@@ -1,0 +1,199 @@
+{
+  "all": {
+    "n": 250,
+    "curve_rms_dB": 0.23950163713851863,
+    "curve_worst_dB": 1.452677274414441,
+    "relative_phase_fit_rms_deg": 1.272430753335401,
+    "relative_phase_fit_worst_deg": 10.023335481823656,
+    "Q_error_percent_mean_abs": 4.712018787951048,
+    "Q_error_percent_worst_abs": 14.799592960153895,
+    "center_error_percent_mean_abs": 3.497073472040328,
+    "center_error_percent_worst_abs": 15.188398700525862,
+    "half_db_error_dB_mean_abs": 0.16253384490722067,
+    "half_db_error_dB_worst_abs": 1.1706041492093142
+  },
+  "bell": {
+    "n": 150,
+    "curve_rms_dB": 0.1681550976699769,
+    "curve_worst_dB": 1.452677274414441,
+    "relative_phase_fit_rms_deg": 1.2483798559999761,
+    "relative_phase_fit_worst_deg": 10.023335481823656,
+    "Q_error_percent_mean_abs": 4.712018787951048,
+    "Q_error_percent_worst_abs": 14.799592960153895,
+    "center_error_percent_mean_abs": 3.497073472040328,
+    "center_error_percent_worst_abs": 15.188398700525862
+  },
+  "shelf": {
+    "n": 100,
+    "curve_rms_dB": 0.31778668973303054,
+    "curve_worst_dB": 1.2998277901780604,
+    "relative_phase_fit_rms_deg": 1.3076779640968406,
+    "relative_phase_fit_worst_deg": 9.37715941177646,
+    "half_db_error_dB_mean_abs": 0.16253384490722067,
+    "half_db_error_dB_worst_abs": 1.1706041492093142
+  },
+  "lo_bell": {
+    "n": 50,
+    "curve_rms_dB": 0.17279195939735795,
+    "curve_worst_dB": 1.0937776449239847,
+    "relative_phase_fit_rms_deg": 1.345794575786124,
+    "relative_phase_fit_worst_deg": 8.031629961043587,
+    "Q_error_percent_mean_abs": 4.749840699110425,
+    "Q_error_percent_worst_abs": 9.39749048389238,
+    "center_error_percent_mean_abs": 3.273621770958373,
+    "center_error_percent_worst_abs": 8.5025659111867
+  },
+  "lo_shelf": {
+    "n": 50,
+    "curve_rms_dB": 0.4258314784757399,
+    "curve_worst_dB": 1.2998277901780604,
+    "relative_phase_fit_rms_deg": 1.6970985776462826,
+    "relative_phase_fit_worst_deg": 9.37715941177646,
+    "half_db_error_dB_mean_abs": 0.2533779110904372,
+    "half_db_error_dB_worst_abs": 1.1706041492093142
+  },
+  "mid_bell": {
+    "n": 50,
+    "curve_rms_dB": 0.16854651388666225,
+    "curve_worst_dB": 0.7718466417469028,
+    "relative_phase_fit_rms_deg": 1.2790378716089468,
+    "relative_phase_fit_worst_deg": 7.223715969964051,
+    "Q_error_percent_mean_abs": 4.4352438682618285,
+    "Q_error_percent_worst_abs": 11.813437536732618,
+    "center_error_percent_mean_abs": 3.106859318436782,
+    "center_error_percent_worst_abs": 6.040648927888359
+  },
+  "hi_bell": {
+    "n": 50,
+    "curve_rms_dB": 0.16298288879963252,
+    "curve_worst_dB": 1.452677274414441,
+    "relative_phase_fit_rms_deg": 1.1082670604932119,
+    "relative_phase_fit_worst_deg": 10.023335481823656,
+    "Q_error_percent_mean_abs": 4.950971796480892,
+    "Q_error_percent_worst_abs": 14.799592960153895,
+    "center_error_percent_mean_abs": 4.110739326725831,
+    "center_error_percent_worst_abs": 15.188398700525862
+  },
+  "hi_shelf": {
+    "n": 50,
+    "curve_rms_dB": 0.14368128716753736,
+    "curve_worst_dB": 0.8989553342276295,
+    "relative_phase_fit_rms_deg": 0.7347786968331904,
+    "relative_phase_fit_worst_deg": 4.089495841704817,
+    "half_db_error_dB_mean_abs": 0.07168977872400406,
+    "half_db_error_dB_worst_abs": 0.24976176978449782
+  },
+  "Q_by_boost_and_cut": [
+    {
+      "gain_dB": 2,
+      "ref": 0.348464,
+      "mean": 0.3244889935140474,
+      "min": 0.30729842302200006,
+      "max": 0.3417679769479333,
+      "n": 15
+    },
+    {
+      "gain_dB": -2,
+      "ref": 0.348464,
+      "mean": 0.3152498473034759,
+      "min": 0.2968927463873293,
+      "max": 0.33746350970678207,
+      "n": 15
+    },
+    {
+      "gain_dB": 4,
+      "ref": 0.424816,
+      "mean": 0.4308721965829145,
+      "min": 0.41482391775431426,
+      "max": 0.4457833108739072,
+      "n": 15
+    },
+    {
+      "gain_dB": -4,
+      "ref": 0.424816,
+      "mean": 0.4272616970590085,
+      "min": 0.4125425550165706,
+      "max": 0.44617999195351826,
+      "n": 15
+    },
+    {
+      "gain_dB": 6,
+      "ref": 0.485056,
+      "mean": 0.4994909036782184,
+      "min": 0.4820936345499564,
+      "max": 0.5148031670757093,
+      "n": 15
+    },
+    {
+      "gain_dB": -6,
+      "ref": 0.485056,
+      "mean": 0.4975528903755672,
+      "min": 0.48178662996992905,
+      "max": 0.5167281257025795,
+      "n": 15
+    },
+    {
+      "gain_dB": 9,
+      "ref": 0.545206,
+      "mean": 0.5623009687606635,
+      "min": 0.5480238344206749,
+      "max": 0.5777049247164456,
+      "n": 15
+    },
+    {
+      "gain_dB": -9,
+      "ref": 0.545206,
+      "mean": 0.5681886632594743,
+      "min": 0.5525260029337281,
+      "max": 0.5784137857136137,
+      "n": 15
+    },
+    {
+      "gain_dB": 12,
+      "ref": 0.569104,
+      "mean": 0.6026776968316963,
+      "min": 0.5928428013558384,
+      "max": 0.614239514929551,
+      "n": 15
+    },
+    {
+      "gain_dB": -12,
+      "ref": 0.569104,
+      "mean": 0.6110154614099657,
+      "min": 0.6013396748924752,
+      "max": 0.6225854942434509,
+      "n": 15
+    }
+  ],
+  "reciprocity_aggregate": {
+    "worst": 0.39945020720166546,
+    "rms": 0.05645888682483755
+  },
+  "flat_test": {
+    "600_ohm_relative_dB": {
+      "20": 1.49315576,
+      "30": 0.96104928,
+      "20000": -0.16658029,
+      "50000": -0.6159774
+    },
+    "10000_ohm_relative_dB": {
+      "20": 3.40449357,
+      "30": 1.73697077,
+      "20000": -0.13217867,
+      "50000": -0.4036562
+    }
+  },
+  "bandpass_test": {
+    "relative_50_Hz_dB": -3.99864819,
+    "relative_15000_Hz_dB": -2.33846813,
+    "lower_3dB_Hz": 59.8724915,
+    "upper_3dB_Hz": 17381.5823
+  },
+  "qualification": {
+    "reference_phase": "analytical inferred phase, NOT measured",
+    "default_changed": false,
+    "100Hz_THD": "not settled",
+    "high_frequency_THD": "unqualified residual/timestep, 10k +18 failed",
+    "full_hardware_accuracy": "not established"
+  }
+}
