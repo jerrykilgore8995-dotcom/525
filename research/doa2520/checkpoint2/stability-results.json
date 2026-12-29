@@ -1,0 +1,86 @@
+[
+  {
+    "rails_V": 15,
+    "method": "trap",
+    "maxstep_ns": 5,
+    "tail_ripple_peak_to_peak_V": 3.1143901874086666e-08,
+    "dominant_tail_frequency_Hz": null
+  },
+  {
+    "rails_V": 15,
+    "method": "trap",
+    "maxstep_ns": 2.5,
+    "tail_ripple_peak_to_peak_V": 3.118031936810706e-08,
+    "dominant_tail_frequency_Hz": null
+  },
+  {
+    "rails_V": 15,
+    "method": "trap",
+    "maxstep_ns": 1.25,
+    "tail_ripple_peak_to_peak_V": 3.1184117024740665e-08,
+    "dominant_tail_frequency_Hz": null
+  },
+  {
+    "rails_V": 15,
+    "method": "gear",
+    "maxstep_ns": 5,
+    "tail_ripple_peak_to_peak_V": 3.1182045792665924e-08,
+    "dominant_tail_frequency_Hz": null
+  },
+  {
+    "rails_V": 15,
+    "method": "gear",
+    "maxstep_ns": 2.5,
+    "tail_ripple_peak_to_peak_V": 3.1177302156626396e-08,
+    "dominant_tail_frequency_Hz": null
+  },
+  {
+    "rails_V": 15,
+    "method": "gear",
+    "maxstep_ns": 1.25,
+    "tail_ripple_peak_to_peak_V": 3.118523851652899e-08,
+    "dominant_tail_frequency_Hz": null
+  },
+  {
+    "rails_V": 20,
+    "method": "trap",
+    "maxstep_ns": 5,
+    "tail_ripple_peak_to_peak_V": 0.05509320648344568,
+    "dominant_tail_frequency_Hz": 10555555.555555556
+  },
+  {
+    "rails_V": 20,
+    "method": "trap",
+    "maxstep_ns": 2.5,
+    "tail_ripple_peak_to_peak_V": 0.05509321347133496,
+    "dominant_tail_frequency_Hz": 10555555.555555556
+  },
+  {
+    "rails_V": 20,
+    "method": "trap",
+    "maxstep_ns": 1.25,
+    "tail_ripple_peak_to_peak_V": 0.05509319954411794,
+    "dominant_tail_frequency_Hz": 10555555.555555556
+  },
+  {
+    "rails_V": 20,
+    "method": "gear",
+    "maxstep_ns": 5,
+    "tail_ripple_peak_to_peak_V": 0.05508460496540364,
+    "dominant_tail_frequency_Hz": 10555555.555555556
+  },
+  {
+    "rails_V": 20,
+    "method": "gear",
+    "maxstep_ns": 2.5,
+    "tail_ripple_peak_to_peak_V": 0.05508476727426244,
+    "dominant_tail_frequency_Hz": 10555555.555555556
+  },
+  {
+    "rails_V": 20,
+    "method": "gear",
+    "maxstep_ns": 1.25,
+    "tail_ripple_peak_to_peak_V": 0.055084696052158044,
+    "dominant_tail_frequency_Hz": 10555555.555555556
+  }
+]

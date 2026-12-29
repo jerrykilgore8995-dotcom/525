@@ -48,3 +48,7 @@ Candidate at ±18 V, 25 C, gain 2, 600 ohm load, +17 dBu target:
 3. Identify resistor and capacitor vintages/series; measure voltage coefficients, ESR vs frequency/temperature, dielectric absorption, leakage and voltage-dependent charge. Fit only to data; no arbitrary added harmonics. Establish package thermal coupling and mismatch distribution.
 4. Characterize open-loop and loaded gain/phase, loop stability, input Z/bias currents, output Z, common-mode/supply rejection, slew, overload recovery, multitone IMD, THD/THD+N vs frequency/level/temperature, and noise. Use published fixture and independent real unit data, reserve holdouts. Reject oscillating or nonconvergent tests.
 5. Only after physical reference passes, build real-time form retaining component physics and exact circuit interactions; verify numerical parity and oversampling/alias rejection at 44.1 kHz and CPU at 512. Do not use a generic nonlinear transfer replacement or start the EQ calibration on an unresolved amplifier.
+
+## Checkpoint 02
+
+[Manufacturer-curve fitting, switching, loaded power and stability, independent differential/common-mode fixture, passive stresses](checkpoint2/README.md). Reproducible new diagnostic work; strict gate remains blocked. No default circuit or compressor changes.

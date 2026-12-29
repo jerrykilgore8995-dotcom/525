@@ -1,0 +1,1177 @@
+{
+  "switch_sensitivity": [
+    {
+      "card": "curve_fit_Ceb30pF_TR40ns",
+      "on_voltage_V": -0.09582611141798396,
+      "off_voltage_V": -29.99400707252018,
+      "forward_base_mA": 14.253787983376416,
+      "early_reverse_base_mA": 12.494500637583949,
+      "ton_ns": 73.76517096303296,
+      "toff_ns": 277.41237407368794,
+      "rise_ns": 54.26117996828778,
+      "fall_ns": 62.91262943168932,
+      "storage_approx_ns": 214.4997446419986,
+      "nominal_timing_met": true,
+      "fixture_note": "Approximate loaded datasheet setup, no adjustment of base bias or instrument rise-time compensation. Exact timing limits require matched drive."
+    },
+    {
+      "card": "curve_fit_Ceb30pF_TR80ns",
+      "on_voltage_V": -0.09578621149177928,
+      "off_voltage_V": -29.994007067625883,
+      "forward_base_mA": 14.254829935248708,
+      "early_reverse_base_mA": 12.494829882451286,
+      "ton_ns": 73.75777423650469,
+      "toff_ns": 466.33609980119394,
+      "rise_ns": 54.255313962039324,
+      "fall_ns": 62.9344509573413,
+      "storage_approx_ns": 403.4016488438526,
+      "nominal_timing_met": true,
+      "fixture_note": "Approximate loaded datasheet setup, no adjustment of base bias or instrument rise-time compensation. Exact timing limits require matched drive."
+    },
+    {
+      "card": "curve_fit_Ceb30pF_TR120ns",
+      "on_voltage_V": -0.09574625587617897,
+      "off_voltage_V": -29.994007062663442,
+      "forward_base_mA": 14.255937787179743,
+      "early_reverse_base_mA": 12.494186975816268,
+      "ton_ns": 73.75123723199223,
+      "toff_ns": 655.9967938100225,
+      "rise_ns": 54.25032437385605,
+      "fall_ns": 62.95695475399187,
+      "storage_approx_ns": 593.0398390560307,
+      "nominal_timing_met": true,
+      "fixture_note": "Approximate loaded datasheet setup, no adjustment of base bias or instrument rise-time compensation. Exact timing limits require matched drive."
+    },
+    {
+      "card": "curve_fit_Ceb30pF_TR160ns",
+      "on_voltage_V": -0.09570623704799326,
+      "off_voltage_V": -29.994007057732954,
+      "forward_base_mA": 14.257125872228158,
+      "early_reverse_base_mA": 12.493383399400987,
+      "ton_ns": 73.74527761257048,
+      "toff_ns": 846.3906014985587,
+      "rise_ns": 54.24590553266791,
+      "fall_ns": 62.97872855422974,
+      "storage_approx_ns": 783.4118729443289,
+      "nominal_timing_met": false,
+      "fixture_note": "Approximate loaded datasheet setup, no adjustment of base bias or instrument rise-time compensation. Exact timing limits require matched drive."
+    },
+    {
+      "card": "curve_fit_Ceb60pF_TR40ns",
+      "on_voltage_V": -0.09582609072605769,
+      "off_voltage_V": -29.994007072452057,
+      "forward_base_mA": 14.253801306390715,
+      "early_reverse_base_mA": 12.494570317163722,
+      "ton_ns": 78.43025858645791,
+      "toff_ns": 277.8908587869919,
+      "rise_ns": 54.46973609966399,
+      "fall_ns": 63.32308953238487,
+      "storage_approx_ns": 214.567769254607,
+      "nominal_timing_met": true,
+      "fixture_note": "Approximate loaded datasheet setup, no adjustment of base bias or instrument rise-time compensation. Exact timing limits require matched drive."
+    },
+    {
+      "card": "curve_fit_Ceb60pF_TR80ns",
+      "on_voltage_V": -0.09578602206787319,
+      "off_voltage_V": -29.994007067528933,
+      "forward_base_mA": 14.254992904796389,
+      "early_reverse_base_mA": 12.494740547488362,
+      "ton_ns": 78.4231277752305,
+      "toff_ns": 466.81542385839174,
+      "rise_ns": 54.46468162696803,
+      "fall_ns": 63.34574055122215,
+      "storage_approx_ns": 403.4696833071696,
+      "nominal_timing_met": true,
+      "fixture_note": "Approximate loaded datasheet setup, no adjustment of base bias or instrument rise-time compensation. Exact timing limits require matched drive."
+    },
+    {
+      "card": "curve_fit_Ceb60pF_TR120ns",
+      "on_voltage_V": -0.0957462444541351,
+      "off_voltage_V": -29.99400706258554,
+      "forward_base_mA": 14.2559429572294,
+      "early_reverse_base_mA": 12.49417031521917,
+      "ton_ns": 78.41717046075479,
+      "toff_ns": 656.4771460620565,
+      "rise_ns": 54.460763797596016,
+      "fall_ns": 63.36839270549015,
+      "storage_approx_ns": 593.1087533565664,
+      "nominal_timing_met": true,
+      "fixture_note": "Approximate loaded datasheet setup, no adjustment of base bias or instrument rise-time compensation. Exact timing limits require matched drive."
+    },
+    {
+      "card": "curve_fit_Ceb60pF_TR160ns",
+      "on_voltage_V": -0.095706356117842,
+      "off_voltage_V": -29.994007057657665,
+      "forward_base_mA": 14.257014895186723,
+      "early_reverse_base_mA": 12.493416222088749,
+      "ton_ns": 78.41078987579736,
+      "toff_ns": 846.8714894133882,
+      "rise_ns": 54.456530719881165,
+      "fall_ns": 63.38959322743252,
+      "storage_approx_ns": 783.4818961859556,
+      "nominal_timing_met": false,
+      "fixture_note": "Approximate loaded datasheet setup, no adjustment of base bias or instrument rise-time compensation. Exact timing limits require matched drive."
+    },
+    {
+      "card": "curve_fit_Ceb90pF_TR40ns",
+      "on_voltage_V": -0.09582592627993691,
+      "off_voltage_V": -29.99400707237005,
+      "forward_base_mA": 14.25394181787193,
+      "early_reverse_base_mA": 12.494343801669016,
+      "ton_ns": 83.17645565398158,
+      "toff_ns": 278.3792192769788,
+      "rise_ns": 54.677678729548845,
+      "fall_ns": 63.74402659610045,
+      "storage_approx_ns": 214.63519268087833,
+      "nominal_timing_met": true,
+      "fixture_note": "Approximate loaded datasheet setup, no adjustment of base bias or instrument rise-time compensation. Exact timing limits require matched drive."
+    },
+    {
+      "card": "curve_fit_Ceb90pF_TR80ns",
+      "on_voltage_V": -0.09578606983074395,
+      "off_voltage_V": -29.994007067460434,
+      "forward_base_mA": 14.25494557423228,
+      "early_reverse_base_mA": 12.49488974319482,
+      "ton_ns": 83.17125391901054,
+      "toff_ns": 467.30412651163385,
+      "rise_ns": 54.67523995883298,
+      "fall_ns": 63.76635521405895,
+      "storage_approx_ns": 403.53777129757486,
+      "nominal_timing_met": true,
+      "fixture_note": "Approximate loaded datasheet setup, no adjustment of base bias or instrument rise-time compensation. Exact timing limits require matched drive."
+    },
+    {
+      "card": "curve_fit_Ceb90pF_TR120ns",
+      "on_voltage_V": -0.09574608558535322,
+      "off_voltage_V": -29.994007062513315,
+      "forward_base_mA": 14.256079138890982,
+      "early_reverse_base_mA": 12.494138285566939,
+      "ton_ns": 83.16261744269724,
+      "toff_ns": 656.967347171226,
+      "rise_ns": 54.669135485772586,
+      "fall_ns": 63.78931335338195,
+      "storage_approx_ns": 593.1780338178442,
+      "nominal_timing_met": true,
+      "fixture_note": "Approximate loaded datasheet setup, no adjustment of base bias or instrument rise-time compensation. Exact timing limits require matched drive."
+    },
+    {
+      "card": "curve_fit_Ceb90pF_TR160ns",
+      "on_voltage_V": -0.09570630096650916,
+      "off_voltage_V": -29.994007057580188,
+      "forward_base_mA": 14.257059059798813,
+      "early_reverse_base_mA": 12.493336148172041,
+      "ton_ns": 83.15550275637507,
+      "toff_ns": 847.3624805395896,
+      "rise_ns": 54.66464098765581,
+      "fall_ns": 63.81159102565614,
+      "storage_approx_ns": 783.5508895139335,
+      "nominal_timing_met": false,
+      "fixture_note": "Approximate loaded datasheet setup, no adjustment of base bias or instrument rise-time compensation. Exact timing limits require matched drive."
+    }
+  ],
+  "selected_for_circuit_diagnostic": {
+    "curve_fit_Ceb30pF_TR80ns": "PNP(IS=1.14121518481e-13 NF=1 BF=249.999994939 VAF=145 IKF=0.336528791737 ISE=8.42368131839e-14 NE=1.21327108117 BR=8.59873639575 NR=1 VAR=28 IKR=.9 RE=0.136642803072 RB=0.247064654691 RC=0.251292758555 XTB=1.5 CJE=3.61813613493e-11 VJE=1.1 MJE=.5 CJC=80.9p VJC=.3 MJC=.3 TF=1.38n TR=80n)",
+    "curve_fit_Ceb60pF_TR80ns": "PNP(IS=1.14121518481e-13 NF=1 BF=249.999994939 VAF=145 IKF=0.336528791737 ISE=8.42368131839e-14 NE=1.21327108117 BR=8.59873639575 NR=1 VAR=28 IKR=.9 RE=0.136642803072 RB=0.247064654691 RC=0.251292758555 XTB=1.5 CJE=7.23627226987e-11 VJE=1.1 MJE=.5 CJC=80.9p VJC=.3 MJC=.3 TF=1.38n TR=80n)",
+    "curve_fit_Ceb90pF_TR80ns": "PNP(IS=1.14121518481e-13 NF=1 BF=249.999994939 VAF=145 IKF=0.336528791737 ISE=8.42368131839e-14 NE=1.21327108117 BR=8.59873639575 NR=1 VAR=28 IKR=.9 RE=0.136642803072 RB=0.247064654691 RC=0.251292758555 XTB=1.5 CJE=1.08544084048e-10 VJE=1.1 MJE=.5 CJC=80.9p VJC=.3 MJC=.3 TF=1.38n TR=80n)"
+  },
+  "note": "TR sweep uses approximate switching maximum as a constraint; no typical TR measured. 80ns is a diagnostic corner, not a preferred/qualified device.",
+  "circuit_tests": [
+    {
+      "kind": "circuit",
+      "card": "MCE",
+      "rail_V": 18,
+      "load_Ohm": 600,
+      "level_dBu": 17,
+      "freq_Hz": 1000,
+      "actual_out_dBu": 17.00023168304302,
+      "THD_pct": 0.00045397887385203116,
+      "residual_pct": 9.146566941569027e-09,
+      "K2_dBc": -106.90219591192027,
+      "K3_dBc": -127.05213552204037,
+      "ac_peak_dB": 1.9350351700435855
+    },
+    {
+      "kind": "circuit",
+      "card": "MCE",
+      "rail_V": 18,
+      "load_Ohm": 600,
+      "level_dBu": 17,
+      "freq_Hz": 10000,
+      "actual_out_dBu": 17.000185711571753,
+      "THD_pct": 0.003854107204987027,
+      "residual_pct": 7.166510616376871e-08,
+      "K2_dBc": -88.31197290943348,
+      "K3_dBc": -109.9252424340765,
+      "ac_peak_dB": 1.9350351700435855
+    },
+    {
+      "kind": "circuit",
+      "card": "MCE",
+      "rail_V": 15,
+      "load_Ohm": 75,
+      "level_dBu": 20,
+      "freq_Hz": 1000,
+      "actual_out_dBu": 20.00001069361953,
+      "THD_pct": 0.0010977304805081124,
+      "residual_pct": 6.526276289834816e-05,
+      "K2_dBc": -99.46405447099406,
+      "K3_dBc": -112.432341533021,
+      "ac_peak_dB": 3.0336838209487578
+    },
+    {
+      "kind": "circuit",
+      "card": "MCE",
+      "rail_V": 20,
+      "load_Ohm": 75,
+      "level_dBu": 23.041819653038296,
+      "freq_Hz": 20000,
+      "actual_out_dBu": 23.041790609599207,
+      "THD_pct": 0.015448205552849483,
+      "residual_pct": 0.0008495207924207424,
+      "K2_dBc": -76.37053701175182,
+      "K3_dBc": -91.80016793856952,
+      "ac_peak_dB": 1.7257524411233978
+    },
+    {
+      "kind": "circuit",
+      "card": "curve_fit_Ceb30pF_TR80ns",
+      "rail_V": 18,
+      "load_Ohm": 600,
+      "level_dBu": 17,
+      "freq_Hz": 1000,
+      "actual_out_dBu": 17.00023221989337,
+      "THD_pct": 0.0004548155982617571,
+      "residual_pct": 1.010801725527282e-08,
+      "K2_dBc": -106.88730304733738,
+      "K3_dBc": -126.92091742865351,
+      "ac_peak_dB": 1.9179173016344473
+    },
+    {
+      "kind": "circuit",
+      "card": "curve_fit_Ceb30pF_TR80ns",
+      "rail_V": 18,
+      "load_Ohm": 600,
+      "level_dBu": 17,
+      "freq_Hz": 10000,
+      "actual_out_dBu": 17.000185841058663,
+      "THD_pct": 0.003864074567967019,
+      "residual_pct": 1.8473134133114666e-07,
+      "K2_dBc": -88.29100641174769,
+      "K3_dBc": -109.6824569512686,
+      "ac_peak_dB": 1.9179173016344473
+    },
+    {
+      "kind": "circuit",
+      "card": "curve_fit_Ceb30pF_TR80ns",
+      "rail_V": 15,
+      "load_Ohm": 75,
+      "level_dBu": 20,
+      "freq_Hz": 1000,
+      "actual_out_dBu": 20.00001090210582,
+      "THD_pct": 0.0011105150729424336,
+      "residual_pct": 5.978478643984893e-05,
+      "K2_dBc": -99.37562312046042,
+      "K3_dBc": -111.9755511167925,
+      "ac_peak_dB": 2.8932673526165678
+    },
+    {
+      "kind": "circuit",
+      "card": "curve_fit_Ceb30pF_TR80ns",
+      "rail_V": 20,
+      "load_Ohm": 75,
+      "level_dBu": 23.041819653038296,
+      "freq_Hz": 20000,
+      "actual_out_dBu": 23.04178686968898,
+      "THD_pct": 0.0156294773813457,
+      "residual_pct": 0.0008185448907993197,
+      "K2_dBc": -76.27194166412107,
+      "K3_dBc": -91.42198161034699,
+      "ac_peak_dB": 1.6890208551817074
+    },
+    {
+      "kind": "circuit",
+      "card": "curve_fit_Ceb60pF_TR80ns",
+      "rail_V": 18,
+      "load_Ohm": 600,
+      "level_dBu": 17,
+      "freq_Hz": 1000,
+      "actual_out_dBu": 17.000232220545602,
+      "THD_pct": 0.0004548002596209105,
+      "residual_pct": 1.1646351811556916e-08,
+      "K2_dBc": -106.88759535189286,
+      "K3_dBc": -126.92141660577362,
+      "ac_peak_dB": 1.9206767277151091
+    },
+    {
+      "kind": "circuit",
+      "card": "curve_fit_Ceb60pF_TR80ns",
+      "rail_V": 18,
+      "load_Ohm": 600,
+      "level_dBu": 17,
+      "freq_Hz": 10000,
+      "actual_out_dBu": 17.000185906702463,
+      "THD_pct": 0.003863971143773067,
+      "residual_pct": 1.733947553396837e-07,
+      "K2_dBc": -88.2912340548564,
+      "K3_dBc": -109.68367263462504,
+      "ac_peak_dB": 1.9206767277151091
+    },
+    {
+      "kind": "circuit",
+      "card": "curve_fit_Ceb60pF_TR80ns",
+      "rail_V": 15,
+      "load_Ohm": 75,
+      "level_dBu": 20,
+      "freq_Hz": 1000,
+      "actual_out_dBu": 20.0000109058924,
+      "THD_pct": 0.0011104251772096026,
+      "residual_pct": 5.989952445117815e-05,
+      "K2_dBc": -99.37641056268278,
+      "K3_dBc": -111.976626318465,
+      "ac_peak_dB": 2.9155790649898394
+    },
+    {
+      "kind": "circuit",
+      "card": "curve_fit_Ceb60pF_TR80ns",
+      "rail_V": 20,
+      "load_Ohm": 75,
+      "level_dBu": 23.041819653038296,
+      "freq_Hz": 20000,
+      "actual_out_dBu": 23.041787493424145,
+      "THD_pct": 0.01563072183873146,
+      "residual_pct": 0.0008294389610225881,
+      "K2_dBc": -76.27165106877263,
+      "K3_dBc": -91.4232187078617,
+      "ac_peak_dB": 1.6949456396347413
+    },
+    {
+      "kind": "circuit",
+      "card": "curve_fit_Ceb90pF_TR80ns",
+      "rail_V": 18,
+      "load_Ohm": 600,
+      "level_dBu": 17,
+      "freq_Hz": 1000,
+      "actual_out_dBu": 17.00023222119697,
+      "THD_pct": 0.00045478490668460344,
+      "residual_pct": 1.369496793582741e-08,
+      "K2_dBc": -106.88788798452177,
+      "K3_dBc": -126.92191243593078,
+      "ac_peak_dB": 1.9234344538144001
+    },
+    {
+      "kind": "circuit",
+      "card": "curve_fit_Ceb90pF_TR80ns",
+      "rail_V": 18,
+      "load_Ohm": 600,
+      "level_dBu": 17,
+      "freq_Hz": 10000,
+      "actual_out_dBu": 17.000185972345587,
+      "THD_pct": 0.0038638677016283544,
+      "residual_pct": 1.6070167665755067e-07,
+      "K2_dBc": -88.29146180977739,
+      "K3_dBc": -109.68488596232923,
+      "ac_peak_dB": 1.9234344538144001
+    },
+    {
+      "kind": "circuit",
+      "card": "curve_fit_Ceb90pF_TR80ns",
+      "rail_V": 15,
+      "load_Ohm": 75,
+      "level_dBu": 20,
+      "freq_Hz": 1000,
+      "actual_out_dBu": 20.000010909675254,
+      "THD_pct": 0.0011103352064753434,
+      "residual_pct": 6.0015965919756364e-05,
+      "K2_dBc": -99.37719861085773,
+      "K3_dBc": -111.97770365499734,
+      "ac_peak_dB": 2.9378090845146927
+    },
+    {
+      "kind": "circuit",
+      "card": "curve_fit_Ceb90pF_TR80ns",
+      "rail_V": 20,
+      "load_Ohm": 75,
+      "level_dBu": 23.041819653038296,
+      "freq_Hz": 20000,
+      "actual_out_dBu": 23.041788115372164,
+      "THD_pct": 0.015631924540716314,
+      "residual_pct": 0.000841235246697765,
+      "K2_dBc": -76.27139281584691,
+      "K3_dBc": -91.42446800188091,
+      "ac_peak_dB": 1.7008633001299653
+    }
+  ],
+  "selected_device_audit": [
+    {
+      "card": "curve_fit_Ceb30pF_TR80ns",
+      "dc": [
+        {
+          "Vce_V": 2,
+          "Ic_mA": 0.1,
+          "Vbe_V": 0.5372086928207225,
+          "beta": 41.30194146723562
+        },
+        {
+          "Vce_V": 2,
+          "Ic_mA": 1.0,
+          "Vbe_V": 0.5966317725553784,
+          "beta": 56.84975185002076
+        },
+        {
+          "Vce_V": 2,
+          "Ic_mA": 5.0,
+          "Vbe_V": 0.6389033475619482,
+          "beta": 69.25778281498317
+        },
+        {
+          "Vce_V": 2,
+          "Ic_mA": 10.0,
+          "Vbe_V": 0.6578187729341393,
+          "beta": 74.39410751055729
+        },
+        {
+          "Vce_V": 2,
+          "Ic_mA": 20.0,
+          "Vbe_V": 0.6778035369538379,
+          "beta": 78.65309274732826
+        },
+        {
+          "Vce_V": 2,
+          "Ic_mA": 50.0,
+          "Vbe_V": 0.7077232942685782,
+          "beta": 80.95146815766068
+        },
+        {
+          "Vce_V": 2,
+          "Ic_mA": 100.0,
+          "Vbe_V": 0.7358203062697152,
+          "beta": 77.90925107190805
+        },
+        {
+          "Vce_V": 2,
+          "Ic_mA": 150.0,
+          "Vbe_V": 0.7562066459295025,
+          "beta": 73.45486611403938
+        },
+        {
+          "Vce_V": 2,
+          "Ic_mA": 200.0,
+          "Vbe_V": 0.7733218007738323,
+          "beta": 69.02754056644518
+        },
+        {
+          "Vce_V": 2,
+          "Ic_mA": 500.0,
+          "Vbe_V": 0.852220952351942,
+          "beta": 49.699388656523986
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 0.1,
+          "Vbe_V": 0.5358145881373653,
+          "beta": 43.26019782428664
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 1.0,
+          "Vbe_V": 0.5952305310804802,
+          "beta": 59.595878063414965
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 5.0,
+          "Vbe_V": 0.6374824664105002,
+          "beta": 72.68740177878922
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 10.0,
+          "Vbe_V": 0.6563756576866251,
+          "beta": 78.1536005236256
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 20.0,
+          "Vbe_V": 0.6763190787716672,
+          "beta": 82.76155559906306
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 50.0,
+          "Vbe_V": 0.70612710826914,
+          "beta": 85.52231121408425
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 100.0,
+          "Vbe_V": 0.7340669214667201,
+          "beta": 82.74594043172058
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 150.0,
+          "Vbe_V": 0.754320689316587,
+          "beta": 78.34372749775561
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 200.0,
+          "Vbe_V": 0.7713200453598936,
+          "beta": 73.87541219031439
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 500.0,
+          "Vbe_V": 0.8496718827103682,
+          "beta": 53.84718245027108
+        }
+      ],
+      "capacitance": [
+        {
+          "junction": "Ccb",
+          "bias_V": 0.5,
+          "pF": 60.11221818447504
+        },
+        {
+          "junction": "Ccb",
+          "bias_V": 1,
+          "pF": 52.01277320715349
+        },
+        {
+          "junction": "Ccb",
+          "bias_V": 2,
+          "pF": 43.85871831192852
+        },
+        {
+          "junction": "Ccb",
+          "bias_V": 5,
+          "pF": 34.1585076390407
+        },
+        {
+          "junction": "Ccb",
+          "bias_V": 10,
+          "pF": 27.990312059191655
+        },
+        {
+          "junction": "Ccb",
+          "bias_V": 20,
+          "pF": 22.83759972244229
+        },
+        {
+          "junction": "Ccb",
+          "bias_V": 30,
+          "pF": 20.252572818956686
+        },
+        {
+          "junction": "Ceb",
+          "bias_V": 0.1,
+          "pF": 34.61056714810641
+        },
+        {
+          "junction": "Ceb",
+          "bias_V": 0.5,
+          "pF": 29.977216223872148
+        },
+        {
+          "junction": "Ceb",
+          "bias_V": 1,
+          "pF": 26.168495900811607
+        },
+        {
+          "junction": "Ceb",
+          "bias_V": 2,
+          "pF": 21.540009098164408
+        },
+        {
+          "junction": "Ceb",
+          "bias_V": 4,
+          "pF": 16.794736895047347
+        },
+        {
+          "junction": "Ceb",
+          "bias_V": 5,
+          "pF": 15.356823614538023
+        }
+      ],
+      "hf": [
+        {
+          "Ic_mA": 1,
+          "hfe20MHz": 2.284033174807638,
+          "fT_MHz": 46.77351412871964
+        },
+        {
+          "Ic_mA": 10,
+          "hfe20MHz": 4.921847703998822,
+          "fT_MHz": 99.9999999999995
+        },
+        {
+          "Ic_mA": 50,
+          "hfe20MHz": 5.510646377392861,
+          "fT_MHz": 112.20184543019579
+        },
+        {
+          "Ic_mA": 150,
+          "hfe20MHz": 5.621218526623628,
+          "fT_MHz": 114.8153621496877
+        }
+      ],
+      "saturation": [
+        {
+          "Ic_mA": 1,
+          "Vce_sat_V": 0.0268663795312892,
+          "Vbe_sat_V": 0.6102421640429363
+        },
+        {
+          "Ic_mA": 10,
+          "Vce_sat_V": 0.03020175024017552,
+          "Vbe_sat_V": 0.6726517040389991
+        },
+        {
+          "Ic_mA": 50,
+          "Vce_sat_V": 0.0491582732573759,
+          "Vbe_sat_V": 0.7243342076062478
+        },
+        {
+          "Ic_mA": 150,
+          "Vce_sat_V": 0.09532378468770947,
+          "Vbe_sat_V": 0.7754909345342725
+        },
+        {
+          "Ic_mA": 500,
+          "Vce_sat_V": 0.2494829798528726,
+          "Vbe_sat_V": 0.878690146656083
+        }
+      ],
+      "checks": {
+        "Motorola_beta_0p1mA": true,
+        "Motorola_beta_150mA_10V": true,
+        "Motorola_beta_150mA_2V": true,
+        "Motorola_beta_500mA": true,
+        "Motorola_Vce_sat": true,
+        "Motorola_Vbe_sat": true,
+        "Motorola_hfe20MHz": true,
+        "SGS_Vbe_150mA": true,
+        "SGS_Ceb_0p5V": true,
+        "MicroElectronics_Ccb_10V": true,
+        "MicroElectronics_fT_50mA": true
+      },
+      "passed": 11,
+      "count": 11,
+      "warning": "Limits from three manufacturers do not identify a specific vintage API transistor; passing them is not correlation. Very small junction capacitance is not validated by a maximum."
+    },
+    {
+      "card": "curve_fit_Ceb60pF_TR80ns",
+      "dc": [
+        {
+          "Vce_V": 2,
+          "Ic_mA": 0.1,
+          "Vbe_V": 0.5372086928207225,
+          "beta": 41.30194146723562
+        },
+        {
+          "Vce_V": 2,
+          "Ic_mA": 1.0,
+          "Vbe_V": 0.5966317725553784,
+          "beta": 56.84975185002076
+        },
+        {
+          "Vce_V": 2,
+          "Ic_mA": 5.0,
+          "Vbe_V": 0.6389033475619482,
+          "beta": 69.25778281498317
+        },
+        {
+          "Vce_V": 2,
+          "Ic_mA": 10.0,
+          "Vbe_V": 0.6578187729341393,
+          "beta": 74.39410751055729
+        },
+        {
+          "Vce_V": 2,
+          "Ic_mA": 20.0,
+          "Vbe_V": 0.6778035369538379,
+          "beta": 78.65309274732826
+        },
+        {
+          "Vce_V": 2,
+          "Ic_mA": 50.0,
+          "Vbe_V": 0.7077232942685782,
+          "beta": 80.95146815766068
+        },
+        {
+          "Vce_V": 2,
+          "Ic_mA": 100.0,
+          "Vbe_V": 0.7358203062697152,
+          "beta": 77.90925107190805
+        },
+        {
+          "Vce_V": 2,
+          "Ic_mA": 150.0,
+          "Vbe_V": 0.7562066459295025,
+          "beta": 73.45486611403938
+        },
+        {
+          "Vce_V": 2,
+          "Ic_mA": 200.0,
+          "Vbe_V": 0.7733218007738323,
+          "beta": 69.02754056644518
+        },
+        {
+          "Vce_V": 2,
+          "Ic_mA": 500.0,
+          "Vbe_V": 0.852220952351942,
+          "beta": 49.699388656523986
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 0.1,
+          "Vbe_V": 0.5358145881373653,
+          "beta": 43.26019782428664
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 1.0,
+          "Vbe_V": 0.5952305310804802,
+          "beta": 59.595878063414965
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 5.0,
+          "Vbe_V": 0.6374824664105002,
+          "beta": 72.68740177878922
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 10.0,
+          "Vbe_V": 0.6563756576866251,
+          "beta": 78.1536005236256
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 20.0,
+          "Vbe_V": 0.6763190787716672,
+          "beta": 82.76155559906306
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 50.0,
+          "Vbe_V": 0.70612710826914,
+          "beta": 85.52231121408425
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 100.0,
+          "Vbe_V": 0.7340669214667201,
+          "beta": 82.74594043172058
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 150.0,
+          "Vbe_V": 0.754320689316587,
+          "beta": 78.34372749775561
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 200.0,
+          "Vbe_V": 0.7713200453598936,
+          "beta": 73.87541219031439
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 500.0,
+          "Vbe_V": 0.8496718827103682,
+          "beta": 53.84718245027108
+        }
+      ],
+      "capacitance": [
+        {
+          "junction": "Ccb",
+          "bias_V": 0.5,
+          "pF": 60.11221818447504
+        },
+        {
+          "junction": "Ccb",
+          "bias_V": 1,
+          "pF": 52.01277320715349
+        },
+        {
+          "junction": "Ccb",
+          "bias_V": 2,
+          "pF": 43.85871831192852
+        },
+        {
+          "junction": "Ccb",
+          "bias_V": 5,
+          "pF": 34.1585076390407
+        },
+        {
+          "junction": "Ccb",
+          "bias_V": 10,
+          "pF": 27.990312059191655
+        },
+        {
+          "junction": "Ccb",
+          "bias_V": 20,
+          "pF": 22.83759972244229
+        },
+        {
+          "junction": "Ccb",
+          "bias_V": 30,
+          "pF": 20.252572818956686
+        },
+        {
+          "junction": "Ceb",
+          "bias_V": 0.1,
+          "pF": 69.22113285033151
+        },
+        {
+          "junction": "Ceb",
+          "bias_V": 0.5,
+          "pF": 59.95443150835172
+        },
+        {
+          "junction": "Ceb",
+          "bias_V": 1,
+          "pF": 52.33699117674199
+        },
+        {
+          "junction": "Ceb",
+          "bias_V": 2,
+          "pF": 43.08001784785117
+        },
+        {
+          "junction": "Ceb",
+          "bias_V": 4,
+          "pF": 33.58947362493312
+        },
+        {
+          "junction": "Ceb",
+          "bias_V": 5,
+          "pF": 30.713647102814914
+        }
+      ],
+      "hf": [
+        {
+          "Ic_mA": 1,
+          "hfe20MHz": 1.6411760690923953,
+          "fT_MHz": 33.11311214825898
+        },
+        {
+          "Ic_mA": 10,
+          "hfe20MHz": 4.509902124997184,
+          "fT_MHz": 91.20108393559055
+        },
+        {
+          "Ic_mA": 50,
+          "hfe20MHz": 5.3856764818261516,
+          "fT_MHz": 109.6478196143179
+        },
+        {
+          "Ic_mA": 150,
+          "hfe20MHz": 5.569097976953295,
+          "fT_MHz": 112.20184543019579
+        }
+      ],
+      "saturation": [
+        {
+          "Ic_mA": 1,
+          "Vce_sat_V": 0.0268663795312892,
+          "Vbe_sat_V": 0.6102421640429363
+        },
+        {
+          "Ic_mA": 10,
+          "Vce_sat_V": 0.03020175024017552,
+          "Vbe_sat_V": 0.6726517040389991
+        },
+        {
+          "Ic_mA": 50,
+          "Vce_sat_V": 0.0491582732573759,
+          "Vbe_sat_V": 0.7243342076062478
+        },
+        {
+          "Ic_mA": 150,
+          "Vce_sat_V": 0.09532378468770947,
+          "Vbe_sat_V": 0.7754909345342725
+        },
+        {
+          "Ic_mA": 500,
+          "Vce_sat_V": 0.2494829798528726,
+          "Vbe_sat_V": 0.878690146656083
+        }
+      ],
+      "checks": {
+        "Motorola_beta_0p1mA": true,
+        "Motorola_beta_150mA_10V": true,
+        "Motorola_beta_150mA_2V": true,
+        "Motorola_beta_500mA": true,
+        "Motorola_Vce_sat": true,
+        "Motorola_Vbe_sat": true,
+        "Motorola_hfe20MHz": true,
+        "SGS_Vbe_150mA": true,
+        "SGS_Ceb_0p5V": true,
+        "MicroElectronics_Ccb_10V": true,
+        "MicroElectronics_fT_50mA": true
+      },
+      "passed": 11,
+      "count": 11,
+      "warning": "Limits from three manufacturers do not identify a specific vintage API transistor; passing them is not correlation. Very small junction capacitance is not validated by a maximum."
+    },
+    {
+      "card": "curve_fit_Ceb90pF_TR80ns",
+      "dc": [
+        {
+          "Vce_V": 2,
+          "Ic_mA": 0.1,
+          "Vbe_V": 0.5372086928207225,
+          "beta": 41.30194146723562
+        },
+        {
+          "Vce_V": 2,
+          "Ic_mA": 1.0,
+          "Vbe_V": 0.5966317725553784,
+          "beta": 56.84975185002076
+        },
+        {
+          "Vce_V": 2,
+          "Ic_mA": 5.0,
+          "Vbe_V": 0.6389033475619482,
+          "beta": 69.25778281498317
+        },
+        {
+          "Vce_V": 2,
+          "Ic_mA": 10.0,
+          "Vbe_V": 0.6578187729341393,
+          "beta": 74.39410751055729
+        },
+        {
+          "Vce_V": 2,
+          "Ic_mA": 20.0,
+          "Vbe_V": 0.6778035369538379,
+          "beta": 78.65309274732826
+        },
+        {
+          "Vce_V": 2,
+          "Ic_mA": 50.0,
+          "Vbe_V": 0.7077232942685782,
+          "beta": 80.95146815766068
+        },
+        {
+          "Vce_V": 2,
+          "Ic_mA": 100.0,
+          "Vbe_V": 0.7358203062697152,
+          "beta": 77.90925107190805
+        },
+        {
+          "Vce_V": 2,
+          "Ic_mA": 150.0,
+          "Vbe_V": 0.7562066459295025,
+          "beta": 73.45486611403938
+        },
+        {
+          "Vce_V": 2,
+          "Ic_mA": 200.0,
+          "Vbe_V": 0.7733218007738323,
+          "beta": 69.02754056644518
+        },
+        {
+          "Vce_V": 2,
+          "Ic_mA": 500.0,
+          "Vbe_V": 0.852220952351942,
+          "beta": 49.699388656523986
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 0.1,
+          "Vbe_V": 0.5358145881373653,
+          "beta": 43.26019782428664
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 1.0,
+          "Vbe_V": 0.5952305310804802,
+          "beta": 59.595878063414965
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 5.0,
+          "Vbe_V": 0.6374824664105002,
+          "beta": 72.68740177878922
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 10.0,
+          "Vbe_V": 0.6563756576866251,
+          "beta": 78.1536005236256
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 20.0,
+          "Vbe_V": 0.6763190787716672,
+          "beta": 82.76155559906306
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 50.0,
+          "Vbe_V": 0.70612710826914,
+          "beta": 85.52231121408425
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 100.0,
+          "Vbe_V": 0.7340669214667201,
+          "beta": 82.74594043172058
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 150.0,
+          "Vbe_V": 0.754320689316587,
+          "beta": 78.34372749775561
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 200.0,
+          "Vbe_V": 0.7713200453598936,
+          "beta": 73.87541219031439
+        },
+        {
+          "Vce_V": 10,
+          "Ic_mA": 500.0,
+          "Vbe_V": 0.8496718827103682,
+          "beta": 53.84718245027108
+        }
+      ],
+      "capacitance": [
+        {
+          "junction": "Ccb",
+          "bias_V": 0.5,
+          "pF": 60.11221818447504
+        },
+        {
+          "junction": "Ccb",
+          "bias_V": 1,
+          "pF": 52.01277320715349
+        },
+        {
+          "junction": "Ccb",
+          "bias_V": 2,
+          "pF": 43.85871831192852
+        },
+        {
+          "junction": "Ccb",
+          "bias_V": 5,
+          "pF": 34.1585076390407
+        },
+        {
+          "junction": "Ccb",
+          "bias_V": 10,
+          "pF": 27.990312059191655
+        },
+        {
+          "junction": "Ccb",
+          "bias_V": 20,
+          "pF": 22.83759972244229
+        },
+        {
+          "junction": "Ccb",
+          "bias_V": 30,
+          "pF": 20.252572818956686
+        },
+        {
+          "junction": "Ceb",
+          "bias_V": 0.1,
+          "pF": 103.83169566066542
+        },
+        {
+          "junction": "Ceb",
+          "bias_V": 0.5,
+          "pF": 89.931644913798
+        },
+        {
+          "junction": "Ceb",
+          "bias_V": 1,
+          "pF": 78.50548520269295
+        },
+        {
+          "junction": "Ceb",
+          "bias_V": 2,
+          "pF": 64.62002590040403
+        },
+        {
+          "junction": "Ceb",
+          "bias_V": 4,
+          "pF": 50.38421002435648
+        },
+        {
+          "junction": "Ceb",
+          "bias_V": 5,
+          "pF": 46.07047033844219
+        }
+      ],
+      "hf": [
+        {
+          "Ic_mA": 1,
+          "hfe20MHz": 1.2807083872406089,
+          "fT_MHz": 25.703957827688548
+        },
+        {
+          "Ic_mA": 10,
+          "hfe20MHz": 4.16151989056885,
+          "fT_MHz": 85.11380382023727
+        },
+        {
+          "Ic_mA": 50,
+          "hfe20MHz": 5.266238848010645,
+          "fT_MHz": 107.1519305237601
+        },
+        {
+          "Ic_mA": 150,
+          "hfe20MHz": 5.51793186872268,
+          "fT_MHz": 112.20184543019579
+        }
+      ],
+      "saturation": [
+        {
+          "Ic_mA": 1,
+          "Vce_sat_V": 0.0268663795312892,
+          "Vbe_sat_V": 0.6102421640429363
+        },
+        {
+          "Ic_mA": 10,
+          "Vce_sat_V": 0.03020175024017552,
+          "Vbe_sat_V": 0.6726517040389991
+        },
+        {
+          "Ic_mA": 50,
+          "Vce_sat_V": 0.0491582732573759,
+          "Vbe_sat_V": 0.7243342076062478
+        },
+        {
+          "Ic_mA": 150,
+          "Vce_sat_V": 0.09532378468770947,
+          "Vbe_sat_V": 0.7754909345342725
+        },
+        {
+          "Ic_mA": 500,
+          "Vce_sat_V": 0.2494829798528726,
+          "Vbe_sat_V": 0.878690146656083
+        }
+      ],
+      "checks": {
+        "Motorola_beta_0p1mA": true,
+        "Motorola_beta_150mA_10V": true,
+        "Motorola_beta_150mA_2V": true,
+        "Motorola_beta_500mA": true,
+        "Motorola_Vce_sat": true,
+        "Motorola_Vbe_sat": true,
+        "Motorola_hfe20MHz": true,
+        "SGS_Vbe_150mA": true,
+        "SGS_Ceb_0p5V": true,
+        "MicroElectronics_Ccb_10V": true,
+        "MicroElectronics_fT_50mA": true
+      },
+      "passed": 11,
+      "count": 11,
+      "warning": "Limits from three manufacturers do not identify a specific vintage API transistor; passing them is not correlation. Very small junction capacitance is not validated by a maximum."
+    }
+  ]
+}

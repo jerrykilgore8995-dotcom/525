@@ -3,3 +3,4 @@ evidence*/
 device_evidence/
 smoke*/
 *.log
+*_evidence/
