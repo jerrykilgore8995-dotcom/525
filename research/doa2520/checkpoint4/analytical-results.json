@@ -1,0 +1,353 @@
+{
+  "status": "Calculated/researched without ngspice in this turn. Circuit and component simulations referenced from previous checkpoints.",
+  "reverse_transfer": {
+    "predicted_hre": 0.00016898,
+    "typical_hre": 0.0003,
+    "effective_transcap_pF": 3.1512293894999224,
+    "target_equiv_C_pF_at_same_real_Y12": 5.824563689191252,
+    "required_cap_ratio_to_10V": 2.329825475676501,
+    "ideal_abrupt_junction_ratio": 1.469861839480328,
+    "note": "Terminal transadmittance includes circuit series resistance and charge coupling. These numbers are sensitivity arithmetic from prior ngspice Y matrix, not new simulated results."
+  },
+  "hardware_comparison": {
+    "output_Vrms": 5.486579828977068,
+    "hardware_THDN_pct": 0.0032,
+    "hardware_residual_uVrms": 175.57055452726618,
+    "unloaded_THDN_pct": 0.0017,
+    "hardware_unloaded_residual_uVrms": 93.27185709261016,
+    "old_model_THD_pct": 0.00045397887385203116,
+    "old_model_harmonic_residual_uVrms": 24.907913320582793,
+    "old_model_20k_noise_uVrms": 1.2283899999999999,
+    "approx_model_THDN_pct": 0.00045453062045681275,
+    "hardware_to_model_THD_ratio": 7.048786153522643,
+    "hardware_to_model_THD_dB": 16.962286702338176,
+    "limitations": "Different closed-loop gain and bandwidth; hardware THD+N compared with model THD and separate 20Hz–20kHz noise, not an equal-condition metric."
+  },
+  "c0g_loss": {
+    "source": "Vishay VJ C0G (NP0) document 45053, p9, visually approximated graph, not original capacitor",
+    "f": [
+      1000,
+      3000,
+      10000,
+      30000,
+      100000,
+      300000,
+      1000000
+    ],
+    "target": [
+      0.00025,
+      0.00025,
+      0.000257,
+      0.000269,
+      0.0003,
+      0.00035,
+      0.0005
+    ],
+    "estimated_DF_read_uncertainty": 0.00002,
+    "relaxation_frequency_Hz": [
+      100,
+      316.22776601683796,
+      1000,
+      3162.2776601683795,
+      10000,
+      31622.776601683792,
+      100000,
+      316227.7660168379,
+      1000000,
+      3162277.6601683795,
+      10000000,
+      31622776.60168379,
+      100000000
+    ],
+    "relative_branch_caps": [
+      0.000051718436459152045,
+      0.00014953132217006518,
+      0.0002514734041279391,
+      0.00015879165323921476,
+      0.00018803544864521668,
+      0.00018362651522152183,
+      0.00020990602547025705,
+      0.0002267689276934216,
+      0.00018058492298323573,
+      0.00008470343822792597,
+      0.00002847012416702408,
+      0.000009061431005283538,
+      0.0000028673402448290313
+    ],
+    "series_loss_at_1MHz": 0.0002867547575546766,
+    "points": [
+      {
+        "f": 1000,
+        "df": 0.0002468816664176938,
+        "cap_rel": 1.0013961539768015,
+        "esr_Ohm": 834.8436886905064
+      },
+      {
+        "f": 3000,
+        "df": 0.00025069042622488663,
+        "cap_rel": 1.0012070716219423,
+        "esr_Ohm": 282.6277701103938
+      },
+      {
+        "f": 10000,
+        "df": 0.00025526072222859013,
+        "cap_rel": 1.0010180679119005,
+        "esr_Ohm": 86.35039384500982
+      },
+      {
+        "f": 30000,
+        "df": 0.0002685684309129772,
+        "cap_rel": 1.0008403233163616,
+        "esr_Ohm": 30.28943378833066
+      },
+      {
+        "f": 100000,
+        "df": 0.0002990003889440295,
+        "cap_rel": 1.0006336423471272,
+        "esr_Ohm": 10.118564115767246
+      },
+      {
+        "f": 300000,
+        "df": 0.00034885409551162574,
+        "cap_rel": 1.0004325317867988,
+        "esr_Ohm": 3.9360171901160146
+      },
+      {
+        "f": 1000000,
+        "df": 0.000499010159788753,
+        "cap_rel": 1.0002300969614457,
+        "esr_Ohm": 1.6893966751076013
+      }
+    ],
+    "sweep": [
+      {
+        "f": 20,
+        "df": 0.000025910923100499947,
+        "cap_rel": 1.0017228463408823,
+        "esr_Ohm": 4379.530793259638
+      },
+      {
+        "f": 100,
+        "df": 0.00010138283527498178,
+        "cap_rel": 1.0016834166679394,
+        "esr_Ohm": 3427.3323318038415
+      },
+      {
+        "f": 1000,
+        "df": 0.0002468816664176938,
+        "cap_rel": 1.0013961539768015,
+        "esr_Ohm": 834.8436886905064
+      },
+      {
+        "f": 10000,
+        "df": 0.00025526072222859013,
+        "cap_rel": 1.0010180679119005,
+        "esr_Ohm": 86.35039384500982
+      },
+      {
+        "f": 100000,
+        "df": 0.0002990003889440295,
+        "cap_rel": 1.0006336423471272,
+        "esr_Ohm": 10.118564115767246
+      },
+      {
+        "f": 1000000,
+        "df": 0.000499010159788753,
+        "cap_rel": 1.0002300969614457,
+        "esr_Ohm": 1.6893966751076013
+      },
+      {
+        "f": 10000000,
+        "df": 0.0029371118826155207,
+        "cap_rel": 1.0000264275043866,
+        "esr_Ohm": 0.9945521037037255
+      }
+    ],
+    "notes": "Analytic normalized passive RC-network fit (no ngspice). Fixed positive relaxation times 100Hz–100MHz, underdetermined; no frequency evidence below 1kHz or above 1MHz."
+  },
+  "PNP_2N5087_noise": {
+    "source": "onsemi 2N5087 PDF printed p3 figs 1–2, visual approximations; modern typical curves, not vintage lot. 25C, VCE -5V, 1Hz BW",
+    "rows": [
+      {
+        "Ic_A": 0.00001,
+        "en_10k_nV": 5,
+        "in_10Hz_pA": 0.45,
+        "in_10kHz_pA": 0.11,
+        "approx_RB_ohm": 233.6861781147334,
+        "effective_flicker_C_A2": 1.904e-24,
+        "Kf_if_beta250_AF1": 4.76e-17,
+        "effective_beta_from_white_current_noise": 264.8225841322314
+      },
+      {
+        "Ic_A": 0.00003,
+        "en_10k_nV": 3.1,
+        "in_10Hz_pA": 0.9,
+        "in_10kHz_pA": 0.2,
+        "approx_RB_ohm": 155.43068555647616,
+        "effective_flicker_C_A2": 7.7e-24,
+        "Kf_if_beta250_AF1": 6.416666666666665e-17,
+        "effective_beta_from_white_current_noise": 240.32649509999996
+      },
+      {
+        "Ic_A": 0.0001,
+        "en_10k_nV": 2.4,
+        "in_10Hz_pA": 2,
+        "in_10kHz_pA": 0.36,
+        "approx_RB_ohm": 221.35691130711425,
+        "effective_flicker_C_A2": 3.8704e-23,
+        "Kf_if_beta250_AF1": 9.675999999999999e-17,
+        "effective_beta_from_white_current_noise": 247.24948055555558
+      },
+      {
+        "Ic_A": 0.0003,
+        "en_10k_nV": 2,
+        "in_10Hz_pA": 4.2,
+        "in_10kHz_pA": 0.65,
+        "approx_RB_ohm": 200.10945626523437,
+        "effective_flicker_C_A2": 1.7217499999999996e-22,
+        "Kf_if_beta250_AF1": 1.4347916666666664e-16,
+        "effective_beta_from_white_current_noise": 227.52804269822477
+      },
+      {
+        "Ic_A": 0.001,
+        "en_10k_nV": 1.9,
+        "in_10Hz_pA": 10,
+        "in_10kHz_pA": 1.33,
+        "approx_RB_ohm": 206.3984158134644,
+        "effective_flicker_C_A2": 9.82311e-22,
+        "Kf_if_beta250_AF1": 2.4557775e-16,
+        "effective_beta_from_white_current_noise": 181.1494865735768
+      }
+    ],
+    "AF_assuming_beta_constant": 1.3552323911776383,
+    "KF_assuming_beta250": 1.903375466036102e-14,
+    "limitations": "Analytic diagnostic only: noise from base series resistor and collector shot current; ignores correlation, base spreading resistance bias dependence, Early effect, finite output loading. Figure 6 gain curves are lower than guaranteed C-grade range; do not fit their absolute hFE; use measured device DC and noise fixture. No candidate is automatically installed."
+  },
+  "existing_device_checks": [
+    {
+      "device": "TIS98",
+      "metric": "hFE @1mA 5V",
+      "prediction": 170.41320060569257,
+      "target": "100–300",
+      "status": "within"
+    },
+    {
+      "device": "TIS98",
+      "metric": "Ccb pF @5V 1MHz",
+      "prediction": 3.6814505067771006,
+      "target": "1–4",
+      "status": "within"
+    },
+    {
+      "device": "TIS98",
+      "metric": "AC hfe @10mA,5V,100MHz",
+      "prediction": 3.32652710078019,
+      "target": ">=2",
+      "status": "within"
+    },
+    {
+      "device": "2N3053",
+      "metric": "hFE @150mA,10V",
+      "prediction": 188.9214990787338,
+      "target": "50–250",
+      "status": "within"
+    },
+    {
+      "device": "2N3053",
+      "metric": "Ccb pF @10V 1MHz",
+      "prediction": 8.822657141693975,
+      "target": "<=15",
+      "status": "within"
+    },
+    {
+      "device": "2N3053",
+      "metric": "Ceb pF @0.5V 1MHz",
+      "prediction": 65.61929662845326,
+      "target": "<=80",
+      "status": "within"
+    },
+    {
+      "device": "2N3053",
+      "metric": "f*hfe MHz @50mA,10V,100MHz",
+      "prediction": 169.9410254377979,
+      "target": ">=100",
+      "status": "within"
+    },
+    {
+      "device": "2N5087",
+      "metric": "hFE @0.1mA,5V",
+      "prediction": 272.2485765483398,
+      "target": "250–800",
+      "status": "within"
+    },
+    {
+      "device": "2N5087",
+      "metric": "hFE @1mA,5V",
+      "prediction": 272.86854191537566,
+      "target": ">=250",
+      "status": "within"
+    },
+    {
+      "device": "2N5087",
+      "metric": "hFE @10mA,5V",
+      "prediction": 262.29519643516085,
+      "target": ">=250",
+      "status": "within"
+    },
+    {
+      "device": "2N5087",
+      "metric": "Ccb pF @5V 1MHz",
+      "prediction": 3.356907624135983,
+      "target": "<=4",
+      "status": "within"
+    },
+    {
+      "device": "2N5087",
+      "metric": "f*hfe MHz at 0.5mA,5V,20MHz",
+      "prediction": null,
+      "target": ">=40",
+      "status": "pending, prior measurement at 10mA not 0.5mA"
+    },
+    {
+      "device": "2N4036",
+      "metric": "Ceb pF @0.5V",
+      "prediction": 207.96012585356306,
+      "target": "<=90",
+      "status": "outside; separate checkpoint2 candidate exists"
+    },
+    {
+      "device": "MZ2361",
+      "metric": "Vf @10mA,25C",
+      "prediction": 1.316646794931539,
+      "target": "1.24–1.38",
+      "status": "within"
+    }
+  ],
+  "carbon_film": {
+    "source": "Williams and Thomas, 1959, Fig 3 visually estimated representative correlated cases; 20kΩ 1W precision pyrolytic carbon film, not sampled 2520 resistor population",
+    "cases": [
+      {
+        "grade": "low",
+        "sigma_percent_per_V": -0.000038,
+        "theta_uV_per_V_10Hz_10kHz": 0.14,
+        "NI_uV_per_V_per_decade": 0.08082903768654762,
+        "NI_dB": -21.848651833631862
+      },
+      {
+        "grade": "middle",
+        "sigma_percent_per_V": -0.00009,
+        "theta_uV_per_V_10Hz_10kHz": 0.55,
+        "NI_uV_per_V_per_decade": 0.3175426480542942,
+        "NI_dB": -9.963958757311746
+      },
+      {
+        "grade": "high",
+        "sigma_percent_per_V": -0.0005,
+        "theta_uV_per_V_10Hz_10kHz": 1.5,
+        "NI_uV_per_V_per_decade": 0.8660254037844387,
+        "NI_dB": -1.2493873660829988
+      }
+    ],
+    "notes": "Noise index converted from 3 decades by sqrt(3). VCR negative, typical exponent 1.3 measured at high voltages; cannot extrapolate as a verified low-voltage 1/4W part. National 1976 audio handbook gives carbon film NI -25 to -10 dB."
+  }
+}
