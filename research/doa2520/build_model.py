@@ -118,5 +118,15 @@ def render(topology="10p", cards="published", passive="ideal", temp=27., inject=
         parts.append(line)
     return models+"\n.subckt DOA2520 ip im out vp vn com trim\n"+"\n".join(parts)+"\n.ends DOA2520\n",resistors
 
+def render_550a_reference(temp=25., junction_dtemp_C=None):
+    """User-accepted loaded 2520 reference for the next EQ circuit study.
+
+    Keep the whole network and the 47pF C5 connection. This is the tested
+    loaded operating-point baseline, not a universal hardware qualification.
+    The enclosing EQ circuit must establish its own real loads and feedback.
+    """
+    return render("q9", "published", "cf-y5p-r700-sl0-limit", temp,
+                  input_pair="bc414c-itt-fit", junction_dtemp_C=junction_dtemp_C)
+
 if __name__=="__main__":
     print(render(passive="cf-c0g-limit")[0])

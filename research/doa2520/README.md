@@ -41,7 +41,7 @@ Candidate at ±18 V, 25 C, gain 2, 600 ohm load, +17 dBu target:
 - Independent forum 2520 bench at 1 kHz +17 dBm 600 ohm reports 0.0032% THD+N, and 0.0017% without external load: https://groupdiy.com/threads/not-yet-another-1731-discrete-op-amp.43966/ . Circuit gain, setup and analyzer floor need matching; our simulation is substantially cleaner. No evidence for a numerical hardware match percentage.
 - The literal drawing and Q9-only topology remain diagnostic; the excessive DC draw or high-frequency peaking is not a valid hardware match.
 
-## Acceptance before 550A
+## Original research acceptance criteria (prior to user-approved scope change)
 
 1. Authenticate one concrete vintage module revision and schematic against an actual trace; resolve Q9/C5 and exact matched pair.
 2. Validate individual semiconductor DC current sweeps, IV, capacitance versus voltage, high-frequency gain, junction transit time, temperature and noise; replace suspect 2N4036 card with independently supported measurements.
@@ -84,4 +84,14 @@ profiles, native transistor port/loading and harmonic attribution, gain and
 load sweeps, independent compensation stability checks, and per-device
 electrothermal diagnostic. The 47pF C5 topology nearly matches one measured
 THD+N point but fails the unloaded comparison and capacitive-load stability;
-it remains opt-in research only.
+it remained opt-in research only at checkpoint 6. The revised acceptance below supersedes that project gate.
+
+
+### Checkpoint 7 — accepted loaded reference for EQ development
+
+The user has explicitly accepted the 47pF C5/BC414C/R700+SL0 model based on
+loaded behavior, not hypothetical external-load removal or 1nF shunt
+capacitance. See [checkpoint7/README.md](checkpoint7/README.md). Use
+`render_550a_reference()` in the next EQ circuit study. Prior diagnostic
+records are preserved; their original hardware-qualification warnings still
+describe uncertainty, but no longer block development of the loaded EQ.
