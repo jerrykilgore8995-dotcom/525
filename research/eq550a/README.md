@@ -1,3 +1,5 @@
+> **Latest transformer checkpoint:** [Original winding, magnetic loss and loaded hardware validation](VINTAGE_2503_CHECKPOINT.md).
+
 > **Hardware-only checkpoint:** [Manufacturer curve and magnetic hardware validation](HARDWARE_VALIDATION.md).
 
 > **Latest circuit refinement:** [Output transformer, low shelf and bandpass audit](CIRCUIT_REFINEMENT.md).

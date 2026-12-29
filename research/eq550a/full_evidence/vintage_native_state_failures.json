@@ -1,0 +1,82 @@
+{
+  "attempted_rows": [
+    {
+      "status": "failed",
+      "load": 600,
+      "L_H": 1.2900161623464808,
+      "setting": "flat",
+      "error": "Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python', '/workspace/scratch/204301c27014/doa2520-lab/spice_runner.py', '/workspace/scratch/204301c27014/eq550a-lab/full_evidence/vintage_600_None_flat/case.cir']' timed out after 35 seconds"
+    },
+    {
+      "status": "failed",
+      "load": 600,
+      "L_H": 1.2900161623464808,
+      "setting": "low_shelf",
+      "error": "Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python', '/workspace/scratch/204301c27014/doa2520-lab/spice_runner.py', '/workspace/scratch/204301c27014/eq550a-lab/full_evidence/vintage_600_None_low_shelf/case.cir']' timed out after 35 seconds"
+    },
+    {
+      "status": "failed",
+      "load": 600,
+      "L_H": 1.2900161623464808,
+      "setting": "filter",
+      "error": "Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python', '/workspace/scratch/204301c27014/doa2520-lab/spice_runner.py', '/workspace/scratch/204301c27014/eq550a-lab/full_evidence/vintage_600_None_filter/case.cir']' timed out after 35 seconds"
+    },
+    {
+      "status": "failed",
+      "load": 600,
+      "L_H": 0.25,
+      "setting": "flat",
+      "error": "Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python', '/workspace/scratch/204301c27014/doa2520-lab/spice_runner.py', '/workspace/scratch/204301c27014/eq550a-lab/full_evidence/vintage_600_0.25_flat/case.cir']' timed out after 35 seconds"
+    },
+    {
+      "status": "failed",
+      "load": 600,
+      "L_H": 0.25,
+      "setting": "low_shelf",
+      "error": "Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python', '/workspace/scratch/204301c27014/doa2520-lab/spice_runner.py', '/workspace/scratch/204301c27014/eq550a-lab/full_evidence/vintage_600_0.25_low_shelf/case.cir']' timed out after 35 seconds"
+    },
+    {
+      "status": "failed",
+      "load": 600,
+      "L_H": 0.25,
+      "setting": "filter",
+      "error": "Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python', '/workspace/scratch/204301c27014/doa2520-lab/spice_runner.py', '/workspace/scratch/204301c27014/eq550a-lab/full_evidence/vintage_600_0.25_filter/case.cir']' timed out after 35 seconds"
+    },
+    {
+      "status": "failed",
+      "load": 10000,
+      "L_H": 1.2900161623464808,
+      "setting": "flat",
+      "error": "Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python', '/workspace/scratch/204301c27014/doa2520-lab/spice_runner.py', '/workspace/scratch/204301c27014/eq550a-lab/full_evidence/vintage_10000_None_flat/case.cir']' timed out after 35 seconds"
+    },
+    {
+      "status": "failed",
+      "load": 10000,
+      "L_H": 1.2900161623464808,
+      "setting": "low_shelf",
+      "error": "Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python', '/workspace/scratch/204301c27014/doa2520-lab/spice_runner.py', '/workspace/scratch/204301c27014/eq550a-lab/full_evidence/vintage_10000_None_low_shelf/case.cir']' timed out after 35 seconds"
+    },
+    {
+      "status": "failed",
+      "load": 10000,
+      "L_H": 1.2900161623464808,
+      "setting": "filter",
+      "error": "Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python', '/workspace/scratch/204301c27014/doa2520-lab/spice_runner.py', '/workspace/scratch/204301c27014/eq550a-lab/full_evidence/vintage_10000_None_filter/case.cir']' timed out after 35 seconds"
+    },
+    {
+      "status": "failed",
+      "load": 10000,
+      "L_H": 0.25,
+      "setting": "flat",
+      "error": "Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python', '/workspace/scratch/204301c27014/doa2520-lab/spice_runner.py', '/workspace/scratch/204301c27014/eq550a-lab/full_evidence/vintage_10000_0.25_flat/case.cir']' timed out after 35 seconds"
+    },
+    {
+      "status": "failed",
+      "load": 10000,
+      "L_H": 0.25,
+      "setting": "low_shelf",
+      "error": "Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python', '/workspace/scratch/204301c27014/doa2520-lab/spice_runner.py', '/workspace/scratch/204301c27014/eq550a-lab/full_evidence/vintage_10000_0.25_low_shelf/case.cir']' timed out after 35 seconds"
+    }
+  ],
+  "note": "Native realization of 100 rigid stop states with numerical slip regularization timed out / invalid DC; opt-in only. Exact C++ stop memory and native core-port periodic solve are separate. No native transient claim."
+}

@@ -9,6 +9,9 @@ from math import sqrt
 from magnetic_material import M6Candidate
 
 def equivalent(load=600, candidate="fabio", material=False):
+    if candidate in ("vintage_linearized","vintage_core"):
+        from vintage_core import vintage,vintage_linearized
+        return (vintage_linearized if candidate=="vintage_linearized" else vintage)(load)
     l,r={"fabio":(1.3,8.8),"cinemag_sample":(3.2,18.5)}[candidate]
     base=Settings()
     old=base.magnetic

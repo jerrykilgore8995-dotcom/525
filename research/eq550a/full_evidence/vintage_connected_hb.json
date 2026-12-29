@@ -1,0 +1,226 @@
+[
+  {
+    "status": "not_converged",
+    "error": 0.0035583692427149263,
+    "f_Hz": 20,
+    "input_dBu": 0,
+    "load_ohm": 600
+  },
+  {
+    "status": "not_converged",
+    "error": 0.0058474748841167235,
+    "f_Hz": 20,
+    "input_dBu": 4,
+    "load_ohm": 600
+  },
+  {
+    "status": "not_converged",
+    "error": 0.006654613580621434,
+    "f_Hz": 20,
+    "input_dBu": 12,
+    "load_ohm": 600
+  },
+  {
+    "status": "not_converged",
+    "error": 0.008790009162048536,
+    "f_Hz": 20,
+    "input_dBu": 18,
+    "load_ohm": 600
+  },
+  {
+    "status": "not_converged",
+    "error": 0.0007251764661868971,
+    "f_Hz": 50,
+    "input_dBu": 0,
+    "load_ohm": 600
+  },
+  {
+    "status": "not_converged",
+    "error": 0.002081947065249532,
+    "f_Hz": 50,
+    "input_dBu": 4,
+    "load_ohm": 600
+  },
+  {
+    "status": "not_converged",
+    "error": 0.0061254436446799235,
+    "f_Hz": 50,
+    "input_dBu": 12,
+    "load_ohm": 600
+  },
+  {
+    "status": "not_converged",
+    "error": 0.006552599199642471,
+    "f_Hz": 50,
+    "input_dBu": 18,
+    "load_ohm": 600
+  },
+  {
+    "status": "not_converged",
+    "error": 0.00018854573262270385,
+    "f_Hz": 100,
+    "input_dBu": 0,
+    "load_ohm": 600
+  },
+  {
+    "status": "not_converged",
+    "error": 0.0004467066676660029,
+    "f_Hz": 100,
+    "input_dBu": 4,
+    "load_ohm": 600
+  },
+  {
+    "status": "not_converged",
+    "error": 0.002955072458469113,
+    "f_Hz": 100,
+    "input_dBu": 12,
+    "load_ohm": 600
+  },
+  {
+    "status": "not_converged",
+    "error": 0.0061824693930509385,
+    "f_Hz": 100,
+    "input_dBu": 18,
+    "load_ohm": 600
+  },
+  {
+    "status": "not_converged",
+    "error": 2.8675671125387427e-05,
+    "f_Hz": 1000,
+    "input_dBu": 0,
+    "load_ohm": 600
+  },
+  {
+    "status": "not_converged",
+    "error": 3.97384193629588e-05,
+    "f_Hz": 1000,
+    "input_dBu": 4,
+    "load_ohm": 600
+  },
+  {
+    "status": "not_converged",
+    "error": 6.657769557298044e-05,
+    "f_Hz": 1000,
+    "input_dBu": 12,
+    "load_ohm": 600
+  },
+  {
+    "status": "not_converged",
+    "error": 0.0001374148210583428,
+    "f_Hz": 1000,
+    "input_dBu": 18,
+    "load_ohm": 600
+  },
+  {
+    "status": "not_converged",
+    "error": 0.004486307875433535,
+    "f_Hz": 20,
+    "input_dBu": 0,
+    "load_ohm": 10000
+  },
+  {
+    "status": "not_converged",
+    "error": 0.006638218968594503,
+    "f_Hz": 20,
+    "input_dBu": 4,
+    "load_ohm": 10000
+  },
+  {
+    "status": "not_converged",
+    "error": 0.006982690082125812,
+    "f_Hz": 20,
+    "input_dBu": 12,
+    "load_ohm": 10000
+  },
+  {
+    "status": "not_converged",
+    "error": 0.008685229751901901,
+    "f_Hz": 20,
+    "input_dBu": 18,
+    "load_ohm": 10000
+  },
+  {
+    "status": "not_converged",
+    "error": 0.0008707270524337151,
+    "f_Hz": 50,
+    "input_dBu": 0,
+    "load_ohm": 10000
+  },
+  {
+    "status": "not_converged",
+    "error": 0.0025340238328055015,
+    "f_Hz": 50,
+    "input_dBu": 4,
+    "load_ohm": 10000
+  },
+  {
+    "status": "not_converged",
+    "error": 0.006630672451330915,
+    "f_Hz": 50,
+    "input_dBu": 12,
+    "load_ohm": 10000
+  },
+  {
+    "status": "not_converged",
+    "error": 0.006618787908286107,
+    "f_Hz": 50,
+    "input_dBu": 18,
+    "load_ohm": 10000
+  },
+  {
+    "status": "not_converged",
+    "error": 0.00023842770994792438,
+    "f_Hz": 100,
+    "input_dBu": 0,
+    "load_ohm": 10000
+  },
+  {
+    "status": "not_converged",
+    "error": 0.0005656333171440161,
+    "f_Hz": 100,
+    "input_dBu": 4,
+    "load_ohm": 10000
+  },
+  {
+    "status": "not_converged",
+    "error": 0.003388342142877129,
+    "f_Hz": 100,
+    "input_dBu": 12,
+    "load_ohm": 10000
+  },
+  {
+    "status": "not_converged",
+    "error": 0.006620244736834647,
+    "f_Hz": 100,
+    "input_dBu": 18,
+    "load_ohm": 10000
+  },
+  {
+    "status": "not_converged",
+    "error": 2.889265573065452e-05,
+    "f_Hz": 1000,
+    "input_dBu": 0,
+    "load_ohm": 10000
+  },
+  {
+    "status": "not_converged",
+    "error": 4.121117565550036e-05,
+    "f_Hz": 1000,
+    "input_dBu": 4,
+    "load_ohm": 10000
+  },
+  {
+    "status": "not_converged",
+    "error": 6.865387972450956e-05,
+    "f_Hz": 1000,
+    "input_dBu": 12,
+    "load_ohm": 10000
+  },
+  {
+    "status": "not_converged",
+    "error": 0.0001699432213972591,
+    "f_Hz": 1000,
+    "input_dBu": 18,
+    "load_ohm": 10000
+  }
+]
