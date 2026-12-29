@@ -1,5 +1,12 @@
 # Original AP2503 winding and magnetic checkpoint
 
+**2026-12-29 user acceptance:** retain the current winding and periodic core
+model as the working reference despite the elevated 50 Hz THD. Freeze the
+parameters and move to full EQ validation. Acceptance is a project decision,
+not a quantified 100% hardware match; the native transient limitation and
+unknown measurement fixture remain documented below. Use
+`accepted_reference.accepted_ac()` for AC measurements.
+
 **Decision:** adopt the measured-original winding / material-derived 1.29 H
 electrical profile for continued EQ reference investigations. The passive
 generalized inverse-stop core is the working nonlinear periodic reference,

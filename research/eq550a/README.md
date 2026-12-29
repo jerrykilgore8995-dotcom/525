@@ -1,3 +1,5 @@
+> **User-accepted AP2503 / full 250-setting EQ matrix:** [Accepted EQ checkpoint](ACCEPTED_EQ_CHECKPOINT.md).
+
 > **Latest transformer checkpoint:** [Original winding, magnetic loss and loaded hardware validation](VINTAGE_2503_CHECKPOINT.md).
 
 > **Hardware-only checkpoint:** [Manufacturer curve and magnetic hardware validation](HARDWARE_VALIDATION.md).

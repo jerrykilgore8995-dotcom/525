@@ -1,0 +1,30 @@
+{
+  "600": {
+    "flat_20Hz_dB": -0.2508468345646485,
+    "flat_30Hz_dB": -0.14221165154886634,
+    "flat_20kHz_dB": -0.15402663277914025,
+    "filter_corners_Hz": [
+      59.872354703842866,
+      17381.526296291995
+    ],
+    "bypass_diff_max_dB": 0.15574890950136094,
+    "bypass_filter_diff_max_dB": 0.15697491680339484,
+    "mixed_filter_superposition_error_dB": 0.0008469740002512438,
+    "all_boost_max_dB": 13.622590073164204,
+    "all_cut_min_dB": -13.473789072620326
+  },
+  "10000": {
+    "flat_20Hz_dB": 0.6209823729657216,
+    "flat_30Hz_dB": 0.2782030503442503,
+    "flat_20kHz_dB": -0.130905590075863,
+    "filter_corners_Hz": [
+      59.87263321840904,
+      17387.068613613792
+    ],
+    "bypass_diff_max_dB": 0.15343110070124272,
+    "bypass_filter_diff_max_dB": 0.15297853357107022,
+    "mixed_filter_superposition_error_dB": 0.00010047958455905448,
+    "all_boost_max_dB": 13.630139800458332,
+    "all_cut_min_dB": -13.475081455629017
+  }
+}
