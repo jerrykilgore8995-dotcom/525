@@ -1,3 +1,5 @@
+> **Hardware-only checkpoint:** [Manufacturer curve and magnetic hardware validation](HARDWARE_VALIDATION.md).
+
 > **Latest circuit refinement:** [Output transformer, low shelf and bandpass audit](CIRCUIT_REFINEMENT.md).
 
 > **Latest validation:** [Measured-reference comparison, material candidates and noise/THD checks](VALIDATION.md).

@@ -1,0 +1,279 @@
+{
+  "cinemag": {
+    "source": "https://cinemag.biz/output/PDF/CMOQ-2.pdf",
+    "status": "approximate hardware clone comparison; panel fixture unknown; not vintage acceptance",
+    "comparisons": [
+      {
+        "f_Hz": 20,
+        "input_dBu": 0,
+        "reference_THD_pct": 0.055,
+        "model": "ja",
+        "assumed_source_ohm": 40,
+        "assumed_load_ohm": 604,
+        "simulated_THD_pct": 0.0033130573429692657,
+        "relative_error_pct": -93.9762593764195
+      },
+      {
+        "f_Hz": 20,
+        "input_dBu": 0,
+        "reference_THD_pct": 0.055,
+        "model": "ja_dynamic",
+        "assumed_source_ohm": 40,
+        "assumed_load_ohm": 604,
+        "simulated_THD_pct": 0.40704072565355376,
+        "relative_error_pct": 640.074046642825
+      },
+      {
+        "f_Hz": 20,
+        "input_dBu": 0,
+        "reference_THD_pct": 0.055,
+        "model": "ja",
+        "assumed_source_ohm": 150,
+        "assumed_load_ohm": 604,
+        "simulated_THD_pct": 0.00618355857201722,
+        "relative_error_pct": -88.75716623269597
+      },
+      {
+        "f_Hz": 20,
+        "input_dBu": 0,
+        "reference_THD_pct": 0.055,
+        "model": "ja_dynamic",
+        "assumed_source_ohm": 150,
+        "assumed_load_ohm": 604,
+        "simulated_THD_pct": 0.8010752597822014,
+        "relative_error_pct": 1356.5004723312752
+      },
+      {
+        "f_Hz": 20,
+        "input_dBu": 14,
+        "reference_THD_pct": 0.029,
+        "model": "ja",
+        "assumed_source_ohm": 40,
+        "assumed_load_ohm": 604,
+        "simulated_THD_pct": 0.028079828387067622,
+        "relative_error_pct": -3.1730055618357955
+      },
+      {
+        "f_Hz": 20,
+        "input_dBu": 14,
+        "reference_THD_pct": 0.029,
+        "model": "ja_dynamic",
+        "assumed_source_ohm": 40,
+        "assumed_load_ohm": 604,
+        "simulated_THD_pct": 0.2518038618013271,
+        "relative_error_pct": 768.2891786252658
+      },
+      {
+        "f_Hz": 20,
+        "input_dBu": 14,
+        "reference_THD_pct": 0.029,
+        "model": "ja",
+        "assumed_source_ohm": 150,
+        "assumed_load_ohm": 604,
+        "simulated_THD_pct": 0.04388260082887689,
+        "relative_error_pct": 51.31931320302377
+      },
+      {
+        "f_Hz": 20,
+        "input_dBu": 14,
+        "reference_THD_pct": 0.029,
+        "model": "ja_dynamic",
+        "assumed_source_ohm": 150,
+        "assumed_load_ohm": 604,
+        "simulated_THD_pct": 0.6312177093601625,
+        "relative_error_pct": 2076.612790897112
+      },
+      {
+        "f_Hz": 20,
+        "input_dBu": 28,
+        "reference_THD_pct": 0.4,
+        "model": "ja",
+        "assumed_source_ohm": 40,
+        "assumed_load_ohm": 604,
+        "simulated_THD_pct": 0.36122885883597966,
+        "relative_error_pct": -9.692785291005091
+      },
+      {
+        "f_Hz": 20,
+        "input_dBu": 28,
+        "reference_THD_pct": 0.4,
+        "model": "ja_dynamic",
+        "assumed_source_ohm": 40,
+        "assumed_load_ohm": 604,
+        "simulated_THD_pct": 0.5477711402076343,
+        "relative_error_pct": 36.94278505190856
+      },
+      {
+        "f_Hz": 20,
+        "input_dBu": 28,
+        "reference_THD_pct": 0.4,
+        "model": "ja",
+        "assumed_source_ohm": 150,
+        "assumed_load_ohm": 604,
+        "simulated_THD_pct": 0.5857631456569911,
+        "relative_error_pct": 46.44078641424776
+      },
+      {
+        "f_Hz": 20,
+        "input_dBu": 28,
+        "reference_THD_pct": 0.4,
+        "model": "ja_dynamic",
+        "assumed_source_ohm": 150,
+        "assumed_load_ohm": 604,
+        "simulated_THD_pct": 0.6455032103047574,
+        "relative_error_pct": 61.37580257618935
+      },
+      {
+        "f_Hz": 50,
+        "input_dBu": 0,
+        "reference_THD_pct": 0.04,
+        "model": "ja",
+        "assumed_source_ohm": 40,
+        "assumed_load_ohm": 604,
+        "simulated_THD_pct": 0.0006141674870654293,
+        "relative_error_pct": -98.46458128233643
+      },
+      {
+        "f_Hz": 50,
+        "input_dBu": 0,
+        "reference_THD_pct": 0.04,
+        "model": "ja_dynamic",
+        "assumed_source_ohm": 40,
+        "assumed_load_ohm": 604,
+        "simulated_THD_pct": 0.1940042285019777,
+        "relative_error_pct": 385.01057125494424
+      },
+      {
+        "f_Hz": 50,
+        "input_dBu": 0,
+        "reference_THD_pct": 0.04,
+        "model": "ja",
+        "assumed_source_ohm": 150,
+        "assumed_load_ohm": 604,
+        "simulated_THD_pct": 0.0011358632001594131,
+        "relative_error_pct": -97.16034199960146
+      },
+      {
+        "f_Hz": 50,
+        "input_dBu": 0,
+        "reference_THD_pct": 0.04,
+        "model": "ja_dynamic",
+        "assumed_source_ohm": 150,
+        "assumed_load_ohm": 604,
+        "simulated_THD_pct": 0.39202066274954817,
+        "relative_error_pct": 880.0516568738705
+      },
+      {
+        "f_Hz": 50,
+        "input_dBu": 14,
+        "reference_THD_pct": 0.013,
+        "model": "ja",
+        "assumed_source_ohm": 40,
+        "assumed_load_ohm": 604,
+        "simulated_THD_pct": 0.0024879470623066584,
+        "relative_error_pct": -80.86194567456417
+      },
+      {
+        "f_Hz": 50,
+        "input_dBu": 14,
+        "reference_THD_pct": 0.013,
+        "model": "ja_dynamic",
+        "assumed_source_ohm": 40,
+        "assumed_load_ohm": 604,
+        "simulated_THD_pct": 0.3345987868994368,
+        "relative_error_pct": 2473.83682230336
+      },
+      {
+        "f_Hz": 50,
+        "input_dBu": 14,
+        "reference_THD_pct": 0.013,
+        "model": "ja",
+        "assumed_source_ohm": 150,
+        "assumed_load_ohm": 604,
+        "simulated_THD_pct": 0.004488628195824241,
+        "relative_error_pct": -65.472090801352
+      },
+      {
+        "f_Hz": 50,
+        "input_dBu": 14,
+        "reference_THD_pct": 0.013,
+        "model": "ja_dynamic",
+        "assumed_source_ohm": 150,
+        "assumed_load_ohm": 604,
+        "simulated_THD_pct": 0.673940818236466,
+        "relative_error_pct": 5084.160140280508
+      },
+      {
+        "f_Hz": 50,
+        "input_dBu": 28,
+        "reference_THD_pct": 0.013,
+        "model": "ja",
+        "assumed_source_ohm": 40,
+        "assumed_load_ohm": 604,
+        "simulated_THD_pct": 0.041514728116826445,
+        "relative_error_pct": 219.34406243712652
+      },
+      {
+        "f_Hz": 50,
+        "input_dBu": 28,
+        "reference_THD_pct": 0.013,
+        "model": "ja_dynamic",
+        "assumed_source_ohm": 40,
+        "assumed_load_ohm": 604,
+        "simulated_THD_pct": 0.1191425953706761,
+        "relative_error_pct": 816.4815028513547
+      },
+      {
+        "f_Hz": 50,
+        "input_dBu": 28,
+        "reference_THD_pct": 0.013,
+        "model": "ja",
+        "assumed_source_ohm": 150,
+        "assumed_load_ohm": 604,
+        "simulated_THD_pct": 0.06870824510887749,
+        "relative_error_pct": 428.52496237598075
+      },
+      {
+        "f_Hz": 50,
+        "input_dBu": 28,
+        "reference_THD_pct": 0.013,
+        "model": "ja_dynamic",
+        "assumed_source_ohm": 150,
+        "assumed_load_ohm": 604,
+        "simulated_THD_pct": 0.2511965408399138,
+        "relative_error_pct": 1832.2810833839521
+      }
+    ]
+  },
+  "jlm": {
+    "source": "https://www.jlmaudio.com/shop/images/source/JLM2503_800.jpg",
+    "status": "vintage hardware THD sweep; stimulus and termination unspecified; no quantitative match score",
+    "approximate_original_envelopes": [
+      {
+        "f_Hz": 10,
+        "THD_pct_low": 0.73,
+        "THD_pct_high": 0.97
+      },
+      {
+        "f_Hz": 20,
+        "THD_pct_low": 0.1,
+        "THD_pct_high": 0.12
+      },
+      {
+        "f_Hz": 50,
+        "THD_pct_low": 0.035,
+        "THD_pct_high": 0.055
+      },
+      {
+        "f_Hz": 100,
+        "THD_pct_low": 0.02,
+        "THD_pct_high": 0.03
+      },
+      {
+        "f_Hz": 1000,
+        "THD_pct_low": 0.003,
+        "THD_pct_high": 0.01
+      }
+    ]
+  }
+}

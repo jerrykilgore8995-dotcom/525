@@ -1,0 +1,375 @@
+{
+  "knots_B_T": [
+    0.0,
+    0.1,
+    0.3,
+    0.5,
+    0.7,
+    0.9,
+    1.1,
+    1.3,
+    1.5,
+    1.7,
+    1.9
+  ],
+  "eta": [
+    0.08680313371930083,
+    0.5882892478696974,
+    0.40858090250601703,
+    0.5810466918513388,
+    0.13581279945345057,
+    0.7778261867050433,
+    0.0,
+    1.5354169608254826,
+    0.032623819652397544,
+    5.935058303394484,
+    47.05407919717768
+  ],
+  "holdout_RMS_relative_pct": 7.542663293325969,
+  "train_RMS_relative_pct": 1.281437514088348,
+  "original_JA_RMS_relative_pct": 58.7851624231461,
+  "rows": [
+    {
+      "B_T": 0.1,
+      "f_Hz": 50,
+      "measured_W_lb": 0.00247,
+      "JA_eddy_W_lb": 0.0006226104698852635,
+      "JA_dynamic_W_lb": 0.0024601839825823283,
+      "relative_error_pct": -0.3974096120514914,
+      "train": true
+    },
+    {
+      "B_T": 0.1,
+      "f_Hz": 60,
+      "measured_W_lb": 0.00329,
+      "JA_eddy_W_lb": 0.0008876952226546097,
+      "JA_dynamic_W_lb": 0.0033032483362022626,
+      "relative_error_pct": 0.4026849909502417,
+      "train": true
+    },
+    {
+      "B_T": 0.2,
+      "f_Hz": 50,
+      "measured_W_lb": 0.009280000000000002,
+      "JA_eddy_W_lb": 0.00266576458970849,
+      "JA_dynamic_W_lb": 0.009708085333059837,
+      "relative_error_pct": 4.612988502799942,
+      "train": false
+    },
+    {
+      "B_T": 0.2,
+      "f_Hz": 60,
+      "measured_W_lb": 0.012400000000000001,
+      "JA_eddy_W_lb": 0.003761168142819362,
+      "JA_dynamic_W_lb": 0.013018539170787527,
+      "relative_error_pct": 4.988219119254245,
+      "train": false
+    },
+    {
+      "B_T": 0.3,
+      "f_Hz": 50,
+      "measured_W_lb": 0.0199,
+      "JA_eddy_W_lb": 0.006550824944725977,
+      "JA_dynamic_W_lb": 0.019909687040869848,
+      "relative_error_pct": 0.048678597335927165,
+      "train": true
+    },
+    {
+      "B_T": 0.3,
+      "f_Hz": 60,
+      "measured_W_lb": 0.026700000000000005,
+      "JA_eddy_W_lb": 0.009126053862801815,
+      "JA_dynamic_W_lb": 0.026686734133182913,
+      "relative_error_pct": -0.049684894446033745,
+      "train": true
+    },
+    {
+      "B_T": 0.4,
+      "f_Hz": 50,
+      "measured_W_lb": 0.0342,
+      "JA_eddy_W_lb": 0.012895065496999997,
+      "JA_dynamic_W_lb": 0.033538264883914766,
+      "relative_error_pct": -1.93489800024923,
+      "train": false
+    },
+    {
+      "B_T": 0.4,
+      "f_Hz": 60,
+      "measured_W_lb": 0.0458,
+      "JA_eddy_W_lb": 0.017723081137076692,
+      "JA_dynamic_W_lb": 0.04485927144897281,
+      "relative_error_pct": -2.0539924694916833,
+      "train": false
+    },
+    {
+      "B_T": 0.5,
+      "f_Hz": 50,
+      "measured_W_lb": 0.051800000000000006,
+      "JA_eddy_W_lb": 0.022170124958043273,
+      "JA_dynamic_W_lb": 0.051923992059223066,
+      "relative_error_pct": 0.23936690969703633,
+      "train": true
+    },
+    {
+      "B_T": 0.5,
+      "f_Hz": 60,
+      "measured_W_lb": 0.06940000000000002,
+      "JA_eddy_W_lb": 0.030118216419459262,
+      "JA_dynamic_W_lb": 0.06923069046184417,
+      "relative_error_pct": -0.2439618705415647,
+      "train": true
+    },
+    {
+      "B_T": 0.6,
+      "f_Hz": 50,
+      "measured_W_lb": 0.07280000000000002,
+      "JA_eddy_W_lb": 0.03446650830563226,
+      "JA_dynamic_W_lb": 0.07408612369329654,
+      "relative_error_pct": 1.766653424857867,
+      "train": false
+    },
+    {
+      "B_T": 0.6,
+      "f_Hz": 60,
+      "measured_W_lb": 0.09730000000000001,
+      "JA_eddy_W_lb": 0.04642006568328129,
+      "JA_dynamic_W_lb": 0.0985014026452873,
+      "relative_error_pct": 1.2347406426385321,
+      "train": false
+    },
+    {
+      "B_T": 0.7,
+      "f_Hz": 50,
+      "measured_W_lb": 0.09710000000000002,
+      "JA_eddy_W_lb": 0.04967596446455632,
+      "JA_dynamic_W_lb": 0.09753342606315565,
+      "relative_error_pct": 0.4463708168441105,
+      "train": true
+    },
+    {
+      "B_T": 0.7,
+      "f_Hz": 60,
+      "measured_W_lb": 0.13,
+      "JA_eddy_W_lb": 0.06649872763828996,
+      "JA_dynamic_W_lb": 0.12940899466826614,
+      "relative_error_pct": -0.45461948594914814,
+      "train": true
+    },
+    {
+      "B_T": 0.8,
+      "f_Hz": 50,
+      "measured_W_lb": 0.125,
+      "JA_eddy_W_lb": 0.06767484466224266,
+      "JA_dynamic_W_lb": 0.1237187166648422,
+      "relative_error_pct": -1.0250266681262388,
+      "train": false
+    },
+    {
+      "B_T": 0.8,
+      "f_Hz": 60,
+      "measured_W_lb": 0.16600000000000004,
+      "JA_eddy_W_lb": 0.09020582375739797,
+      "JA_dynamic_W_lb": 0.1638774067312125,
+      "relative_error_pct": -1.2786706438479123,
+      "train": false
+    },
+    {
+      "B_T": 0.9,
+      "f_Hz": 50,
+      "measured_W_lb": 0.156,
+      "JA_eddy_W_lb": 0.08837766953703391,
+      "JA_dynamic_W_lb": 0.1566259466337824,
+      "relative_error_pct": 0.4012478421681953,
+      "train": true
+    },
+    {
+      "B_T": 0.9,
+      "f_Hz": 60,
+      "measured_W_lb": 0.208,
+      "JA_eddy_W_lb": 0.11743877880661645,
+      "JA_dynamic_W_lb": 0.20715346891082217,
+      "relative_error_pct": -0.4069861005662645,
+      "train": true
+    },
+    {
+      "B_T": 1.0,
+      "f_Hz": 50,
+      "measured_W_lb": 0.19100000000000003,
+      "JA_eddy_W_lb": 0.11174278915665006,
+      "JA_dynamic_W_lb": 0.19408828875437392,
+      "relative_error_pct": 1.6169051070020313,
+      "train": false
+    },
+    {
+      "B_T": 1.0,
+      "f_Hz": 60,
+      "measured_W_lb": 0.254,
+      "JA_eddy_W_lb": 0.14814761286720943,
+      "JA_dynamic_W_lb": 0.2563935832001037,
+      "relative_error_pct": 0.9423555905920145,
+      "train": false
+    },
+    {
+      "B_T": 1.1,
+      "f_Hz": 50,
+      "measured_W_lb": 0.23,
+      "JA_eddy_W_lb": 0.13777100518876212,
+      "JA_dynamic_W_lb": 0.23053861293637865,
+      "relative_error_pct": 0.23417953755593413,
+      "train": true
+    },
+    {
+      "B_T": 1.1,
+      "f_Hz": 60,
+      "measured_W_lb": 0.305,
+      "JA_eddy_W_lb": 0.1823332879403821,
+      "JA_dynamic_W_lb": 0.3042794752263675,
+      "relative_error_pct": -0.23623763069917647,
+      "train": true
+    },
+    {
+      "B_T": 1.2,
+      "f_Hz": 50,
+      "measured_W_lb": 0.2730000000000001,
+      "JA_eddy_W_lb": 0.1665065182764931,
+      "JA_dynamic_W_lb": 0.2702047559138816,
+      "relative_error_pct": -1.0238989326441184,
+      "train": false
+    },
+    {
+      "B_T": 1.2,
+      "f_Hz": 60,
+      "measured_W_lb": 0.363,
+      "JA_eddy_W_lb": 0.220048844797882,
+      "JA_dynamic_W_lb": 0.3563637182239515,
+      "relative_error_pct": -1.8281767978094887,
+      "train": false
+    },
+    {
+      "B_T": 1.3,
+      "f_Hz": 50,
+      "measured_W_lb": 0.32200000000000006,
+      "JA_eddy_W_lb": 0.19804085197986374,
+      "JA_dynamic_W_lb": 0.32299814538552474,
+      "relative_error_pct": 0.30998303898281954,
+      "train": true
+    },
+    {
+      "B_T": 1.3,
+      "f_Hz": 60,
+      "measured_W_lb": 0.427,
+      "JA_eddy_W_lb": 0.26140411171173406,
+      "JA_dynamic_W_lb": 0.4256647396871068,
+      "relative_error_pct": -0.31270733323025546,
+      "train": true
+    },
+    {
+      "B_T": 1.4,
+      "f_Hz": 50,
+      "measured_W_lb": 0.37600000000000006,
+      "JA_eddy_W_lb": 0.23251454833171595,
+      "JA_dynamic_W_lb": 0.3841596351516886,
+      "relative_error_pct": 2.1701157318320563,
+      "train": false
+    },
+    {
+      "B_T": 1.4,
+      "f_Hz": 60,
+      "measured_W_lb": 0.498,
+      "JA_eddy_W_lb": 0.30656773912134866,
+      "JA_dynamic_W_lb": 0.5059103826080565,
+      "relative_error_pct": 1.58843024258164,
+      "train": false
+    },
+    {
+      "B_T": 1.5,
+      "f_Hz": 50,
+      "measured_W_lb": 0.44000000000000006,
+      "JA_eddy_W_lb": 0.2700847577091708,
+      "JA_dynamic_W_lb": 0.44110085041915303,
+      "relative_error_pct": 0.250193277080224,
+      "train": true
+    },
+    {
+      "B_T": 1.5,
+      "f_Hz": 60,
+      "measured_W_lb": 0.582,
+      "JA_eddy_W_lb": 0.35572830747927103,
+      "JA_dynamic_W_lb": 0.5805347994960357,
+      "relative_error_pct": -0.2517526639113865,
+      "train": true
+    },
+    {
+      "B_T": 1.6,
+      "f_Hz": 50,
+      "measured_W_lb": 0.5170000000000001,
+      "JA_eddy_W_lb": 0.31058400051394863,
+      "JA_dynamic_W_lb": 0.5104956413382291,
+      "relative_error_pct": -1.258096452953772,
+      "train": false
+    },
+    {
+      "B_T": 1.6,
+      "f_Hz": 60,
+      "measured_W_lb": 0.6830000000000002,
+      "JA_eddy_W_lb": 0.40868484126756544,
+      "JA_dynamic_W_lb": 0.6714755177171549,
+      "relative_error_pct": -1.6873326914853992,
+      "train": false
+    },
+    {
+      "B_T": 1.7,
+      "f_Hz": 50,
+      "measured_W_lb": 0.625,
+      "JA_eddy_W_lb": 0.35190827371743144,
+      "JA_dynamic_W_lb": 0.6254173240093438,
+      "relative_error_pct": 0.06677184149499471,
+      "train": true
+    },
+    {
+      "B_T": 1.7,
+      "f_Hz": 60,
+      "measured_W_lb": 0.823,
+      "JA_eddy_W_lb": 0.46291253685189054,
+      "JA_dynamic_W_lb": 0.8224495205159593,
+      "relative_error_pct": -0.06688693609242513,
+      "train": true
+    },
+    {
+      "B_T": 1.8,
+      "f_Hz": 50,
+      "measured_W_lb": 0.7760000000000001,
+      "JA_eddy_W_lb": 0.08884795328186867,
+      "JA_dynamic_W_lb": 0.5945591857648241,
+      "relative_error_pct": -23.38154822618248,
+      "train": false
+    },
+    {
+      "B_T": 1.8,
+      "f_Hz": 60,
+      "measured_W_lb": 1.02,
+      "JA_eddy_W_lb": 0.15215984538694544,
+      "JA_dynamic_W_lb": 0.8169345244621146,
+      "relative_error_pct": -19.908379954694656,
+      "train": false
+    },
+    {
+      "B_T": 1.9,
+      "f_Hz": 50,
+      "measured_W_lb": 0.9210000000000002,
+      "JA_eddy_W_lb": -0.20462328210519776,
+      "JA_dynamic_W_lb": 0.8842949279562492,
+      "relative_error_pct": -3.985349841883923,
+      "train": true
+    },
+    {
+      "B_T": 1.9,
+      "f_Hz": 60,
+      "measured_W_lb": 1.1900000000000002,
+      "JA_eddy_W_lb": -0.1948048187022194,
+      "JA_dynamic_W_lb": 1.2366153419269101,
+      "relative_error_pct": 3.917255624110094,
+      "train": true
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "parameters": {
+    "Ms_A_m": 1352817.0162811123,
+    "a_A_m": 1.4429207105832726,
+    "k_A_m": 11.821465946849594,
+    "c": 0.2511840450890342,
+    "alpha": 3.2706321887119773e-06
+  },
+  "stats": {
+    "train": {
+      "rms_A_m": 1.9271866797316504,
+      "relative_L2_pct": 18.745627736016843,
+      "width_relative_L2_pct": 18.126997975368635,
+      "count": 154
+    },
+    "holdout": {
+      "rms_A_m": 1.4945113997301607,
+      "relative_L2_pct": 16.23408682304174,
+      "width_relative_L2_pct": 14.084903273910825,
+      "count": 146
+    }
+  },
+  "source": "Cleveland-Cliffs M6 DC chart, p25; not actual AP2503"
+}
