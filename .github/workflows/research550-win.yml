@@ -1,0 +1,29 @@
+name: 550 Circuit Research - Windows build and CPU gate
+on:
+  push:
+    branches: [research/2520-reference]
+    paths:
+      - 'research/eq550a/realtime550/**'
+      - '.github/workflows/research550-win.yml'
+  workflow_dispatch:
+jobs:
+  research:
+    runs-on: windows-2022
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Windows VST3 research candidate
+        run: cmake -S research/eq550a/realtime550 -B build550 -G "Visual Studio 17 2022" -A x64
+      - name: Compile research VST3 and DSP bench
+        run: cmake --build build550 --config Release --parallel 2 --target Circuit550Research_VST3 Circuit550BlockGate
+      - name: Real-time block deadline
+        shell: pwsh
+        run: |
+          & ./build550/Release/Circuit550BlockGate.exe | Tee-Object -FilePath research550-cpu.txt
+          exit $LASTEXITCODE
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: research550-cpu-diagnostics
+          path: research550-cpu.txt
+          if-no-files-found: ignore

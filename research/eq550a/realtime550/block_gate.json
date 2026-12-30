@@ -1,0 +1,28 @@
+{
+  "sample_rate": 44100,
+  "block_size": 512,
+  "channels": 2,
+  "oversampling": 4,
+  "blocks": 16,
+  "mean_ms": 259.994,
+  "worst_ms": 337.026,
+  "deadline_ms": 11.609977324263038,
+  "mean_cpu_ratio": 22.3941,
+  "latency_samples": 160,
+  "status": "FAIL",
+  "full_vst_facing_dsp_not_juce_host": true,
+  "tones": [
+    {
+      "f_Hz": 1000,
+      "gain_dB": 0.1381545341682771,
+      "THD_pct": 0.006389694245643441,
+      "delay_removed_phase_deg": -0.7762118175924115
+    },
+    {
+      "f_Hz": 5000,
+      "gain_dB": 0.11871729214276813,
+      "THD_pct": 0.015138459554571378,
+      "delay_removed_phase_deg": -5.510023041333625
+    }
+  ]
+}

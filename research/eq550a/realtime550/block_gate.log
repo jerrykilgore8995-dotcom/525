@@ -1,0 +1,17 @@
+block 0: 246.21 ms
+block 1: 243.249 ms
+block 2: 248.914 ms
+block 3: 251.017 ms
+block 4: 252.151 ms
+block 5: 269.482 ms
+block 6: 259.497 ms
+block 7: 285.487 ms
+block 8: 253.456 ms
+block 9: 252.894 ms
+block 10: 337.026 ms
+block 11: 247.81 ms
+block 12: 241.275 ms
+block 13: 270.189 ms
+block 14: 250.313 ms
+block 15: 250.943 ms
+mean ms 259.994 worst ms 337.026 budget ms 11.61 CPU ratio 22.3941 latency samples 160
