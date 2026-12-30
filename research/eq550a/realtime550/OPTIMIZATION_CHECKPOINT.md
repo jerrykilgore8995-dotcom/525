@@ -1,0 +1,7 @@
+# Exact arithmetic/stress follow-up
+No physical branches, device cards, component values, magnetic states or charge laws removed or approximated.
+- Aggregate fixed-source linear stamps once per timestep-coefficient change; process history only for reactive branches; skip exact zero saturation leakage branches; cache invariant depletion-charge coefficients; scalar charge-only state commits (same device equations, no unneeded derivatives).
+- 1 kHz replay against original solver at 176.4k: max output difference 1.172e-11 V, RMS 1.903e-12 V, relative difference -236.33 dB. Single-channel benchmark varied with load; same-condition before/after 21,938/25,305 samples/s. Other initial runs 18,338 baseline and 30,090 optimized without scalar history. No R/C/BJT or transformer model changes.
+- Full 16-block stereo DSP optimized CPU mean 238.143 ms / worst 285.316 ms vs 11.61 ms deadline, 20.51x average budget, still FAILED.
+- High frequency stress at 176.4k (100 us ramped 5/10k multitone, abruptly gated 10k tone, single 2 V sample pulse): all three settings complete and finite. Flat max Newton 9, HF +12/15k max 20, bandpass max 10. Stress test checks convergence/finite signal only, not external oscilloscope waveforms.
+- First Windows CI reached compilation; MSVC C2026 on netlist.hpp due single long raw string. Generator now splits the identical netlist at physical line boundaries into concatenated <6k literals. Windows rerun required. This addresses a compiler limit, not DSP.

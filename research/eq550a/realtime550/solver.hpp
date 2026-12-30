@@ -69,6 +69,7 @@ class Circuit {
  Port mag;
  ap2503::Core core;
  Vec x,base,aa,rhs,linearRhs,previousX,acceptedX;
+ std::array<Vec,4> fixedRhs;std::vector<Lin*> activeLin;
  std::array<double,4> fixed{};
  double dt=0,alpha=1,prev=0,prevprev=0;
  int out=0,drive=0,iterations=0;
@@ -80,6 +81,8 @@ class Circuit {
    for(auto& l:lin){l.g=l.type=='r'?1/l.val:l.type=='c'?alpha*l.val/dt:dt/(alpha*l.val);mat.stamp(base,l.p,l.p,l.g);}
    // SPICE-like numerical gmin on all nodes for singular disconnected contacts.
    for(int i:mat.diag)base[i]+=1e-12;
+   for(auto& r:fixedRhs)r.assign(mat.n,0.);
+   for(const auto& l:lin)for(int j=0;j<l.p.sz;++j)if(l.p.n[j]<0)l.p.emit(fixedRhs[-l.p.n[j]-1],-l.g*l.p.k[j]);
  }
  void histReset(){for(auto& l:lin)l.h.reset();for(auto& d:di)d.q.reset();for(auto& b:bj){b.qe.reset();b.qc.reset();}for(auto& p:poly)p.q.reset();}
  double qhist(const History& h)const{return (prev*h.old+prevprev*h.older)/dt;}
@@ -93,10 +96,12 @@ class Circuit {
  }
  bool run(double input,double rail,int limit){
    fixed={0.,input,rail,-rail};
-   linearRhs.assign(mat.n,0.);
-   for(const auto& l:lin){
-     double hist=l.type=='r'?0.:l.type=='c'?l.val*qhist(l.h):-(prev*l.h.old+prevprev*l.h.older)/alpha;
-     l.p.emit(linearRhs,-l.g*l.p.fixed(fixed)-hist);
+   // The fixed node voltages are independent sources. Aggregate their linear
+   // conductance terms once; this is algebraically identical to every stamp.
+   for(int j=0;j<mat.n;++j)linearRhs[j]=input*fixedRhs[1][j]+rail*(fixedRhs[2][j]-fixedRhs[3][j]);
+   for(const auto* lp:activeLin){const auto& l=*lp;
+     double hist=l.type=='c'?l.val*qhist(l.h):-(prev*l.h.old+prevprev*l.h.older)/alpha;
+     l.p.emit(linearRhs,-hist);
    }
    bool ok=false;
    for(iterations=0;iterations<limit;++iterations){
@@ -128,13 +133,14 @@ class Circuit {
      if(corr<1e-7){ok=true;break;}
    }
    if(!ok)return false;
-   for(auto& l:lin){double v=l.p.voltage(x,fixed);if(l.type=='c')l.h.push(v);else if(l.type=='l')l.h.push(l.g*v-(prev*l.h.old+prevprev*l.h.older)/alpha);}
-   for(auto& d:di){J v(d.p.voltage(x,fixed));d.q.push(d.d.charge(v,d.d.current(v)).v);}
-   for(auto& b:bj){auto q=b.q.evaluate(b.be.voltage(x,fixed),b.bc.voltage(x,fixed));b.qe.push(q.qBE.v);b.qc.push(q.qBC.v);}
+   for(auto* lp:activeLin){auto& l=*lp;double v=l.p.voltage(x,fixed);if(l.type=='c')l.h.push(v);else l.h.push(l.g*v-(prev*l.h.old+prevprev*l.h.older)/alpha);}
+   for(auto& d:di)d.q.push(d.d.chargeOnly(d.p.voltage(x,fixed)));
+   for(auto& b:bj){auto q=b.q.chargesOnly(b.be.voltage(x,fixed),b.bc.voltage(x,fixed));b.qe.push(q[0]);b.qc.push(q[1]);}
    for(auto& p:poly)p.q.push(p.charge(p.p.voltage(x,fixed)).v);
    core.commit(core.trial_voltage(mag.voltage(x,fixed),dt));return true;
  }
  public:
+ Circuit(const Circuit&)=delete; Circuit& operator=(const Circuit&)=delete;
  explicit Circuit(double fs,Controls c={}):net(c),sampleRate(fs){
    for(auto& e:net.elements){Port p(e.nodes);if(e.type=='r'||e.type=='c'||e.type=='l')lin.push_back({e.type,p,e.value});
      else if(e.type=='m')mag=p;
@@ -148,6 +154,7 @@ class Circuit {
    for(auto& p:poly)connect(p.p,p.p);connect(mag,mag);
    mat.init(g);for(auto& l:lin)l.p.remap(mat.perm);for(auto& d:di)d.p.remap(mat.perm);
    for(auto& b:bj){b.be.remap(mat.perm);b.bc.remap(mat.perm);}for(auto& p:poly)p.p.remap(mat.perm);mag.remap(mat.perm);
+   for(auto& l:lin)if(l.type!='r')activeLin.push_back(&l);
    out=mat.perm[net.output];drive=mat.perm[net.drive];x.assign(net.count,0.);rhs=x;linearRhs=x;aa=mat.v;
  }
  void prepare(){

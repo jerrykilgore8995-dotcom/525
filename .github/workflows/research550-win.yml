@@ -15,7 +15,9 @@ jobs:
       - name: Configure Windows VST3 research candidate
         run: cmake -S research/eq550a/realtime550 -B build550 -G "Visual Studio 17 2022" -A x64
       - name: Compile research VST3 and DSP bench
-        run: cmake --build build550 --config Release --parallel 2 --target Circuit550Research_VST3 Circuit550BlockGate
+        run: cmake --build build550 --config Release --parallel 2 --target Circuit550Research_VST3 Circuit550BlockGate Circuit550TransientGate
+      - name: High frequency burst and impulse gate
+        run: ./build550/Release/Circuit550TransientGate.exe
       - name: Real-time block deadline
         shell: pwsh
         run: |
